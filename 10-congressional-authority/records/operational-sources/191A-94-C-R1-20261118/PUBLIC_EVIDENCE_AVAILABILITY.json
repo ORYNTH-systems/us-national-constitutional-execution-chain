@@ -1,0 +1,80 @@
+{
+    "RecordClass":  "NCEC_PUBLIC_EVIDENCE_AVAILABILITY",
+    "Status":  "BOUNDED_PUBLICATION_DISCLOSURE",
+    "ResearchCheckpoint":  "ed3b8f06d0b5e56390a938e9e455a1c48928ea06",
+    "OriginalArtifactPopulation":  488,
+    "PublicArtifactPopulation":  486,
+    "RestrictedOriginalPopulation":  2,
+    "RestrictedSources":  [
+                              {
+                                  "OriginalRepositoryPath":  "10-congressional-authority/records/operational-sources/191A-94-C-R1-20261118/sources/nist-2022-implementation-current.html",
+                                  "OriginalBytes":  85118,
+                                  "OriginalSHA256":  "DBF138E9F3F97D5A64DA4697B1B540B6034D9D17165A231B1C1397E7C687982B",
+                                  "Availability":  "WITHHELD_FROM_PUBLIC_DISTRIBUTION",
+                                  "Reason":  "CREDENTIAL_PATTERN_DETECTION",
+                                  "OriginalPreservation":  "LOCAL_FINGERPRINT_VERIFIED",
+                                  "HistoricalReferencesPreserved":  true,
+                                  "CredentialValidity":  "NOT_TESTED"
+                              },
+                              {
+                                  "OriginalRepositoryPath":  "10-congressional-authority/records/operational-sources/191A-94-C-R1-20261118/sources/nist-2023-leadership-current.html",
+                                  "OriginalBytes":  104786,
+                                  "OriginalSHA256":  "25B3BE47EDD22FA29D3FFEFD8168D9F7F94587F6A721FE050D82519F63EA4176",
+                                  "Availability":  "WITHHELD_FROM_PUBLIC_DISTRIBUTION",
+                                  "Reason":  "CREDENTIAL_PATTERN_DETECTION",
+                                  "OriginalPreservation":  "LOCAL_FINGERPRINT_VERIFIED",
+                                  "HistoricalReferencesPreserved":  true,
+                                  "CredentialValidity":  "NOT_TESTED"
+                              }
+                          ],
+    "RestrictedExactArchiveMatches":  [
+
+                                      ],
+    "RestrictedExactTreeDuplicates":  [
+
+                                      ],
+    "HistoricalResearchRecordsModified":  false,
+    "CanonicalRoleIncrement":  0,
+    "JudicialNavigationAdjudication":  {
+                                           "Classification":  "FALSE_POSITIVE_PUBLIC_JUDICIAL_NAVIGATION_SLUG",
+                                           "VisibleLabel":  "Task Force on Eyewitness Identifications",
+                                           "RouteSHA256":  "FFB842A693CED78EA6F776C452FAB68E2304C2FA7D5AD92B222C712AFDB44FCA",
+                                           "CandidateSHA256":  "2B15BA174D31281538A899B112E9FFFB3469C3880B29642A5586E5152CFD4D86",
+                                           "AffectedArtifacts":  10,
+                                           "DistinctCandidates":  1,
+                                           "CredentialValidityTestingPerformed":  false
+                                       },
+    "Screening":  {
+                      "Scope":  "BOUNDED_TEXT_OBJECT_ARCHIVE_AND_TARGETED_VISUAL_REVIEW",
+                      "BinaryArtifacts":  93,
+                      "PDFExaminations":  89,
+                      "PDFPageOccurrencesExamined":  8385,
+                      "ArchiveMembersExamined":  12,
+                      "IndependentPDFObjectExceptionsExamined":  145,
+                      "IndependentPDFObjectExceptionsNotIndexed":  145,
+                      "EmbeddedAttachmentsExamined":  3,
+                      "EmbeddedAttachmentBytes":  84924,
+                      "AdditionalCredentialPatternMatches":  0,
+                      "TargetedVisualPageRecords":  32,
+                      "StandaloneImages":  1,
+                      "DistinctVisualPayloads":  31,
+                      "VisualReviewBasis":  "LOCAL_OPERATOR_ATTESTATION",
+                      "FullContentClearance":  "NOT_ESTABLISHED"
+                  },
+    "Limitations":  [
+                        "Credential-pattern screening is not exhaustive security certification.",
+                        "Two original source artifacts were withheld following credential-pattern detection and are preserved locally.",
+                        "Credential validity was not tested.",
+                        "The 145 PDF object references were not indexed by the independent parser; their absence does not certify complete PDF content.",
+                        "One embedded attachment received raw and decoded text screening; structured DTD or entity interpretation was deferred.",
+                        "Targeted visual review does not establish exhaustive examination of every embedded image or graphical element.",
+                        "Publication does not certify substantive constitutional, statutory, financial or institutional research conclusions."
+                    ],
+    "ResearchAccounting":  {
+                               "ProtectedEvidenceBindings":  283,
+                               "RecordedDiscrepancies":  31,
+                               "HistoricalProjectedRoleMembership":  "UNRESOLVED",
+                               "CanonicalRoleIncrement":  0,
+                               "OE23":  "OPEN_BLOCKED"
+                           }
+}
