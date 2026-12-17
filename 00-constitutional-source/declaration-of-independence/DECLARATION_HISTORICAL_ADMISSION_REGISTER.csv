@@ -1,0 +1,1 @@
+admission_id,claim_id,source_id,reviewer,review_date,provenance_check,content_check,chronology_check,relevance_check,independence_check,admission_decision,decision_rationale,historical_causation,legal_effect

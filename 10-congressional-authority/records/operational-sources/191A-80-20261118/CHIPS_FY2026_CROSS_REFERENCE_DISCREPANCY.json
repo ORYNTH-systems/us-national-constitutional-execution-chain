@@ -1,0 +1,326 @@
+{
+  "step": "191A-80",
+  "finding_id": "CHIPS-XREF-2026-001",
+  "classification": "VERIFIED_ENACTED_TEXT_CROSS_REFERENCE_DISCREPANCY",
+  "source_manifest_sha256": "03F9E12F0B07C3F7C37AB5B3EF6B66C417F115AD5346A500C2534697C4107F61",
+  "source_pdf_sha256": {
+    "117-103": "E2C47B8C6D20FB6529655769E9424F0552940D8AE255610A8404EEA90B416ED4",
+    "117-328": "6E063F9299CED82743D8B75C64FCE8C63E7746ADD88B115AB111357AD0FB4E60",
+    "118-42": "EDDB25E8906BCD98FE5E33B81F1CDF1981139283E2B6FB7182B5841DF3A8DC50",
+    "119-4": "441462A094DFF550BAB6185CF8FF4024550540BCB490B3715B265A9D182C94E4",
+    "119-74": "932D086758ADB86542FE62F0BA7EB936D580907CFBB69E2A4F47D50A11501684"
+  },
+  "verified_page_evidence": {
+    "2024": {
+      "public_law": "118-42",
+      "pdf_page": 155,
+      "page_text_sha256": "7FC08ABAD9FB4A3664C4DD7E9397B703B80051770ADF8A3ED44E7CCAE937149C"
+    },
+    "2026": {
+      "public_law": "119-74",
+      "pdf_page": 56,
+      "page_text_sha256": "35E5152C9326A01A8FDEFA41FB4504CABC3769C17D3025088E8E3C64BBFDDA7E"
+    }
+  },
+  "source_relationships": [
+    {
+      "law": "118-42",
+      "section": "546(a)(1)(B)",
+      "express_fiscal_year": 2025
+    },
+    {
+      "law": "118-42",
+      "section": "546(a)(1)(C)",
+      "express_fiscal_year": 2026
+    },
+    {
+      "law": "119-74",
+      "section": "541(a)(1)",
+      "express_fiscal_year": 2026,
+      "literal_cross_reference": "546(a)(1)(B)"
+    }
+  ],
+  "local_five_law_reference_hits": [
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 2,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "UPPLEMENTAL APPROPRIATIONS ACT, 2022 DIVISION N—UKRAINE SUPPLEMENTAL APPROPRIATIONS ACT, 2022 DIVISION O—EXTENSIONS AND TECHNICAL CORRECTIONS Title I—Flood InsurancePUBLAWS with LAP5T8D0R2PROD on dkrause VerDate Sep 11 2014 05:42 Jun 13, 2022 Jkt 029139 PO 00103 Frm 00002 Fmt 6580 Sfmt 6582 E:\\PUBLAW\\PUBL103.117 PUBL103"
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 462,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "priations. Applicability. (b) BENEFIT EXCLUSION.—Section 104(b) of the House of Rep- resentatives Administrative Reform Technical Corrections Act (2PUBLAWS with LAP5T8D0R2PROD on dkrause VerDate Sep 11 2014 05:42 Jun 13, 2022 Jkt 029139 PO 00103 Frm 00462 Fmt 6580 Sfmt 6581 E:\\PUBLAW\\PUBL103.117 PUBL103"
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 463,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " to a Member of the House of Representatives in section 104(c)(2) of the House of Representatives Administrative Reform Technical Corrections Act (2 U.S.C. 5321(c)(2)). (d) CONFORMING AMENDMENT RELATING TO TRANSFER OF AMOUNTS.—Section 101(c)(2) of the Legislative Branch Appropria- tions Act, 1993 (2 U.S.C. 5507(c)(2)) is amended by inserting after ‘‘ ‘Allowance for Compensation "
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 739,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " 2022. This division may be cited as the ‘‘Ukraine Supplemental Appro- priations Act, 2022’’. DIVISION O—EXTENSIONS AND TECHNICAL CORRECTIONS TITLE I—FLOOD INSURANCE SEC. 101. NATIONAL FLOOD INSURANCE PROGRAM EXTENSION. (a) FINANCING.—Section 1309(a) of the National Flood Insur- ance Act of 1968 (42 U.S.C. 4016(a)) is amended by striking ‘‘Sep- tember 30, 2021’’ and inserting ‘‘"
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 740,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "MAR. 15, 2022 8 USC 1182 note. SEC. 203. RURAL HEALTHCARE WORKERS. Subclauses 220(c) of the Immigration and Nationality Technical Corrections Act of 1994 (8 U.S.C. 1182 note) shall be applied by substituting ‘‘September 30, 2022’’ for ‘‘September 30, 2015’’. Consultation. SEC. 204. H–2B SUPPLEMENTAL VISAS EXEMPTION. Determination. 8 USC 1184 note. Notwithstanding the numerical l"
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 771,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " SEC. 101. SHORT TITLE. Corrections Act. 20 USC 1001 This division may be cited as the ‘‘FAFSA Simplification Act note. Technical Corrections Act’’. SEC. 102. EXTENDING THE IMPLEMENTATION TIMELINE OF FAFSA SIM- PLIFICATION ACT BY ONE YEAR. (a) AMENDMENTS TO THE FAFSA SIMPLIFICATION ACT.—The FAFSA Simplification Act (title VII of division FF of Public Law 116–260) is amended in s"
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 772,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "under part F of title IV of the Higher Education Act of 1965, as in effect on the date of the implementation. SEC. 103. TECHNICAL CORRECTIONS TO THE FAFSA SIMPLIFICATION ACT. (a) COST OF ATTENDANCE.—Section 472(a)(13) of the Higher Education Act of 1965, as amended by section 702(b) of the FAFSA Simplification Act (title VII of division FF of Public Law 116– 20 USC 1087ll. 260),"
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 887,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " out this section $5,000,000 for each of fiscal years 2023 through 2027, to remain available until expended. SEC. 1311. TECHNICAL CORRECTION TO VICTIMS OF CRIME ACT. Section 1403(a)(1) of the Victims of Crime Act of 1984 (34 U.S.C. 20102(a)(1)) is amended by striking ‘‘paragraph (3)’’ and inserting ‘‘paragraph (4)’’. SEC. 1312. ELIMINATING THE MARRIAGE DEFENSE TO STATUTORY RAPE"
+    },
+    {
+      "public_law": "117-103",
+      "fiscal_year": 2022,
+      "pdf_page": 937,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "n, is further amended by striking ‘‘over’’ and inserting ‘‘to take, direct others to take, recommend, or approve’’. (k) TECHNICAL CORRECTION.—Section 3001(j)(1)(C)(i) of the Intelligence Reform and Terrorism Prevention Act of 2004 (50 U.S.C. 3341(j)(1)(C)(i)) is amended by striking ‘‘(h)’’ and inserting ‘‘(g)’’. (l) REPORT REQUIRED.—Not later than 180 days after the date Assess"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 3,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "NTAL APPROPRIATIONS ACT, 2023 DIVISION N—DISASTER RELIEF SUPPLEMENTAL APPROPRIATIONS ACT, 2023 DIVISION O—EXTENDERS AND TECHNICAL CORRECTIONS Title I—National Cybersecurity Protection System Authorization Extension Title II—NDAA Technical Corrections Title III—Immigration Extensions Title IV—Environment and Public Works Matters Title V—Safety Enhancements Title VI—Extension of T"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 3,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "ENDERS AND TECHNICAL CORRECTIONS Title I—National Cybersecurity Protection System Authorization Extension Title II—NDAA Technical Corrections Title III—Immigration Extensions Title IV—Environment and Public Works Matters Title V—Safety Enhancements Title VI—Extension of Temporary Order for Fentanyl-Related Substances Title VII—Federal Trade Commission Oversight of Horseracing In"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 374,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": ". 579c). (d) EFFECTIVE DATE.—This section shall apply with respect to fiscal year 2023 and each succeeding fiscal year. TECHNICAL CORRECTION SEC. 442. In the table entitled ‘‘Interior and Environment Incor- poration of Community Project Funding Items/Congressionally Directed Spending Items’’ in the explanatory statement described PUBLAWS in117–103sectionand4 ininthethetablematt"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 768,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": ". This division may be cited as the ‘‘Disaster Relief Supplemental Appropriations Act, 2023’’. DIVISION O—EXTENDERS AND TECHNICAL CORRECTIONS TITLE I—NATIONAL CYBERSECURITY PROTECTION SYSTEM AUTHORIZA- TION EXTENSION SEC. 101. EXTENSION OF DHS AUTHORITY AND REPORTING. Section 227(a) of the Federal Cybersecurity Enhancement Act of 2015 (6 U.S.C. 1525(a)) is amended by striking ‘‘"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 768,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "‘the date that is 7 years after the date of enactment of this Act’’ and inserting ‘‘September 30, 2023’’. TITLE II—NDAA TECHNICAL CORRECTIONS SEC. 201. BASIC NEEDS ALLOWANCE TECHNICAL CORRECTION. (a) IN GENERAL.—Subsection (a) of section 611 of the James 37 USC 402b. M. Inhofe National Defense Authorization Act for Fiscal Year 2023 is amended— (1) in the matter preceding paragra"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 768,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "of this Act’’ and inserting ‘‘September 30, 2023’’. TITLE II—NDAA TECHNICAL CORRECTIONS SEC. 201. BASIC NEEDS ALLOWANCE TECHNICAL CORRECTION. (a) IN GENERAL.—Subsection (a) of section 611 of the James 37 USC 402b. M. Inhofe National Defense Authorization Act for Fiscal Year 2023 is amended— (1) in the matter preceding paragraph (1), by striking ‘‘402b(b)’’ and inserting ‘‘402b’"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 769,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "ndments made by this section 37 USC 402b shall take effect as if included in the enactment of such Act. note. SEC. 202. TECHNICAL CORRECTION RELATING TO APPLICABILITY OF AGREEMENT BY A CADET OR MIDSHIPMAN TO PLAY PROFESSIONAL SPORT CONSTITUTING BREACH OF AGREE- MENT TO SERVE AS AN OFFICER. (a) IN GENERAL.—Section 553 of the James M. Inhofe National Defense Authorization Act for"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 770,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": ". Applicability. SEC. 304. RURAL HEALTHCARE WORKERS. 8 USC 1182 note. Section 220(c) of the Immigration and Nationality Technical Corrections Act of 1994 (8 U.S.C. 1182 note) shall be applied by substituting ‘‘September 30, 2023’’ for ‘‘September 30, 2015’’. TITLE IV—ENVIRONMENT AND PUBLIC WORKS MATTERS SEC. 401. ESTABLISHMENT OF REGIONAL COMMISSION FOR THE GREAT LAKES. (a) ESTA"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 816,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "PACIFIC SALMON. In this title, the term ‘‘Pacific salmon’’ means salmon that originates in Alaskan waters. TITLE IV—IUU TECHNICAL CORRECTIONS SEC. 401. IUU TECHNICAL CORRECTIONS. The High Seas Driftnet Fishing Moratorium Protection Act (16 U.S.C. 1826d et seq.) is amended— 16 USC 1826j. (1) in section 609— (A) by striking subsection (e); and (B) by redesignating subsections (f) "
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 816,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "erm ‘‘Pacific salmon’’ means salmon that originates in Alaskan waters. TITLE IV—IUU TECHNICAL CORRECTIONS SEC. 401. IUU TECHNICAL CORRECTIONS. The High Seas Driftnet Fishing Moratorium Protection Act (16 U.S.C. 1826d et seq.) is amended— 16 USC 1826j. (1) in section 609— (A) by striking subsection (e); and (B) by redesignating subsections (f) and (g) as sub- sections (e) and (f)"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 949,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "ec. 406. Plan for reduction of backlog of Freedom of Information Act requests. Sec. 407. Medal of Honor special pension technical correction. Sec. 408. Imposition of cap on employees of the Department of Veterans Affairs who provide equal employment opportunity counseling. TITLE I—HEALTH CARE MATTERS Subtitle A—Access to Care SEC. 101. EXPANSION OF ELIGIBILITY FOR HOSPITAL CARE"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1104,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "en that term in section 4(e) of the Indian Self- Determination and Education Assistance Act (25 U.S.C. 5304(e)).’’. (b) TECHNICAL CORRECTION.—Paragraph (10) of section 1403 of the Virginia Graeme Baker Pool and Spa Safety Act (as so redesignated) is amended by striking ‘‘section 3(10) of the Consumer Product Safety Act (15 U.S.C. 2052(10))’’ and inserting ‘‘section 3(a) of the "
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1133,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "for inspection in the office of the Chief of the Forest Service. (2) CORRECTIONS.—The Secretary of Agriculture may make technical corrections to the map described in paragraph (1). SEC. 304. ARIZONA EXPERIMENT STATION LAND CONVEYANCE. (a) DEFINITIONS.—In this section: (1) EASEMENT.—The term ‘‘easement’’ means an easement to access and use Forest Service Road 9201D from its junct"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1170,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "c. 1235. Grants for States to promote the availability of recovery housing and services. Sec. 1236. Funding. Sec. 1237. Technical correction. CHAPTER 4—SUBSTANCE USE PREVENTION, TREATMENT, AND RECOVERY SERVICES BLOCK GRANT Sec. 1241. Eliminating stigmatizing language relating to substance use.PUBLAWS Sec. 1242. Authorized activities. with LAP7511N33PROD on kcroghan VerDate Sep "
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1173,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "for certain drugs. Sec. 2513. Combating counterfeit devices. Sec. 2514. Preventing medical device shortages. Sec. 2515. Technical corrections. TITLE III—FOOD AND DRUG ADMINISTRATION Sec. 3001. Short title. Sec. 3002. Definition. Subtitle A—Reauthorizations Sec. 3101. Reauthorization of the critical path public-private partnership. Sec. 3102. Reauthorization of the best pharmaceu"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1194,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " each of fiscal years 2018 through 2022’’ and inserting ‘‘$24,963,000 for each of fiscal years 2023 through 2027’’. (2) TECHNICAL CORRECTIONS.—Section 520J(b) of the Public Health Service Act (42 U.S.C. 290bb–41(b)) is amended— (A) in the heading of paragraph (2), by striking ‘‘EMER- GENCY SERVICES PERSONNEL’’ and inserting ‘‘EMERGENCY SERVICES PERSONNEL’’; and (B) in the headin"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1219,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "cal years 2019 through 2021’’ and inserting ‘‘$5,000,000 for the period of fiscal years 2023 through 2027’’. SEC. 1237. TECHNICAL CORRECTION. Title V of the Public Health Service Act (42 U.S.C. 290aa et seq.) is amended— (1) by redesignating section 550 (relating to Sobriety Treat- ment and Recovery Teams) (42 U.S.C. 290ee–10), as added 42 USC by section 8214 of Public Law 115–"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1221,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "‘2022..’’ and inserting the following: ‘‘appropriated $1,908,079,000 for each of fiscal years 2023 through 2027.’’. (b) TECHNICAL CORRECTIONS.—Section 1935(b)(1)(B) of the Public Health Service Act (42 U.S.C. 300x–35(b)(1)(B)) is amended by striking ‘‘the collection of data in this paragraph is’’. SEC. 1246. REQUIREMENT OF REPORTS AND AUDITS BY STATES. Section 1942(a) of the Pub"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1348,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "for which a manufacturer of such device is required to notify the Secretary in accordance with section 506J. SEC. 2515. TECHNICAL CORRECTIONS. (a) TECHNICAL CORRECTIONS TO THE CARES ACT.—Division A of the CARES Act (Public Law 116–136) is amended— 21 USC 356c. (1) in section 3111(1), by striking ‘‘in paragraph (1)’’ and inserting ‘‘in the matter preceding paragraph (1)’’; 21 USC"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1348,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " such device is required to notify the Secretary in accordance with section 506J. SEC. 2515. TECHNICAL CORRECTIONS. (a) TECHNICAL CORRECTIONS TO THE CARES ACT.—Division A of the CARES Act (Public Law 116–136) is amended— 21 USC 356c. (1) in section 3111(1), by striking ‘‘in paragraph (1)’’ and inserting ‘‘in the matter preceding paragraph (1)’’; 21 USC 374. (2) in section 3112(d"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1348,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "n 3112(e), by striking ‘‘Federal Food, Drug, Cosmetic Act’’ and inserting ‘‘Federal Food, Drug, and Cosmetic Act’’. (b) TECHNICAL CORRECTIONS TO THE FEDERAL FOOD, DRUG, AND COSMETIC ACT RELATED TO THE CARES ACT.— (1) SECTION 506C.—Section 506C(a) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 356c(a)) is amended, in the flush text at the end, by striking the second comma"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1348,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "te. (1) shall take effect as if included in section 3112 of division A of the CARES Act (Public Law 116–136). (c) OTHER TECHNICAL CORRECTION TO THE FEDERAL FOOD, DRUG, AND COSMETIC ACT.—Section 505B(f)(6)(I) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 355c(f)(6)(I)) is amended by striking ‘‘subsection (a)(3)(B)’’ and inserting ‘‘subsection (a)(4)(C)’’. PUBLAWS with L"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1352,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " and (C) by striking ‘‘and shall update the list based on’’ and inserting ‘‘and shall update such lists based on’’. (d) TECHNICAL CORRECTIONS.—Section 506I(e) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 356i(e)) is amended— (1) by striking ‘‘subsection 505(j)(7)(A)’’ and inserting ‘‘sec- tion 505(j)(7)(A)’’; and (2) by striking ‘‘subsection 505(j)(7)(C)’’ and insertin"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1383,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": " including consider- ations for meeting each of the requirements of paragraphs (1), (2), and (3) of subsection (d). (6) TECHNICAL CORRECTION.—Section 412(c)(1)(B) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 350a(c)(1)(B)) is amended by striking ‘‘subsection (c)(1)’’ and inserting ‘‘sub- section (d)(1)’’. (h) RESPONSE TO RECALL.— (1) MANUFACTURER SUBMISSION.— (A) IN G"
+    },
+    {
+      "public_law": "117-328",
+      "fiscal_year": 2023,
+      "pdf_page": 1424,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "ubparagraph, as applicable’’; and (3) in subsection (g)(3), by striking ‘‘737(9)(C)’’ and inserting ‘‘737(10)(C)’’. (e) TECHNICAL CORRECTION.— (1) IN GENERAL.—Section 905(b)(2) of the FDA Reauthoriza- 131 Stat. 1090. tion Act of 2017 (Public Law 115–52) is amended by striking ‘‘Section 738(h) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 379j(h)) is amended’’ and inser"
+    },
+    {
+      "public_law": "118-42",
+      "fiscal_year": 2024,
+      "pdf_page": 272,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "138 STAT. 296 PUBLIC LAW 118–42—MAR. 9, 2024 TECHNICAL CORRECTION SEC. 439. In the table entitled ‘‘Interior and Environment Incor- poration of Community Project Funding Items/Congressionally Directed Spending Items’’ in the explanatory statement described in section 4 in the matter preceding division A "
+    },
+    {
+      "public_law": "118-42",
+      "fiscal_year": 2024,
+      "pdf_page": 382,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "42 USC 1397bb (2) EFFECTIVE DATE.—The amendments made by paragraph note. (1) shall apply beginning January 1, 2026. (c) TECHNICAL CORRECTIONS.— (1) Section 1902(nn)(2)(A) of the Social Security Act (42 U.S.C. 1395a(a)(nn)(2)(A)) is amended by striking ‘‘State plan’’ and inserting ‘‘State plan (or waiver of such plan)’’. (2) Section 1902(nn)(3) of the Social Security Act (42 U.S."
+    },
+    {
+      "public_law": "119-74",
+      "fiscal_year": 2026,
+      "pdf_page": 56,
+      "category": "SECTION_546_REFERENCE",
+      "excerpt": "d (2) of section 102(a) of the CHIPS Act of 2022 (division A of Public Law 117–167) not otherwise allocated pursuant to section 546(a)(1)(B) of division C of Public Law 118–42, including the transfer authority in such paragraphs of that section of that Act, to the accounts specified, in the amounts specified, and for the projects and activities specified, in the table titled"
+    },
+    {
+      "public_law": "119-74",
+      "fiscal_year": 2026,
+      "pdf_page": 168,
+      "category": "TECHNICAL_CORRECTION",
+      "excerpt": "112–74 (125 Stat. 1013) is amended by striking ‘‘through 2024.’’ in the first sentence and inserting ‘‘through 2027,’’. TECHNICAL CORRECTIONS SEC. 446. The contents in the ‘‘Senate’’ sub column of the ‘‘Requestor(s)’’ column in the table titled ‘‘Community Project Funding/Congressional Directed Spending’’ under the heading ‘‘Disclosure of Earmarks and Congressionally Directed Sp"
+    }
+  ],
+  "limitations": [
+    "Keyword search is not exhaustive legal amendment research",
+    "Absence of search hits is not proof of no correction",
+    "Congressional intent not determined",
+    "Intervening and subsequent laws not exhaustively reviewed",
+    "Explanatory statement tables not reconciled",
+    "Classified annex not available for verification",
+    "No automatic substitution of subsection C for subsection B",
+    "No transaction-specific fiscal authority established"
+  ],
+  "legal_effect_adjudicated": false,
+  "historical_allocation_branch_selected": false,
+  "execution_permission_admitted": false,
+  "canonical_promotion": false,
+  "modifies_prior_evidence": false
+}

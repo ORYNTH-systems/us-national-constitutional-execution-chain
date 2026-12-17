@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "record_id": "NCEC-PL-79-404-SENATE-PASSAGE-001",
+  "case_id": "NCEC-PL-79-404",
+  "created_utc": "2026-11-17T17:00:14.007132+00:00",
+  "bill": "S. 7",
+  "congress": 79,
+  "chamber": "SENATE",
+  "action_date": "1946-03-12",
+  "source": {
+    "system": "GOVINFO_CONGRESSIONAL_RECORD_BOUND",
+    "pdf_path": "10-congressional-authority/records/PL-79-404/acquisition-003-senate-floor-1946-03-12/CONGRESSIONAL_RECORD_SENATE_1946-03-12.pdf",
+    "pdf_sha256": "69f5edd7ceaed033337be6c937fa9fe27dc90c453f4796153c2a83897346f207",
+    "manifest_path": "10-congressional-authority/records/PL-79-404/acquisition-003-senate-floor-1946-03-12/acquisition-manifest.json",
+    "manifest_sha256": "6bc12aa4a86827c29ef32ae70d656311b42fdfbf9aa025950493734511373f3d",
+    "pdf_pages_total": 64
+  },
+  "evidence_anchors": [
+    {
+      "id": "SENATE_CONSIDERATION",
+      "pdf_page": 14,
+      "congressional_record_page": 2148,
+      "finding": "Senate resumed consideration of S. 7"
+    },
+    {
+      "id": "SENATE_PASSAGE",
+      "pdf_page": 33,
+      "finding": "Amendment agreed to; S. 7 ordered engrossed, read third time, and passed",
+      "extracted_context": "The amendment was agreed to. The ·· PRESIDING OFFICER. The . question is on the engrossment and the third reading of the bill. The bill (S. 7) was ordered to be en­ grossed for a third reading, read the third time, and passed"
+    },
+    {
+      "id": "HOUSE_MESSAGE",
+      "pdf_page": 64,
+      "finding": "House received Senate message announcing passage of S. 7 and requesting concurrence"
+    }
+  ],
+  "adjudication": {
+    "senate_floor_consideration": "TEXT_VERIFIED",
+    "senate_amendment_adoption": "TEXT_VERIFIED",
+    "senate_third_reading": "TEXT_VERIFIED",
+    "senate_passage": "TEXT_VERIFIED",
+    "house_receipt_of_senate_message": "TEXT_VERIFIED",
+    "amendment_full_text_reconciled": false,
+    "senate_passed_text_reconciled": false,
+    "house_passage": "NOT_VERIFIED",
+    "bicameral_text_identity": "NOT_VERIFIED",
+    "presentment": "NOT_VERIFIED",
+    "presidential_signature": "NOT_INDEPENDENTLY_VERIFIED",
+    "current_statutory_effect": "NOT_VERIFIED",
+    "delegated_execution": "NOT_VERIFIED"
+  },
+  "limitations": {
+    "senate_passage_does_not_prove_house_passage": true,
+    "senate_passage_does_not_prove_enactment_alone": true,
+    "unrelated_house_bill_not_used_as_S7_evidence": true,
+    "source_text_not_full_visual_authentication": true,
+    "execution_permission_admitted": false
+  },
+  "status": "SENATE_PASSAGE_TEXT_VERIFIED_TEXT_RECONCILIATION_PENDING"
+}

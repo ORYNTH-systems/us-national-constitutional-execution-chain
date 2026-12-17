@@ -1,0 +1,40 @@
+﻿{
+    "Step":  "191A-30",
+    "Case":  "CHIPS_AND_SCIENCE_ACT_2022",
+    "Bill":  "H.R. 4346",
+    "Congress":  117,
+    "PublicLaw":  "117-167",
+    "Sources":  [
+                    {
+                        "Id":  "PLAW-117-167",
+                        "Type":  "ENACTED_PUBLIC_LAW",
+                        "Url":  "https://www.govinfo.gov/content/pkg/PLAW-117publ167/pdf/PLAW-117publ167.pdf",
+                        "File":  "public-law-117-167.pdf",
+                        "Status":  "ACQUIRED_UNADJUDICATED",
+                        "Bytes":  1191086,
+                        "SHA256":  "D54282D575A016EA573DDFFE5A40177362A3088720582AB750F15A5CD0AE3E65"
+                    },
+                    {
+                        "Id":  "BILLSTATUS-117-HR4346",
+                        "Type":  "LEGISLATIVE_STATUS",
+                        "Url":  "https://www.govinfo.gov/content/pkg/BILLSTATUS-117hr4346/xml/BILLSTATUS-117hr4346.xml",
+                        "File":  "hr4346-bill-status.xml",
+                        "Status":  "ACQUIRED_UNADJUDICATED",
+                        "Bytes":  301249,
+                        "SHA256":  "1B154CFF61B0827A29F2A4A18717D16B2C6B40D0900B739D12CB40BF7F366D8D"
+                    },
+                    {
+                        "Id":  "CONGRESS-117-HR4346-ACTIONS",
+                        "Type":  "LEGISLATIVE_ACTION_HISTORY",
+                        "Url":  "https://www.congress.gov/bill/117th-congress/house-bill/4346/actions",
+                        "Status":  "ACQUISITION_FAILED",
+                        "Error":  "The remote server returned an error: (403) Forbidden."
+                    }
+                ],
+    "EnactmentVerified":  false,
+    "AppropriationVerified":  false,
+    "DelegationVerified":  false,
+    "ImplementationVerified":  false,
+    "CanonicalPromotion":  false,
+    "ExecutionPermissionAdmitted":  false
+}

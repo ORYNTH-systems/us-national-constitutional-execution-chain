@@ -1,0 +1,126 @@
+{
+  "step": "191A-90-B",
+  "classification": "COMMERCE_HISTORICAL_EXECUTION_EVIDENCE",
+  "dependencies_sha256": {
+    "finding": "FA56FD1026E19C7907B41C27D4093DD074F1138E3ED5CA7A8E5F507C849AF6D2",
+    "budget": "7201E3DDC648CFF754645767BF5C4D340E7642B0748F5DEA22C2899F35B47965",
+    "afr": "6BC704F368EABCC2FD27C6605CF9071B347B2ED9D5C4F1D5D1395FBCAC0E31F6"
+  },
+  "sources": {
+    "budget": {
+      "title": "FY2026 NIST/NTIS Congressional Budget Submission",
+      "sha256": "7201E3DDC648CFF754645767BF5C4D340E7642B0748F5DEA22C2899F35B47965",
+      "pages": 92
+    },
+    "afr": {
+      "title": "FY2025 Commerce Agency Financial Report",
+      "sha256": "6BC704F368EABCC2FD27C6605CF9071B347B2ED9D5C4F1D5D1395FBCAC0E31F6",
+      "pages": 212
+    }
+  },
+  "evidence_records": [
+    {
+      "id": "COM-001",
+      "category": "AGENCY_BUDGET_ALLOCATION_REPRESENTATION",
+      "fiscal_year": 2026,
+      "amount_usd": 324300000,
+      "subject": "Secure Enclave",
+      "source": {
+        "document": "BUDGET",
+        "pdf_page": 57,
+        "anchor": "$324.3 million allocation",
+        "verbatim_extraction": "stance awards to spur investment in domestic production capacity for \nsemiconductors to include addressing national security requirements. The Department has determined the amount necessary to fully fund the \nSecure Enclave award can be covered by a $324.3 million allocation in FY 2026 along with the previous FY 2024 $1.5 billion and FY 2025 $1.5 \nbillion allocations per section 546(a)(1) of Division C of the Consolidated Appropriations Act, 2024 (Public Law 118-42). \n \n \n \nConsistent with section 102(a)(2)(B)(ii) of the Act, the Department allocates two percent ($100 million) of the amount appropriated for FY 2026 for \nsalaries and expenses, administration, and oversight expenses necessary to carry out section 9902, with $4.0 million to be transferred to the Office \nof Inspector General for oversight. This funding will support Federal staffing for administration and oversight, hiring of contractors and consultants, \nand other expenses necessary to execute the program.     \n \n \nWith the amounts appropriated for FY 2026 for section 9902, the Department will:  \n\u2022 \nAward financial incentives to eligible applica",
+        "full_page_text_sha256": "27C9FDF194364B260FD32C81EAAD1AD4AFC3BCA2B450CFB5EBD6FAEBFC1DD5DA"
+      },
+      "historical_allocation_instrument_verified": false
+    },
+    {
+      "id": "COM-002",
+      "category": "AGENCY_BUDGET_PRIOR_ALLOCATION_REPRESENTATION",
+      "fiscal_years": [
+        2024,
+        2025
+      ],
+      "amount_usd_each": 1500000000,
+      "subject": "Secure Enclave",
+      "source": {
+        "document": "BUDGET",
+        "pdf_page": 57,
+        "anchor": "previous FY 2024 $1.5 billion",
+        "verbatim_extraction": "ion capacity for \nsemiconductors to include addressing national security requirements. The Department has determined the amount necessary to fully fund the \nSecure Enclave award can be covered by a $324.3 million allocation in FY 2026 along with the previous FY 2024 $1.5 billion and FY 2025 $1.5 \nbillion allocations per section 546(a)(1) of Division C of the Consolidated Appropriations Act, 2024 (Public Law 118-42). \n \n \n \nConsistent with section 102(a)(2)(B)(ii) of the Act, the Department allocates two percent ($100 million) of the amount appropriated for FY 2026 for \nsalaries and expenses, administration, and oversight expenses necessary to carry out section 9902, with $4.0 million to be transferred to the Office \nof Inspector General for oversight. This funding will support Federal staffing for administration and oversight, hiring of contractors and consultants, \nand other expenses necessary to execute the program.     \n \n \nWith the amounts appropriated for FY 2026 for section 9902, the Department will:  \n\u2022 \nAward financial incentives to eligible applicants and  \n\u2022 \nMaintain and expand the resources\u2014staffing,",
+        "full_page_text_sha256": "27C9FDF194364B260FD32C81EAAD1AD4AFC3BCA2B450CFB5EBD6FAEBFC1DD5DA"
+      },
+      "historical_allocation_instrument_verified": false
+    },
+    {
+      "id": "COM-003",
+      "category": "REPORTED_AGREEMENT_AND_DISBURSEMENT_FRAMEWORK",
+      "amount_usd": 3170000000,
+      "subject": "Secure Enclave component of Intel agreement",
+      "source": {
+        "document": "AFR",
+        "pdf_page": 99,
+        "anchor": "$3.17 billion",
+        "verbatim_extraction": "billion of disbursements, which includes \nan acceleration of certain disbursements under an existing Direct Funding Agreement with Intel dated in November 2024 \nof $5.70 billion and disbursements under the U.S. government\u2019s Secure Enclave program of $3.17 billion. As appropriate \ncompensation to the U.S. government and as a condition to the Department\u2019s willingness to permit the disbursements, \nIntel agreed to issue to the Department in a private placement (a) 433,323,000 shares of common stock, including \n158,740,000 shares of common stock initially placed in escrow for the benefit of the Department and to be released as \nthe U.S. government makes disbursements to Intel under the Secure Enclave program at a price of $20.00 per share; and \n(b) a five-year warrant to purchase up to 240,516,150 shares of common stock, exercisable under certain conditions, at \nan exercise price of $20.00 per share which is subject to adjustment. At the last date on which Intel may receive Secure \nEnclave program disbursements, the above discussed unreleased escrow shall automatically terminate, and 50 percent of \nth",
+        "full_page_text_sha256": "67D256E150B3EB6EEDA9F9B86C6ABC45C1E0031509B999E027EA8736D02CDC82"
+      },
+      "amount_treated_as_fully_disbursed": false
+    },
+    {
+      "id": "COM-004",
+      "category": "FINANCIAL_REPORT_ACCOUNTING_CONTROL_FINDING",
+      "amount_usd": 2850000000,
+      "subject": "Secure Enclave-related asset classification",
+      "source": {
+        "document": "AFR",
+        "pdf_page": 58,
+        "anchor": "$2.85 billion",
+        "verbatim_extraction": "t and Common Stock Agreement (Agreement). Additionally, management did not incorporate \ninput from relevant external parties to reach their conclusions. In the Department's draft FY 2025 \nConsolidated Balance Sheet, Intragovernmental Other Assets of $2.85 billion were misclassified as \nIntragovernmental Advances and Prepayments. Management corrected the misclassification of Other \nAssets in its final Consolidated Balance Sheet. \n\u2022 \nAlthough management prepared a documented analysis that supported the fair value determination of \nwarrants received under the Agreement that could result in the acquisition of up to 240 million shares \nof common stock, they did not incorporate input from a financial specialist or consider the perspective \nof economic market participants regarding the warrants to further support the conclusion reached \ngiven the nature of the transaction analyzed. This weakness increases the risk that management\u2019s \nassessment may not fully address the complexity and subjectivity of the transaction and may result in \nan inaccurate conclusion on the fair value of the warrants and a relat",
+        "full_page_text_sha256": "0F94620D675991F7D251DEC1A2256B8DBF905C986D5F8A0DD7B94E792D014BA3"
+      },
+      "amount_treated_as_disbursement": false
+    },
+    {
+      "id": "COM-005",
+      "category": "POST_FY2025_REPORTED_SHARE_ACQUISITIONS",
+      "fiscal_year": 2026,
+      "transaction_dates": [
+        "2025-10-27",
+        "2025-12-08",
+        "2025-12-30"
+      ],
+      "reported_total_shares": 3696478,
+      "source": {
+        "document": "AFR",
+        "pdf_page": 100,
+        "anchor": "October 27, 2025",
+        "verbatim_extraction": "r 2025 and December 2025, DOW further disbursed monies to Intel for the Secure Enclave \nprogram, and the Department thereby received shares of common stock, at a price of $20.00 per share, as follows.\nDate Shares Acquired\n Number of Shares Acquired \nOctober 27, 2025\n 2,436,136 \nDecember 8, 2025\n 188,222 \nDecember 30, 2025\n 1,072,120 \nTotal\n 3,696,478 \nNote 9. Other Assets\nFY 2025\nOther than Intragovernmental\n\t\nNTIA-owned Datasets\n$\n21,317\nNIST-owned Greenhouse Gas Data\n4,124\nGeneral PP&E Permanently Removed but Not Yet Disposed\n9\nBibliographic Database, Net\n5\nTotal\n$\n25,455\nNote 10. Non-entity Assets\nThe assets that are not available for use in the Department\u2019s operations, included in the Department\u2019s Consolidated Balance \nSheet, are summarized below:\nFY 2025\nIntragovernmental\n\t\nFund Balance with Treasury\n$\n145,015\nTotal Intragovernmental\n145,015\nOther than Intragovernmental\nCash\n3,155\nAccounts Receivable, Net\n181,435\nTotal Other than Intragovernmental\n184,590\nTotal Non-entity Assets\n329,605\nTotal Entity Assets\n135,486,788\nTotal Assets\n$\n135,816,393\n92    \n    F Y 2 0 2 5 A G E N C Y F I N A N C I A",
+        "full_page_text_sha256": "4EF76CE88C96815CD1B12C9A1CB5EB100013685AEB923904B364BED9780C91EB"
+      },
+      "historical_allocation_instrument_verified": false
+    }
+  ],
+  "unresolved_comparisons": [
+    {
+      "question": "Relationship between $324.3 million agency representation and $500 million congressional allocation table",
+      "status": "UNRESOLVED"
+    },
+    {
+      "question": "Whether FY2026 allocation instrument under PL118-42 section 546(a)(1)(C) exists and its effective date",
+      "status": "UNVERIFIED"
+    },
+    {
+      "question": "Whether PL119-74 section 541(a)(1) altered or supplemented the agency allocation",
+      "status": "UNADJUDICATED"
+    },
+    {
+      "question": "Transaction-level obligation, payment, and statutory authority linkage",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "source_documents_verified": 2,
+  "historical_allocation_instrument_verified": false,
+  "legal_effect_adjudicated": false,
+  "execution_permission_admitted": false,
+  "modifies_prior_evidence": false
+}

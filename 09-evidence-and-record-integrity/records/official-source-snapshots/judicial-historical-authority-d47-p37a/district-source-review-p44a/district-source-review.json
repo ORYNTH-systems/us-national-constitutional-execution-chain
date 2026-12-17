@@ -1,0 +1,488 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P44A",
+    "successful_attempt":  "D47-C18-R137-P44A-R1",
+    "record_class":  "PRELIMINARY_DISTRICT_SOURCE_REVIEW",
+    "created_utc":  "2026-11-24T01:10:20.9659909Z",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "review_origin":  "EXTERNAL_ASSISTANT_SOURCE_EXAMINATION",
+    "independent_human_legal_review":  false,
+    "acquisition_archive_sha256":  "5103D88F6E20DF0F2F3DE708C30034B7DC1EE385A7FD74FA86EEAC8426B92A2A",
+    "protected_record_binding":  {
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/historical-authority-review.json":  "DA029D793DF5A8DD590636EFF319DD8135391FBB46E426EFBF8D6A57C7CBF965",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/directors-annual-report-2025-federal-bench.html":  "C4E184E4BAE6ACE6DED8A536435F36D6F34092260FBFE32B9D0EB40EA66DEB62",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-business-2024-bankruptcy-judgeships.html":  "472D2DF1E5E418F2B57A071CEF8C9C6F438D196E86060A2F47A9813ABCAAFD91",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/acquisition-manifest.json":  "D8AED52DC4E3F0CB8C74FE863966CFFEDB64C51B02F1984CFAA3C5229B7B4370",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-116publ325.pdf":  "0C51A43916543412270877FF52AA2365C55324F459FF07377BED8E3701F266C3",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/acquisition-manifest.json":  "1114EC254B94BF1504E599DA537F041048E9EDA95D6F344FBC35CC5C2BC6F372",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/temporal-dependency-correction.json":  "DBF292256BFA92B7BF35DFE7E793F7C99CCA7EE9B7A7C29882FF22E277420EA1",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-business-2025-bankruptcy-judgeships.html":  "2F54DA409528545915BE18A7B677034D9EB0E294D0B04C2EDD00ED60E938A087",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-119publ76.pdf":  "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-facts-and-figures-2025-table-1-1-index.html":  "474A6A82F4D6825B249C7526904D2B8ECFDE4B9C510DAAB3B14398489A35BD52",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-102publ361.pdf":  "601CF3457A886875202A51D4394DF2D348064DBD1BD1CCDA4CDDE62C8DE00BA0",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/institutional-baseline-review.json":  "31F447EA475D9003FC844E290D9DAEE4C827379A0C33B082E26C5E51B117947E",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-historical-dependency-reconciliation.json":  "0D4BB8ADE5EB2DADA740231EB9D44CEE119C771F57FF2C0B4F19565FCFFB0A62",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.pdf":  "0BACE81DF26895C6925ED3FB25231A270E264EB4C4954CF469F96980DE469758",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.htm":  "8F26CE32F2447289BB467BA37D0F826CFCF35B9BD9CF5F7AD24889FD6C33698D",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/statutory-predicate-reconciliation.json":  "B58AB4B07572E39CAF56947A794E4F68C933BD697844431C24C432112415D32A",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.htm":  "289A78C5C5052EAA0ADB6F8B60DCC51CB4554A48C4A6FC30D2B0E753E132537A",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-effective-date-d46c/conditional-effectivity-adjudication.json":  "E7362E2700D72E84B00FFD54989B1E4A26BDCDA1883238DA3818F04ECCAE557A",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-115publ72.pdf":  "F5AD7FEEFB1EDBBD8F9AEE7322F184D43482E95CA21B1873844AA2CB02E0EC68",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-112publ121.pdf":  "E4A46E19AAF17C219A750E9033BABA2471B1FB0DB0AE66A510B569509AD3AA19",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/statutory-dependency-register.json":  "AF207A10373A645225A3C557993AB2569D328C9AD29CF7BDF64F5A573E370015",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/intervening-amendment-review.json":  "4A221EA481AD46CA9C35A85AFCD057A37E7E00801BDFF67B9FCD4F0D4AF24FEF",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/acquisition-manifest.json":  "76339D08BB08209CF0299EC1DB1506F9DBC1F51115BE8F212DD9A0DC08798290",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-date-conflicts-d45h/date-adjudication-evidence.json":  "542ECBB264DFB53119519139E3772E3D484CEC64C7FE8A2E780BA6CF170F3DA8",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.htm":  "F1E6D25241D42CD10F6705A5853371E0D1A40E0639160F38032E69BB3CB98FEC",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.pdf":  "9F1868C0573F6A15068D7A3CEE9A6765E4BFAEEAA0DA89BFABF9367A69F1B9C4",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/district-statutory-applicability-matrix.json":  "618E25A038D0DB0F20BCD4F2E7EE72B65C7EF90CB5C641E8880E8CC71D021F52",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-109publ8.pdf":  "D5EF9F082347FCB15A221A518D04F7AEFF836423077922E233D36E55C77B08EB",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.pdf":  "2800A8D34079A7D776C71B860CCEFD8483C42145832C420186A425F23C6AAABA",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-facts-and-figures-2025-table-1-1.pdf":  "22739B508FB681EBF645E2FE7B7C93A1BA1DF07E90FCD415E67167834144F7D5"
+                                 },
+    "source_binding":  [
+                           {
+                               "id":  "P43B-S01",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/district-source-review-p44a/authorized-judgeships.html",
+                               "sha256":  "25B76239984931C08F000F4458B3AADD0D2AD6B41FA78404A20F13AB4506DA1B",
+                               "bytes":  243772,
+                               "requested_url":  "https://www.uscourts.gov/about-federal-courts/about-federal-judges/authorized-judgeships",
+                               "legal_admission":  false
+                           },
+                           {
+                               "id":  "P43B-S02",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/district-source-review-p44a/federal-judges-directory.html",
+                               "sha256":  "FF4E4D24BFA09972A3669983B4FEABE764CAB38D3858F530BCEF87222504BE3C",
+                               "bytes":  245860,
+                               "requested_url":  "https://www.uscourts.gov/about-federal-courts/about-federal-judges",
+                               "legal_admission":  false
+                           },
+                           {
+                               "id":  "P43B-S03",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/district-source-review-p44a/judgeships-data-table-index.html",
+                               "sha256":  "2FC6C90F3DAF08D3DA186DBA4B79A6DC64FADE0B6BB213B64FE6FCE8140E23F3",
+                               "bytes":  338943,
+                               "requested_url":  "https://www.uscourts.gov/data-table-topics/judgeships",
+                               "legal_admission":  false
+                           },
+                           {
+                               "id":  "P43B-S04",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/district-source-review-p44a/judicial-vacancies-archive.html",
+                               "sha256":  "BDFA128478B8A8D95262B36E262FAA800DE26BD0D7B2E1C6E3FF21318BB0039B",
+                               "bytes":  241608,
+                               "requested_url":  "https://www.uscourts.gov/data-news/judicial-vacancies/archive-judicial-vacancies",
+                               "legal_admission":  false
+                           }
+                       ],
+    "archive_artifact_binding":  {
+                                     "discovered-links.json":  "7F3367F2ECD94C4D029173E9290CE1E84C9817FA4CC6CBB51225DB1033B074C8",
+                                     "judicial-vacancies-archive.html":  "BDFA128478B8A8D95262B36E262FAA800DE26BD0D7B2E1C6E3FF21318BB0039B",
+                                     "authorized-judgeships.html":  "25B76239984931C08F000F4458B3AADD0D2AD6B41FA78404A20F13AB4506DA1B",
+                                     "judgeships-data-table-index.html":  "2FC6C90F3DAF08D3DA186DBA4B79A6DC64FADE0B6BB213B64FE6FCE8140E23F3",
+                                     "federal-judges-directory.html":  "FF4E4D24BFA09972A3669983B4FEABE764CAB38D3858F530BCEF87222504BE3C",
+                                     "acquisition-manifest.json":  "D065D30A57B4F99B7CD4E13973135BD190AF189E27FA18F7B5ABAD271A857A2D"
+                                 },
+    "source_findings":  [
+                            {
+                                "source":  "authorized-judgeships.html",
+                                "disposition":  "BROADER_NCEC_REFERENCE",
+                                "finding":  "General authorized judgeship references; individual bankruptcy office continuity not established.",
+                                "bankruptcy_appointment_evidence":  false,
+                                "bankruptcy_vacancy_evidence":  false
+                            },
+                            {
+                                "source":  "federal-judges-directory.html",
+                                "disposition":  "GENERAL_INSTITUTIONAL_REFERENCE",
+                                "finding":  "General federal judicial office classifications and appointment references.",
+                                "bankruptcy_appointment_evidence":  false,
+                                "bankruptcy_vacancy_evidence":  false
+                            },
+                            {
+                                "source":  "judgeships-data-table-index.html",
+                                "disposition":  "STATISTICAL_SOURCE_DISCOVERY",
+                                "finding":  "Judicial statistical publication discovery; individual office continuity not established.",
+                                "bankruptcy_appointment_evidence":  false,
+                                "bankruptcy_vacancy_evidence":  false
+                            },
+                            {
+                                "source":  "judicial-vacancies-archive.html",
+                                "disposition":  "BANKRUPTCY_APPLICABILITY_UNESTABLISHED",
+                                "finding":  "General judicial vacancy archive; bankruptcy-specific event coverage not established.",
+                                "bankruptcy_appointment_evidence":  false,
+                                "bankruptcy_vacancy_evidence":  false
+                            }
+                        ],
+    "correction_history":  {
+                               "original_attempt":  "D47-C18-R137-P44A",
+                               "failed_gate":  4,
+                               "failure_class":  "POWERSHELL_BOOLEAN_LITERAL",
+                               "corrected_attempt":  "D47-C18-R137-P44A-R1",
+                               "original_attempt_write_stage_reached":  false
+                           },
+    "discovery_accounting":  {
+                                 "total_references":  235,
+                                 "bankruptcy_related_references":  79,
+                                 "data_table_references":  7,
+                                 "individual_office_authority_sources_established":  0
+                             },
+    "circuit_summary":  [
+                            {
+                                "circuit":  1,
+                                "district_count":  1,
+                                "districts":  [
+                                                  "PR"
+                                              ],
+                                "preliminary_predicates":  2,
+                                "official_source_acquisition":  "PENDING"
+                            },
+                            {
+                                "circuit":  2,
+                                "district_count":  1,
+                                "districts":  [
+                                                  "NY-N"
+                                              ],
+                                "preliminary_predicates":  1,
+                                "official_source_acquisition":  "PENDING"
+                            },
+                            {
+                                "circuit":  3,
+                                "district_count":  2,
+                                "districts":  [
+                                                  "DE",
+                                                  "NJ"
+                                              ],
+                                "preliminary_predicates":  8,
+                                "official_source_acquisition":  "PENDING"
+                            },
+                            {
+                                "circuit":  4,
+                                "district_count":  5,
+                                "districts":  [
+                                                  "MD",
+                                                  "NC-E",
+                                                  "NC-M",
+                                                  "SC",
+                                                  "VA-E"
+                                              ],
+                                "preliminary_predicates":  7,
+                                "official_source_acquisition":  "PENDING"
+                            },
+                            {
+                                "circuit":  6,
+                                "district_count":  2,
+                                "districts":  [
+                                                  "MI-E",
+                                                  "TN-E"
+                                              ],
+                                "preliminary_predicates":  3,
+                                "official_source_acquisition":  "PENDING"
+                            },
+                            {
+                                "circuit":  9,
+                                "district_count":  1,
+                                "districts":  [
+                                                  "NV"
+                                              ],
+                                "preliminary_predicates":  1,
+                                "official_source_acquisition":  "PENDING"
+                            },
+                            {
+                                "circuit":  11,
+                                "district_count":  3,
+                                "districts":  [
+                                                  "FL-M",
+                                                  "FL-S",
+                                                  "GA-S"
+                                              ],
+                                "preliminary_predicates":  4,
+                                "official_source_acquisition":  "PENDING"
+                            }
+                        ],
+    "district_research_scope":  [
+                                    {
+                                        "district_code":  "PR",
+                                        "appointing_circuit":  1,
+                                        "preliminary_predicates":  2,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "NY-N",
+                                        "appointing_circuit":  2,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "DE",
+                                        "appointing_circuit":  3,
+                                        "preliminary_predicates":  7,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "NJ",
+                                        "appointing_circuit":  3,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "MD",
+                                        "appointing_circuit":  4,
+                                        "preliminary_predicates":  3,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "NC-E",
+                                        "appointing_circuit":  4,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "NC-M",
+                                        "appointing_circuit":  4,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "SC",
+                                        "appointing_circuit":  4,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "VA-E",
+                                        "appointing_circuit":  4,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "MI-E",
+                                        "appointing_circuit":  6,
+                                        "preliminary_predicates":  2,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "TN-E",
+                                        "appointing_circuit":  6,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "NV",
+                                        "appointing_circuit":  9,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "FL-M",
+                                        "appointing_circuit":  11,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "FL-S",
+                                        "appointing_circuit":  11,
+                                        "preliminary_predicates":  2,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    },
+                                    {
+                                        "district_code":  "GA-S",
+                                        "appointing_circuit":  11,
+                                        "preliminary_predicates":  1,
+                                        "circuit_mapping_status":  "RESEARCH_ROUTING",
+                                        "statutory_reference":  "28 USC 152(a)(1)",
+                                        "statutory_source_admission":  false,
+                                        "appointment_records_required":  true,
+                                        "reappointment_records_required":  true,
+                                        "vacancy_event_records_required":  true,
+                                        "vacancy_ordinal_reconciliation_required":  true,
+                                        "seat_allocation_records_required":  true,
+                                        "appointment_verified":  false,
+                                        "vacancy_verified":  false,
+                                        "seat_authority_certified":  false,
+                                        "execution_permission":  false
+                                    }
+                                ],
+    "unresolved_requirements":  [
+                                    "Circuit appointment and reappointment instruments",
+                                    "District-level authorized position accounting",
+                                    "Qualifying vacancy event dates and causes",
+                                    "Historical vacancy ordinal reconstruction",
+                                    "Temporary position continuity and lapse history",
+                                    "Historical statutory dependency closure",
+                                    "Delaware statutory cross-reference discrepancy",
+                                    "2012 reauthorization review compliance",
+                                    "Enactment date conflict",
+                                    "NARA provenance exception",
+                                    "Table 1.1 metadata exception"
+                                ],
+    "limitations":  {
+                        "historical_dependency_closure":  "PENDING",
+                        "delaware_xref":  "OBSERVED_UNRESOLVED",
+                        "reauthorization_compliance":  "NOT_VERIFIED",
+                        "enactment_date_conflict":  "OPEN_BLOCKED",
+                        "nara_provenance_exception":  "OPEN_BLOCKED",
+                        "table11_metadata_exception":  "OBSERVED_UNRESOLVED",
+                        "district_appointments_verified":  0,
+                        "district_vacancies_verified":  0,
+                        "district_seat_authority_certified":  0,
+                        "current_authorized_seats_certified":  false,
+                        "amendment_chain_certified":  false,
+                        "r137_formal_gate":  "NOT_VERIFIED",
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    }
+}

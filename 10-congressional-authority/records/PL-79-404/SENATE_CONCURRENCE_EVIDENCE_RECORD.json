@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "record_id": "NCEC-PL-79-404-SENATE-CONCURRENCE-001",
+  "case_id": "NCEC-PL-79-404",
+  "bill": "S. 7",
+  "congress": 79,
+  "chamber": "SENATE",
+  "action_date": "1946-05-27",
+  "action": "SENATE_CONCURRENCE_IN_HOUSE_AMENDMENT",
+  "source": {
+    "publisher": "United States Department of Justice",
+    "pdf_path": "10-congressional-authority/records/PL-79-404/acquisition-006-senate-concurrence-1946-05-27/DOJ_APA_CONGRESSIONAL_PROCEEDINGS_1946.pdf",
+    "pdf_sha256": "51b5fabd2b95d6fc9280618f614bf62f3b45538fce7fbed9ec83c8f8d1027b06",
+    "manifest_path": "10-congressional-authority/records/PL-79-404/acquisition-006-senate-concurrence-1946-05-27/acquisition-manifest.json",
+    "manifest_sha256": "51d1f6bf0b2fa33d181c772375a5f912e3ff8ec16aacfa57ba23ab020b031084",
+    "house_passage_record_path": "10-congressional-authority/records/PL-79-404/HOUSE_PASSAGE_EVIDENCE_RECORD.json",
+    "house_passage_record_sha256": "36871c8ff291f7040aa59c6f145462ab9d382b4d87f4fd4a61bb908b52b2af4c"
+  },
+  "evidence_anchors": [
+    {
+      "pdf_page": 124,
+      "event": "House amendment to S. 7 laid before Senate"
+    },
+    {
+      "pdf_page": 130,
+      "event": "Senator McCarran moves Senate concurrence"
+    },
+    {
+      "pdf_page": 131,
+      "event": "Presiding officer puts motion; motion agreed to"
+    }
+  ],
+  "adjudication": {
+    "house_amendment_received": "TEXT_VERIFIED",
+    "motion_to_concur": "TEXT_VERIFIED",
+    "motion_disposition": "AGREED_TO",
+    "senate_concurrence_in_house_amendment": "TEXT_VERIFIED",
+    "exact_enrolled_text_reconciliation": "NOT_VERIFIED",
+    "presentment": "NOT_VERIFIED",
+    "presidential_approval": "NOT_INDEPENDENTLY_VERIFIED",
+    "current_statutory_effect": "NOT_VERIFIED",
+    "delegated_execution": "NOT_VERIFIED"
+  },
+  "legal_boundary": {
+    "concurrence_is_not_presentment": true,
+    "concurrence_is_not_presidential_approval": true,
+    "historical_statute_is_not_current_delegation": true,
+    "execution_permission_admitted": false
+  },
+  "status": "SENATE_CONCURRENCE_TEXT_VERIFIED_ENROLLMENT_PENDING"
+}

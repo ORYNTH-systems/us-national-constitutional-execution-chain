@@ -1,0 +1,83 @@
+{
+  "batch": "191A-55",
+  "title": "CEQ regulatory effective-date and authority reconciliation",
+  "source_manifest_sha256": "1B4DEA57F90A4202B5CC0EB97F2BECACF55B160EDAD08A6194BB82E94AF9C236",
+  "findings": [
+    {
+      "id": "CEQ-001",
+      "source": "2025-03014",
+      "pdf_pages": [
+        1,
+        7
+      ],
+      "finding": "Interim final rule removed and reserved CEQ 40 CFR parts 1500 through 1508.",
+      "effective_date": "2025-04-11",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "id": "CEQ-002",
+      "source": "C1-2025-03014",
+      "pdf_pages": [
+        1
+      ],
+      "finding": "Correction changed an inconsistent comment deadline reference from April 11 to March 27, 2025; not the rule effective date.",
+      "effective_date": null,
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "id": "CEQ-003",
+      "source": "2025-04640",
+      "pdf_pages": [
+        1
+      ],
+      "finding": "Correction added cited statutory and executive authority to the words of issuance.",
+      "effective_date": "2025-04-11",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "id": "CEQ-004",
+      "source": "2026-00178",
+      "pdf_pages": [
+        1
+      ],
+      "finding": "Final rule adopted the February 2025 interim removal without changes.",
+      "effective_date": "2026-01-08",
+      "status": "SOURCE_SUPPORTED"
+    },
+    {
+      "id": "CEQ-005",
+      "source": "2026-00178",
+      "pdf_pages": [
+        5,
+        12
+      ],
+      "finding": "CEQ states its rescission did not itself change agency-specific NEPA implementing procedures; individual agency procedures and revisions require separate examination.",
+      "effective_date": null,
+      "status": "SOURCE_SUPPORTED_WITH_AGENCY_SPECIFIC_REVIEW_REQUIRED"
+    },
+    {
+      "id": "CEQ-006",
+      "source": "2026-00178",
+      "pdf_pages": [
+        1,
+        5,
+        12
+      ],
+      "finding": "CEQ removal does not itself establish repeal of NEPA or 15 USC 4659(d)(2), nor resolve how that statute's reference to 40 CFR 1501.4 or successor regulation operates.",
+      "effective_date": null,
+      "status": "LEGAL_INTERPRETATION_HOLD"
+    }
+  ],
+  "source_supported_count": 5,
+  "legal_interpretation_hold_count": 1,
+  "unresolved": [
+    "Historical text of 40 CFR 1501.4 at the relevant statutory incorporation date",
+    "Effect of statutory reference after CEQ regulatory removal",
+    "Any legally applicable successor regulation",
+    "Commerce agency-specific NEPA procedures and effective dates",
+    "Project-specific categorical exclusion applicability"
+  ],
+  "current_law_as_of_2026_11_17_fully_verified": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

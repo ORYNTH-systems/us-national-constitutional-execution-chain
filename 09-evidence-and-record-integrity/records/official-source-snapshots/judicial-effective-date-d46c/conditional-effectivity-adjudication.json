@@ -1,0 +1,65 @@
+{
+  "schema": "NCEC_D46C_CONDITIONAL_EFFECTIVITY_V1",
+  "conflict_id": "NCEC-D45-PL119-76-ENACTMENT-DATE-001",
+  "public_law": "119-76",
+  "statutory_source": {
+    "path": "judicial-date-conflicts-d45c/govinfo-public-law.pdf",
+    "sha256": "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE",
+    "section": "6",
+    "pdf_pages": [
+      5,
+      6
+    ],
+    "continuation_page_6_lines": [
+      8,
+      9
+    ]
+  },
+  "prior_adjudication": {
+    "path": "judicial-date-conflicts-d45h/date-adjudication-evidence.json",
+    "sha256": "542ECBB264DFB53119519139E3772E3D484CEC64C7FE8A2E780BA6CF170F3DA8",
+    "supported_approval_date": "2026-02-06",
+    "source_conflict": "OPEN_BLOCKED",
+    "controlling_enactment_date_admitted": false
+  },
+  "verified_text_predicates": {
+    "general_quarter_rule": true,
+    "section3_exception": true,
+    "section3_october_threshold": true,
+    "section3_case_scope": true,
+    "section4_exception": true,
+    "section4_case_scope": true,
+    "section4_fee_scope": true,
+    "section4_disbursement_scope": true
+  },
+  "conditional_findings": {
+    "section_5": {
+      "rule": "SECTION_6_A_GENERAL",
+      "conditional_effective_date": "2026-04-01",
+      "exception_in_section_6_b_identified": false,
+      "individual_office_effect_determined": false
+    },
+    "section_3": {
+      "rule": "SECTION_6_B_1",
+      "conditional_case_commencement_threshold": "2026-10-01",
+      "case_scope": "CHAPTER_7_OR_QUALIFYING_CONVERSION_TO_CHAPTER_7"
+    },
+    "section_4": {
+      "rule": "SECTION_6_B_2",
+      "conditional_case_reference_date": "2026-04-01",
+      "case_scope": "CHAPTER_11_COMMENCED_OR_PENDING",
+      "fee_application": "DISBURSEMENTS_IN_QUARTERS_BEGINNING_ON_OR_AFTER_ENACTMENT",
+      "individual_fee_liability_determined": false
+    }
+  },
+  "restrictions": {
+    "original_govinfo_conflict": "OPEN_BLOCKED",
+    "effective_date_certified": false,
+    "amendment_chain_certified": false,
+    "historical_target_reconciliation": "PENDING",
+    "judicial_seat_totals_certified": 0,
+    "formal_admission": false,
+    "execution_permission": false
+  },
+  "next_gate": "D47_EXACT_AMENDMENT_TARGET_RECONCILIATION"
+}

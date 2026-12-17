@@ -1,0 +1,13 @@
+provision_id,subject,gate_id,legal_reference_candidate,actor_candidate,mechanism,source_pdf_pages,source_anchor_found,full_subsection_verified,current_law_verified,actor_delegation_verified,specific_transaction_verified
+CHIPS-PROV-001,Commerce semiconductor fund appropriation,ARTI-GATE-013,"Division A, section 102(a)",Department of Commerce,DIRECT_APPROPRIATION_CANDIDATE,"8,9",True,False,False,False,False
+CHIPS-PROV-002,Defense semiconductor fund appropriation,ARTI-GATE-013,"Division A, section 102(b)",Department of Defense,DIRECT_APPROPRIATION_CANDIDATE,10,True,False,False,False,False
+CHIPS-PROV-003,NSF semiconductor workforce appropriation,ARTI-GATE-013,"Division A, section 102(d)",National Science Foundation,DIRECT_APPROPRIATION_CANDIDATE,13,True,False,False,False,False
+CHIPS-PROV-004,Semiconductor award restrictions,ARTI-GATE-014,Amendments to 15 U.S.C. 4652,Secretary of Commerce,AWARD_CONDITION_CANDIDATE,17,True,False,False,False,False
+CHIPS-PROV-005,Required foreign-expansion agreement,ARTI-GATE-014,15 U.S.C. 4652(a)(6)(C),Secretary of Commerce and covered entity,PRE_AWARD_AGREEMENT_CANDIDATE,19,True,False,False,False,False
+CHIPS-PROV-006,Violation and recovery process,ARTI-GATE-014,15 U.S.C. 4652(a)(6)(C),Secretary of Commerce,ENFORCEMENT_CANDIDATE,"20,21",True,False,False,False,False
+CHIPS-PROV-007,Mature-node funding authorization,ARTI-GATE-013,15 U.S.C. 4652(e)(6),Secretary of Commerce,AUTHORIZATION_OF_APPROPRIATIONS_CANDIDATE,22,True,False,False,False,False
+CHIPS-PROV-008,Loan and guarantee advance budget authority,ARTI-GATE-013,15 U.S.C. 4652(g)(7),Secretary of Commerce,LOAN_BUDGET_CONDITION_CANDIDATE,23,True,False,False,False,False
+CHIPS-PROV-009,Inspector General audit,ARTI-GATE-015,15 U.S.C. 4652(h),Commerce Inspector General,OVERSIGHT_DUTY_CANDIDATE,"23,24",True,False,False,False,False
+CHIPS-PROV-010,Additional Commerce agreement powers,ARTI-GATE-019,15 U.S.C. 4659,Secretary of Commerce,STATUTORY_POWER_CANDIDATE,25,True,False,False,False,False
+CHIPS-PROV-011,APA exclusions for specified Secretary functions,ARTI-GATE-016,Amendments to 15 U.S.C. 4652,Secretary of Commerce,PROCEDURAL_EXCLUSION_CANDIDATE,18,True,False,False,False,False
+CHIPS-PROV-012,Congressional notification following violation,ARTI-GATE-015,15 U.S.C. 4652(a)(6),Secretary of Commerce,NOTIFICATION_DUTY_CANDIDATE,"20,21",True,False,False,False,False

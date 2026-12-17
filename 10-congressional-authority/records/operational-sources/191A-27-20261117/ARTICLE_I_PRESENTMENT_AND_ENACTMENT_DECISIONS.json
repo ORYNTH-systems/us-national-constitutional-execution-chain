@@ -1,0 +1,209 @@
+{
+  "step": "191A-27",
+  "classification": "ARTICLE_I_SECTION_7_ENACTMENT_AUTHORITY_DECISIONS",
+  "prior_decisions_sha256": "6CE7A717372550F3EABBB6F85DAD8A0BD2D63E8EE27F686BF848D43E2AE145CF",
+  "operational_crosswalk_sha256": "5CB7BE761E3AAA904212FA51616794C429BDB2E1A355C3183B600BA11E5CDB2A",
+  "record_count": 5,
+  "records": [
+    {
+      "gate_id": "ARTI-GATE-008",
+      "stage": "Enrollment and presentment",
+      "constitutional_source": "Article I Section 7 Clauses 2 and 3",
+      "responsible_actors": [
+        "House and Senate",
+        "Authorized enrollment and transmission officers",
+        "President"
+      ],
+      "required_evidence": [
+        "Authenticated final text approved by both chambers",
+        "Official House passage record",
+        "Official Senate passage record",
+        "Evidence of identical final text",
+        "Enrollment authentication",
+        "Evidence and date of presidential presentment"
+      ],
+      "legal_effect": "A qualifying measure is presented to the President for constitutional disposition.",
+      "blocking_conditions": [
+        "Final chamber texts differ",
+        "Final passage is not established",
+        "Presentment is required but not established",
+        "Measure type or constitutional exception is unresolved"
+      ],
+      "distinctions": [
+        "Enrollment is an administrative authentication process.",
+        "Presentment is a constitutional requirement for ordinary bills.",
+        "Article V amendment proposals are not presented for presidential approval."
+      ],
+      "authority_classification": "CONSTITUTIONAL_TEXT_WITH_ANALYTICAL_INTERPRETATION",
+      "constitutional_text_reconciliation": "FURTHER_CLAUSE_REVIEW_REQUIRED",
+      "specific_event_verified": false,
+      "judicial_precedent_review_complete": false,
+      "enactment_admitted_for_specific_measure": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-009",
+      "stage": "Presidential approval by signature",
+      "constitutional_source": "Article I Section 7 Clause 2",
+      "responsible_actors": [
+        "President"
+      ],
+      "required_evidence": [
+        "Identified enrolled measure",
+        "Presidential approval or authenticated signing record",
+        "Enactment date",
+        "Official public-law or equivalent authoritative record when available"
+      ],
+      "legal_effect": "A constitutionally presented and approved bill becomes law.",
+      "blocking_conditions": [
+        "Presidential approval unverified",
+        "Measure identity mismatch",
+        "Presentment history inconsistent or incomplete"
+      ],
+      "distinctions": [
+        "The date a law is enacted is not necessarily the date every provision becomes effective.",
+        "An executive signing statement does not independently change enacted statutory text."
+      ],
+      "authority_classification": "CONSTITUTIONAL_TEXT_WITH_ANALYTICAL_INTERPRETATION",
+      "constitutional_text_reconciliation": "FURTHER_CLAUSE_REVIEW_REQUIRED",
+      "specific_event_verified": false,
+      "judicial_precedent_review_complete": false,
+      "enactment_admitted_for_specific_measure": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-010",
+      "stage": "Presidential return veto",
+      "constitutional_source": "Article I Section 7 Clause 2",
+      "responsible_actors": [
+        "President",
+        "House of origin",
+        "Other chamber if reconsideration succeeds"
+      ],
+      "required_evidence": [
+        "Identified presented bill",
+        "Authenticated presidential objections",
+        "Return to the originating chamber",
+        "Official chamber journal entry",
+        "Subsequent reconsideration record if any"
+      ],
+      "legal_effect": "A returned veto prevents enactment by ordinary presidential approval; Congress may reconsider.",
+      "blocking_conditions": [
+        "Return and objections not established",
+        "Incorrect measure or originating chamber",
+        "Purported veto outside applicable constitutional conditions"
+      ],
+      "distinctions": [
+        "A return veto is distinct from a pocket veto.",
+        "A presidential veto is not the final legal outcome if Congress subsequently overrides it."
+      ],
+      "authority_classification": "CONSTITUTIONAL_TEXT_WITH_ANALYTICAL_INTERPRETATION",
+      "constitutional_text_reconciliation": "FURTHER_CLAUSE_REVIEW_REQUIRED",
+      "specific_event_verified": false,
+      "judicial_precedent_review_complete": false,
+      "enactment_admitted_for_specific_measure": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-011",
+      "stage": "Congressional veto override",
+      "constitutional_source": "Article I Section 7 Clause 2",
+      "responsible_actors": [
+        "House of origin",
+        "Second chamber"
+      ],
+      "required_evidence": [
+        "Authenticated returned veto and objections",
+        "Originating chamber reconsideration",
+        "Two-thirds approval in originating chamber",
+        "Second chamber reconsideration",
+        "Two-thirds approval in second chamber",
+        "Yeas and nays and member names entered in each chamber journal"
+      ],
+      "legal_effect": "After constitutionally sufficient reconsideration and approval in both chambers, the bill becomes law despite the veto.",
+      "blocking_conditions": [
+        "Either chamber fails the constitutional override threshold",
+        "Quorum or voting record not established",
+        "Required journal entries not established",
+        "Different measure identity or text"
+      ],
+      "distinctions": [
+        "The constitutional threshold is two-thirds of members voting with a quorum present, under established interpretation.",
+        "An override vote in only one chamber is insufficient.",
+        "The override is not a new presidential signature."
+      ],
+      "authority_classification": "CONSTITUTIONAL_TEXT_WITH_ANALYTICAL_INTERPRETATION",
+      "constitutional_text_reconciliation": "FURTHER_CLAUSE_REVIEW_REQUIRED",
+      "specific_event_verified": false,
+      "judicial_precedent_review_complete": false,
+      "enactment_admitted_for_specific_measure": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-012",
+      "stage": "Presidential inaction and adjournment",
+      "constitutional_source": "Article I Section 7 Clause 2",
+      "responsible_actors": [
+        "President",
+        "House of origin",
+        "Congress"
+      ],
+      "required_evidence": [
+        "Authenticated date of presentment",
+        "Ten-day computation excluding Sundays",
+        "Evidence that the bill was neither signed nor returned within the period",
+        "Congressional session and adjournment records",
+        "Evidence bearing on whether adjournment prevented return",
+        "Judicial authority where the adjournment-return question is disputed"
+      ],
+      "legal_effect": "A bill ordinarily becomes law after ten days, Sundays excepted, without presidential return; if congressional adjournment prevents return, the Constitution provides a different result.",
+      "blocking_conditions": [
+        "Presentment date unknown",
+        "Ten-day computation unverified",
+        "Return or signature status unknown",
+        "Adjournment-prevention question unresolved"
+      ],
+      "distinctions": [
+        "Ten days means ten days excluding Sundays, not ten business days.",
+        "Not every congressional recess or adjournment automatically prevents return.",
+        "Pocket-veto analysis requires the facts of adjournment and relevant judicial precedent.",
+        "A law's effective date remains a separate question."
+      ],
+      "authority_classification": "CONSTITUTIONAL_TEXT_WITH_ANALYTICAL_INTERPRETATION",
+      "constitutional_text_reconciliation": "FURTHER_CLAUSE_REVIEW_REQUIRED",
+      "specific_event_verified": false,
+      "judicial_precedent_review_complete": false,
+      "enactment_admitted_for_specific_measure": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "cross_cutting_controls": {
+    "measure_identity": "MUST_MATCH_ACROSS_ALL_STAGES",
+    "identical_bicameral_text": "REQUIRED_FOR_ORDINARY_ENACTMENT",
+    "presentment": "REQUIRED_UNLESS_CONSTITUTIONAL_EXCEPTION",
+    "veto_override": "BOTH_CHAMBERS_REQUIRED",
+    "presidential_inaction": "TIME_AND_ADJOURNMENT_EVIDENCE_REQUIRED",
+    "enactment_date": "DISTINCT_FROM_EFFECTIVE_DATE",
+    "statutory_implementation": "SEPARATE_AUTHORITY_CHAIN"
+  },
+  "unresolved_research": [
+    "Exact current chamber enrollment and message procedures",
+    "The Pocket Veto Case and Wright v. United States",
+    "Override vote counting and quorum precedents",
+    "Official publication and public-law authentication",
+    "Article I Section 7 Clause 3 exceptions and judicial interpretation",
+    "Statutory effective-date and commencement rules"
+  ],
+  "limitations": [
+    "This is an analytical authority model, not a determination about a particular bill.",
+    "Specific enactment requires independently verifiable primary records.",
+    "Unresolved constitutional or judicial questions remain unadjudicated."
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

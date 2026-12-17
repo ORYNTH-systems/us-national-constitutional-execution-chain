@@ -1,0 +1,78 @@
+{
+    "schema":  "NCEC_D45C_ACQUISITION_V1",
+    "conflict_id":  "NCEC-D45-PL119-76-ENACTMENT-DATE-001",
+    "execution_mode":  "BOUNDED_NETWORK_ACQUISITION",
+    "acquisition_sources":  [
+                                {
+                                    "record_id":  "D45C-S01",
+                                    "source_role":  "OFFICIAL_PUBLIC_LAW_PDF",
+                                    "requested_url":  "https://www.govinfo.gov/content/pkg/PLAW-119publ76/pdf/PLAW-119publ76.pdf",
+                                    "final_url":  "https://www.govinfo.gov/content/pkg/PLAW-119publ76/pdf/PLAW-119publ76.pdf",
+                                    "redirects":  [
+
+                                                  ],
+                                    "retrieval_utc":  "2026-11-23T03:56:49.6840754Z",
+                                    "http_status":  200,
+                                    "content_type":  "application/pdf",
+                                    "byte_count":  195891,
+                                    "sha256":  "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE",
+                                    "local_filename":  "govinfo-public-law.pdf",
+                                    "acquisition_status":  "ACQUIRED",
+                                    "failure":  null,
+                                    "reported_date":  null,
+                                    "date_extraction_status":  "NOT_PERFORMED",
+                                    "independent_date_certification":  false
+                                },
+                                {
+                                    "record_id":  "D45C-S02",
+                                    "source_role":  "OFFICIAL_PACKAGE_METADATA",
+                                    "requested_url":  "https://www.govinfo.gov/metadata/pkg/PLAW-119publ76/mods.xml",
+                                    "final_url":  "https://www.govinfo.gov/metadata/pkg/PLAW-119publ76/mods.xml",
+                                    "redirects":  [
+
+                                                  ],
+                                    "retrieval_utc":  "2026-11-23T03:56:49.8148194Z",
+                                    "http_status":  200,
+                                    "content_type":  "application/xml",
+                                    "byte_count":  15876,
+                                    "sha256":  "6DD3C02FB6EC6948477A5A4A8DBF11BD786554E5A44881180C6220B83964001C",
+                                    "local_filename":  "govinfo-metadata.xml",
+                                    "acquisition_status":  "ACQUIRED",
+                                    "failure":  null,
+                                    "reported_date":  null,
+                                    "date_extraction_status":  "NOT_PERFORMED",
+                                    "independent_date_certification":  false
+                                },
+                                {
+                                    "record_id":  "D45C-S03",
+                                    "source_role":  "INDEPENDENT_LEGISLATIVE_CHRONOLOGY",
+                                    "requested_url":  "https://www.congress.gov/bill/119th-congress/senate-bill/3424/actions",
+                                    "final_url":  "https://www.congress.gov/bill/119th-congress/senate-bill/3424/actions",
+                                    "redirects":  [
+
+                                                  ],
+                                    "retrieval_utc":  "2026-11-23T03:56:49.9645230Z",
+                                    "http_status":  403,
+                                    "content_type":  "text/html; charset=UTF-8",
+                                    "byte_count":  0,
+                                    "sha256":  null,
+                                    "local_filename":  null,
+                                    "acquisition_status":  "ACQUISITION_BLOCKED",
+                                    "failure":  "HTTP_STATUS_403",
+                                    "reported_date":  null,
+                                    "date_extraction_status":  "NOT_PERFORMED",
+                                    "independent_date_certification":  false
+                                }
+                            ],
+    "requested_sources":  3,
+    "acquired_sources":  2,
+    "presidential_approval_record_status":  "NOT_INDEPENDENTLY_ACQUIRED",
+    "source_date_reconciliation":  "OPEN_BLOCKED",
+    "d45b_register_unchanged":  true,
+    "controlling_enactment_date":  null,
+    "section_5_effective_date_certified":  false,
+    "amendment_chain_certified":  false,
+    "current_authorized_seat_counts_verified":  0,
+    "formal_admission":  false,
+    "execution_permission":  false
+}

@@ -1,0 +1,828 @@
+{
+  "step": "191A-16",
+  "scope": "Article I Sections 1-5",
+  "source_hashes": {
+    "constitutional_matrix": "C3CE9470B96D059184C7C577F94565668DB98497CC11B095EA13CE11485F21D7",
+    "operational_crosswalk": "9A2BE5FAD4C447C70A56B7E585ADBD4B6E9383B7A72C1DE2390831CA16F49004",
+    "house_rules": "2B13BE7C56689C1A5C225B6ECFE7C5C646227E4F68DD2F66247B3BE38BEA90D6",
+    "senate_rules_2022": "EDA1311B19F515DB973FA73044B9C868CF6E41C962C076B6AB6102861891212E"
+  },
+  "review_count": 11,
+  "records": [
+    {
+      "review_id": "ARTI-ADJ-A01",
+      "title": "Vesting of legislative power",
+      "constitutional_anchor_candidate": "Article I Section 1",
+      "legal_question": "Congress consists of House and Senate",
+      "linked_operational_records": [
+        "ARTI-OP-001",
+        "ARTI-OP-002"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "House of Representatives",
+          "hits": [
+            {
+              "pdf_page": 1,
+              "excerpt": "RULES \nof the \nHOUSE OF REPRESENTATIVES \nONE HUNDRED NINETEENTH CONGRESS \nPREPARED BY \nKevin F. McCumber \nClerk of the House of Representatives \nJANUARY 16, 2025 \n(Rev. 1–16–25) \nVerDate dec 05 2003 \n15:17 Jan 06, 2025\nJkt 000000\nPO 00000\nFrm 00001\nFmt 0204\nSfmt 0204\nF:\\JSMITH\\PUBLICATIONS\\PAMPHLET\\119TH\\20250106COVER_V1\nJASON"
+            },
+            {
+              "pdf_page": 1,
+              "excerpt": "RULES \nof the \nHOUSE OF REPRESENTATIVES \nONE HUNDRED NINETEENTH CONGRESS \nPREPARED BY \nKevin F. McCumber \nClerk of the House of Representatives \nJANUARY 16, 2025 \n(Rev. 1–16–25) \nVerDate dec 05 2003 \n15:17 Jan 06, 2025\nJkt 000000\nPO 00000\nFrm 00001\nFmt 0204\nSfmt 0204\nF:\\JSMITH\\PUBLICATIONS\\PAMPHLET\\119TH\\20250106COVER_V1\nJASON"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "1 \nRULES OF THE HOUSE OF REPRESENTATIVES \nONE HUNDRED NINETEENTH CONGRESS \nRULE I \nTHE SPEAKER \nApproval of the Journal \n1. The Speaker shall take the Chair \non every legislative day precisely at \nthe hour to which the House last ad-\njourned \nand \nimmediately \ncall \nthe \nHouse to order. Having examined and \napproved the Journal of the last day’s \nproceedings, the Speaker shall an-\nnounce"
+            },
+            {
+              "pdf_page": 5,
+              "excerpt": "HOUSE OF REPRESENTATIVES\n3 \nRule II, clause 8 \nRule II, clause 3 \nSergeant-at-Arms \n3. (a) The Sergeant-at-Arms shall at-\ntend the House during its sittings and \nmaintain order under the direction of \nthe Speaker or other presiding officer. \nThe Sergeant-at-Arms shall execute \nthe commands of the House, and all \nprocesses issued by authority thereof, \ndirected to the Serg"
+            },
+            {
+              "pdf_page": 7,
+              "excerpt": "HOUSE OF REPRESENTATIVES\n5 \nRule VII, clause 6 \nRule IV, clause 6 \nvidual, which may include their visi-\ntors. No other person shall be admitted \nto this section. \nProhibition on campaign contributions \n7. A Member, Delegate, Resident \nCommissioner, officer, or employee of \nthe House, or any other person entitled \nto admission to the Hall of the House \nor rooms leading th"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "Senate",
+          "hits": [
+            {
+              "pdf_page": 1,
+              "excerpt": "U.S. GOVERNMENT PUBLISHING OFFICE\nWASHINGTON :\n1\n47–305 ★(Star Print)\nSENATE\n\"\n!\n117th Congress\n2d Session\nDocument\n117–9\n2022\nSTANDING RULES OF THE SENATE\nPRINTED UNDER THE AUTHORITY OF S. RES 673, 117TH CONGRESS\nJune 14, 2022.—Ordered to be printed\nAvailable on http://www.govinfo.gov"
+            },
+            {
+              "pdf_page": 1,
+              "excerpt": "U.S. GOVERNMENT PUBLISHING OFFICE\nWASHINGTON :\n1\n47–305 ★(Star Print)\nSENATE\n\"\n!\n117th Congress\n2d Session\nDocument\n117–9\n2022\nSTANDING RULES OF THE SENATE\nPRINTED UNDER THE AUTHORITY OF S. RES 673, 117TH CONGRESS\nJune 14, 2022.—Ordered to be printed\nAvailable on http://www.govinfo.gov"
+            },
+            {
+              "pdf_page": 2,
+              "excerpt": "ector and Chief Counsel\nS. RES. 673\nAuthorizing the Committee on Rules and Administration to prepare a revised edi-\ntion of the Standing Rules of the Senate as a Senate document.\nIN THE SENATE OF THE UNITED STATES\nMs. Klobuchar (for herself and Mr. Blunt) submitted the following resolution; which\nwas considered and agreed to\nJune 14, 2022\nRESOLUTION\nAuthorizing the Committee on Rules and Administration to prepare a revised\nedition of the Standing Rules of the Senate as a Senate document.\nResolved,\nSEC"
+            },
+            {
+              "pdf_page": 2,
+              "excerpt": "ief Counsel\nS. RES. 673\nAuthorizing the Committee on Rules and Administration to prepare a revised edi-\ntion of the Standing Rules of the Senate as a Senate document.\nIN THE SENATE OF THE UNITED STATES\nMs. Klobuchar (for herself and Mr. Blunt) submitted the following resolution; which\nwas considered and agreed to\nJune 14, 2022\nRESOLUTION\nAuthorizing the Committee on Rules and Administration to prepare a revised\nedition of the Standing Rules of the Senate as a Senate document.\nResolved,\nSECTION 1. PRIN"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "(iii)\nC\nO\nN\nT\nE\nN\nT\nS\nSTANDING RULES OF THE SENATE\nRule\nPage\nI.\nAppointment of a Senator to the Chair .............................\n1\nII.\nPresentation of credentials and questions of privilege .....\n1\nIII.\nOaths ....................................................................................\n3\nIV.\nCommencement of daily sessions .......................................\n3\nV.\nSuspension and amendm"
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A02",
+      "title": "House composition and elections",
+      "constitutional_anchor_candidate": "Article I Section 2",
+      "legal_question": "House membership, qualifications, election and vacancies",
+      "linked_operational_records": [
+        "ARTI-OP-001",
+        "ARTI-OP-003"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "Members",
+          "hits": [
+            {
+              "pdf_page": 2,
+              "excerpt": "III\nC O N T E N T S \nPage \nRULE I.— The Speaker \n1 \nII.— Other Officers and Officials \n2 \nIII.— The Members, Delegates, and Resident Commissioner of Puerto \nRico\n4\nIV.— The Hall of the House \n4 \nV.— Broadcasting the House \n5 \nVI.— Official Reporters and News Media Galleries \n5 \nVII.— Records of the House \n5 \nVIII.— Response to Subpoenas \n6 \nIX.— Questions of Privilege \n6 \nX.— Organization of Committees \n6 \nXI.— Procedures of Committees and Unfinished Bu"
+            },
+            {
+              "pdf_page": 2,
+              "excerpt": "of Official Funds \n42 \nXXV.— Limitations on Outside Earned Income and Acceptance of Gifts \n43 \nXXVI.— Financial Disclosure \n47 \nXXVII.— Disclosure by Members and Staff of Employment Negotiations \n47 \nXXVIII.— [Reserved] \n48\nXXIX.— General Provisions \n48 \n34"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "B) As soon as practicable after the \nelection of the Speaker and whenever \nappropriate thereafter, the Speaker \nshall deliver to the Clerk a list of \nMembers in the order in which each \nshall act as Speaker pro tempore under \nsubdivision (A). \n(C) For purposes of subdivision (A), a \nvacancy in the Office of Speaker may \nexist by reason of the physical inabil-\nity of the Speaker to discharge the du-\nties of the office. \nOther responsibilities \n9. The Speaker, in consultation with \nthe Minority Leader, s"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "all appoint all se-\nlect, joint, and conference committees \nordered by the House. At any time \nafter an original appointment, the \nSpeaker may remove Members, Dele-\ngates, or the Resident Commissioner \nfrom, or appoint additional Members, \nDelegates, or the Resident Commis-\nsioner to, a select or conference com-\nmittee. In appointing Members, Dele-\ngates, or the Resident Commissioner to \nconference committees, the Speaker \nshall appoint no less than a majority \nwho generally supported the House po-\nsit"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "e 2 \nRule I, clause 12 \n(1) postpone the time for recon-\nvening within the limits of clause 4, \nsection 5, article I of the Constitu-\ntion and notify Members, Delegates, \nand the Resident Commissioner ac-\ncordingly; or \n(2) reconvene the House before the \ntime previously appointed solely to \ndeclare the House in recess within \nthe limits of clause 4, section 5, arti-\ncle I of the Constitution and notify \nMembers, Delegates, and the Resi-\ndent Commissioner accordingly. \n(d) The Speaker may convene the"
+            }
+          ]
+        },
+        {
+          "search_term": "Delegates",
+          "hits": [
+            {
+              "pdf_page": 2,
+              "excerpt": "III\nC O N T E N T S \nPage \nRULE I.— The Speaker \n1 \nII.— Other Officers and Officials \n2 \nIII.— The Members, Delegates, and Resident Commissioner of Puerto \nRico\n4\nIV.— The Hall of the House \n4 \nV.— Broadcasting the House \n5 \nVI.— Official Reporters and News Media Galleries \n5 \nVII.— Records of the House \n5 \nVIII.— Response to Subpoenas \n6 \nIX.— Questions of Privilege \n6 \nX.— Organization of Committees \n6 \nXI.— Procedures of Committees and Unfinished Business \n17"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "ime \nafter an original appointment, the \nSpeaker may remove Members, Dele-\ngates, or the Resident Commissioner \nfrom, or appoint additional Members, \nDelegates, or the Resident Commis-\nsioner to, a select or conference com-\nmittee. In appointing Members, Dele-\ngates, or the Resident Commissioner to \nconference committees, the Speaker \nshall appoint no less than a majority \nwho generally supported the House po-\nsition as determined by the Speaker, \nshall name those who are primarily re-\nsponsible for the"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "I, clause 12 \n(1) postpone the time for recon-\nvening within the limits of clause 4, \nsection 5, article I of the Constitu-\ntion and notify Members, Delegates, \nand the Resident Commissioner ac-\ncordingly; or \n(2) reconvene the House before the \ntime previously appointed solely to \ndeclare the House in recess within \nthe limits of clause 4, section 5, arti-\ncle I of the Constitution and notify \nMembers, Delegates, and the Resi-\ndent Commissioner accordingly. \n(d) The Speaker may convene the \nHouse in a"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "usly appointed solely to \ndeclare the House in recess within \nthe limits of clause 4, section 5, arti-\ncle I of the Constitution and notify \nMembers, Delegates, and the Resi-\ndent Commissioner accordingly. \n(d) The Speaker may convene the \nHouse in a place at the seat of govern-\nment other than the Hall of the House \nif, in the opinion of the Speaker, the \npublic interest shall warrant it. \n(e) During any recess or adjournment \nof not more than three days, if in the \nopinion of the Speaker the public in-"
+            },
+            {
+              "pdf_page": 6,
+              "excerpt": "nfiden-\ntiality, advising staff of relevant \nlaws and policies, and protecting in-\nformation \nprovided \nby \nwhistle-\nblowers. \nRULE III \nTHE MEMBERS, DELEGATES, AND \nRESIDENT COMMISSIONER OF PUERTO \nRICO \nVoting \n1. Every Member shall be present \nwithin the Hall of the House during its \nsittings, unless excused or necessarily \nprevented, and shall vote on each ques-\ntion put, unless having a direct per-\nsonal or pecuniary interest in the \nevent of such question. \n2. (a) A Member may not authorize \nany ot"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "House of Representatives",
+          "hits": [
+            {
+              "pdf_page": 9,
+              "excerpt": "tions from the\nheads of Departments, and other communications addressed to the\nSenate, and such bills, joint resolutions, and other messages from\nthe House of Representatives as may remain upon his table from\nany previous day’s session undisposed of. The Presiding Officer on\ndemand of any Senator shall then call for, in the following order:\nThe presentation of petitions and memorials.\nReports of committees.\nThe introduction of bills and joint resolutions.\nThe submission of other resolutions.\nAll of which shall be recei"
+            },
+            {
+              "pdf_page": 9,
+              "excerpt": "it shall be in\norder at any time for a Senator to move to lay, before the Senate,\nany bill or other matter sent to the Senate by the President or the\nHouse of Representatives for appropriate action allowed under the\nrules and any question pending at that time shall be suspended for\nthis purpose. Any motion so made shall be determined without de-\nbate.\n4. Petitions or memorials shall be referred, without debate, to the\nappropriate committee according to subject matter on the same\nbasis as bills and resolutions, if signe"
+            },
+            {
+              "pdf_page": 10,
+              "excerpt": "proceed to the\nconsideration of bills and resolutions are debatable.\nRULE IX\nMESSAGES\n1. Messages from the President of the United States or from the\nHouse of Representatives may be received at any stage of pro-\nceedings, except while the Senate is voting or ascertaining the\npresence of a quorum, or while the Journal is being read, or while\na question of order or a motion to adjourn is pending.\n2. Messages shall be sent to the House of Representatives by the\nSecretary, who shall previously certify the determination of"
+            },
+            {
+              "pdf_page": 10,
+              "excerpt": "nce of a quorum, or while the Journal is being read, or while\na question of order or a motion to adjourn is pending.\n2. Messages shall be sent to the House of Representatives by the\nSecretary, who shall previously certify the determination of the\nSenate upon all bills, joint resolutions, and other resolutions which\nmay be communicated to the House, or in which its concurrence"
+            },
+            {
+              "pdf_page": 11,
+              "excerpt": "transmitted by the executive departments, or to print\nmemorials, petitions, accompanying documents, or any other paper,\nexcept bills of the Senate or House of Representatives, resolutions\nsubmitted by a Senator, communications from the legislatures or\nconventions, lawfully called, of the respective States, shall, unless\nthe Senate otherwise order, be referred to the Committee on Rules\nand Administration. When a motion is made to commit with in-\nstructions, it shall be in order to add thereto a motion to print.\n5. Motio"
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A03",
+      "title": "House Speaker",
+      "constitutional_anchor_candidate": "Article I Section 2 Clause 5",
+      "legal_question": "House chooses Speaker and other officers",
+      "linked_operational_records": [
+        "ARTI-OP-004"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "RULE I",
+          "hits": [
+            {
+              "pdf_page": 2,
+              "excerpt": "III\nC O N T E N T S \nPage \nRULE I.— The Speaker \n1 \nII.— Other Officers and Officials \n2 \nIII.— The Members, Delegates, and Resident Commissioner of Puerto \nRico\n4\nIV.— The Hall of the House \n4 \nV.— Broadcasting the House \n5 \nVI.— Official Reporters and News Media Galleries \n5 \nVII.— Records of the House \n5 \nVIII.— Response to Subpoenas \n6 \nIX.— Questions of Privilege \n6 \nX.— Orga"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "1 \nRULES OF THE HOUSE OF REPRESENTATIVES \nONE HUNDRED NINETEENTH CONGRESS \nRULE I \nTHE SPEAKER \nApproval of the Journal \n1. The Speaker shall take the Chair \non every legislative day precisely at \nthe hour to which the House last ad-\njourned \nand \nimmediately \ncall \nthe \nHouse to order. Having examined and \napproved the Journal of the last day’s \nproceedings, the Speaker shall an-\nnounce to the House approval thereof. \nThe Spea"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "RULES OF THE\n2 \nRule II, clause 2 \nRule I, clause 12 \n(1) postpone the time for recon-\nvening within the limits of clause 4, \nsection 5, article I of the Constitu-\ntion and notify Members, Delegates, \nand the Resident Commissioner ac-\ncordingly; or \n(2) reconvene the House before the \ntime previously appointed solely to \ndeclare the House in recess within \nthe limits of"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "RULES OF THE\n2 \nRule II, clause 2 \nRule I, clause 12 \n(1) postpone the time for recon-\nvening within the limits of clause 4, \nsection 5, article I of the Constitu-\ntion and notify Members, Delegates, \nand the Resident Commissioner ac-\ncordingly; or \n(2) reconvene the House before the \ntime previously appointed solely to \ndeclare the House in recess within \nthe limits of clause 4, section"
+            },
+            {
+              "pdf_page": 5,
+              "excerpt": "HOUSE OF REPRESENTATIVES\n3 \nRule II, clause 8 \nRule II, clause 3 \nSergeant-at-Arms \n3. (a) The Sergeant-at-Arms shall at-\ntend the House during its sittings and \nmaintain order under the direction of \nthe Speaker or other presiding officer. \nThe Sergeant-at-Arms shall execute \nthe commands of the House, and all \nprocesses issued by authority thereof, \ndirected to the Sergeant-at-Ar"
+            }
+          ]
+        },
+        {
+          "search_term": "THE SPEAKER",
+          "hits": [
+            {
+              "pdf_page": 2,
+              "excerpt": "III\nC O N T E N T S \nPage \nRULE I.— The Speaker \n1 \nII.— Other Officers and Officials \n2 \nIII.— The Members, Delegates, and Resident Commissioner of Puerto \nRico\n4\nIV.— The Hall of the House \n4 \nV.— Broadcasting the House \n5 \nVI.— Official Reporters and News Media Galleries \n5 \nVII.— Records of the House \n5 \nVIII.— Response to Subpoenas \n6 \nIX.— Questions of Privilege \n6 \nX.— Organization of Co"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "1 \nRULES OF THE HOUSE OF REPRESENTATIVES \nONE HUNDRED NINETEENTH CONGRESS \nRULE I \nTHE SPEAKER \nApproval of the Journal \n1. The Speaker shall take the Chair \non every legislative day precisely at \nthe hour to which the House last ad-\njourned \nand \nimmediately \ncall \nthe \nHouse to order. Having examined and \napproved the Journal of the last day’s \nproceedings, the Speaker shall an-\nnounce to the House approval thereof. \nThe Speaker’s approva"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "1 \nRULES OF THE HOUSE OF REPRESENTATIVES \nONE HUNDRED NINETEENTH CONGRESS \nRULE I \nTHE SPEAKER \nApproval of the Journal \n1. The Speaker shall take the Chair \non every legislative day precisely at \nthe hour to which the House last ad-\njourned \nand \nimmediately \ncall \nthe \nHouse to order. Having examined and \napproved the Journal of the last day’s \nproceedings, the Speaker shall an-\nnounce to the House approval thereof. \nThe Speaker’s approval of the Journal \nshall be deemed agreed"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "the limits of clause 4, section 5, arti-\ncle I of the Constitution and notify \nMembers, Delegates, and the Resi-\ndent Commissioner accordingly. \n(d) The Speaker may convene the \nHouse in a place at the seat of govern-\nment other than the Hall of the House \nif, in the opinion of the Speaker, the \npublic interest shall warrant it. \n(e) During any recess or adjournment \nof not more than three days, if in the \nopinion of the Speaker the public in-\nterest so warrants, then the Speaker, \nafter consultation with"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "r accordingly. \n(d) The Speaker may convene the \nHouse in a place at the seat of govern-\nment other than the Hall of the House \nif, in the opinion of the Speaker, the \npublic interest shall warrant it. \n(e) During any recess or adjournment \nof not more than three days, if in the \nopinion of the Speaker the public in-\nterest so warrants, then the Speaker, \nafter consultation with the Minority \nLeader, may reconvene the House at a \ntime other than that previously ap-\npointed, within the limits of clause 4,"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A04",
+      "title": "Senate composition and officers",
+      "constitutional_anchor_candidate": "Article I Section 3",
+      "legal_question": "Senate membership, presiding officers and voting",
+      "linked_operational_records": [
+        "ARTI-OP-002",
+        "ARTI-OP-005"
+      ],
+      "house_rule_evidence_candidates": [],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "PRESIDENT OF THE SENATE",
+          "hits": [
+            {
+              "pdf_page": 6,
+              "excerpt": "COMMENDED FORMS FOR CERTIFICATES OF ELEC-\nTION AND CERTIFICATE OF APPOINTMENT ARE AS FOL-\nLOWS:1\n‘‘CERTIFICATE OF ELECTION FOR SIX-YEAR TERM\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that on the day of —, 20—, A—— B—— was\nduly chosen by the qualified electors of the State of —— a Senator\nfrom said State to represent said State in the Senate of the United\nStates for the term of six years, beginning on the 3d day of Janu-\nary, 20—.\n‘‘Witness: His excellency our governor ——, and our seal"
+            },
+            {
+              "pdf_page": 6,
+              "excerpt": "r of our Lord 20—.\n‘‘By the governor:\n‘‘C—— D——,\n‘‘Governor.\n‘‘E—— F——,\n‘‘Secretary of State.’’\n‘‘CERTIFICATE OF ELECTION FOR UNEXPIRED TERM\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that on the — day of ——, 20—, A—— B——\nwas duly chosen by the qualified electors of the State of ——\na Senator for the unexpired term ending at noon on the 3d day of\nJanuary, 20—, to fill the vacancy in the representation from said\nState in the Senate of the United States caused by the — of C——\nD——.\n‘‘Witne"
+            },
+            {
+              "pdf_page": 7,
+              "excerpt": "3\n2 As amended by S. Res. 28, 99–2, Feb. 27, 1986; S. Res. 113, 106–1, June 23, 1999.\n‘‘CERTIFICATE OF APPOINTMENT\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that, pursuant to the power vested in me by\nthe Constitution of the United States and the laws of the State of\n——, I, A—— B——, the governor of said State, do hereby appoint\nC—— D—— a Senator from said State to represent said State in\nthe Senate of the United States until the vacancy therein caused\nby the"
+            },
+            {
+              "pdf_page": 13,
+              "excerpt": "der the supervision of the Secretary of the Senate, to see that\nthe same are correctly enrolled, and, when signed by the Speaker\nof the House and the President of the Senate, the Secretary of the\nSenate shall forthwith present the same, when they shall have\noriginated in the Senate, to the President of the United States and\nreport the fact and date of such presentation to the Senate.\n6. All other resolutions shall lie over one day for consideration,\nif not referred, unless by unanimous consent the Senate shall oth-\ner"
+            },
+            {
+              "pdf_page": 83,
+              "excerpt": "e determina-\ntions and recommendations of the Select Committee with respect\nthereto. Notice of such disqualification shall be given in writing to\nthe President of the Senate.\n(3) Whenever any member of the Select Committee is ineligible\nunder paragraph (1) to participate in any initial review or inves-\ntigation or disqualifies himself under paragraph (2) from partici-\npating in any initial review or investigation, another Member of\nthe Senate shall, subject to the provisions of subsection (d), be ap-\npointed to serve"
+            }
+          ]
+        },
+        {
+          "search_term": "PRESIDENT PRO TEMPORE",
+          "hits": [
+            {
+              "pdf_page": 5,
+              "excerpt": "of\nRiddick’s Senate Procedure, 1992.]\nRULE I\nAPPOINTMENT OF A SENATOR TO THE CHAIR\n1. In the absence of the Vice President, the Senate shall choose\na President pro tempore, who shall hold the office and execute the\nduties thereof during the pleasure of the Senate and until another\nis elected or his term of office as a Senator expires.\n2. In the absence of the Vice President, and pending the election\nof a President pro tempore, the Acting President pro tempore or\nthe Secretary of the Senate, or in his absence the Ass"
+            },
+            {
+              "pdf_page": 5,
+              "excerpt": "enate and until another\nis elected or his term of office as a Senator expires.\n2. In the absence of the Vice President, and pending the election\nof a President pro tempore, the Acting President pro tempore or\nthe Secretary of the Senate, or in his absence the Assistant Sec-\nretary, shall perform the duties of the Chair.\n3. The President pro tempore shall have the right to name in\nopen Senate or, if absent, in writing, a Senator to perform the du-\nties of the Chair, including the signing of duly enrolled bills and\njo"
+            },
+            {
+              "pdf_page": 64,
+              "excerpt": "o\nthe\nsub-\ncommittee except that minority staff members shall be under\nthe supervision of the ranking minority Senator on the sub-\ncommittee;\n(d) the President pro tempore is the supervisor of the Sec-\nretary of the Senate, Sergeant at Arms and Doorkeeper, the"
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A05",
+      "title": "Congressional elections",
+      "constitutional_anchor_candidate": "Article I Section 4",
+      "legal_question": "Election times, places, manner and congressional regulation",
+      "linked_operational_records": [
+        "ARTI-OP-003"
+      ],
+      "house_rule_evidence_candidates": [],
+      "senate_rule_evidence_candidates": [],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A06",
+      "title": "Qualifications and election judgments",
+      "constitutional_anchor_candidate": "Article I Section 5 Clause 1",
+      "legal_question": "Each chamber judges elections, returns and qualifications",
+      "linked_operational_records": [
+        "ARTI-OP-001",
+        "ARTI-OP-002"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "RULE III",
+          "hits": [
+            {
+              "pdf_page": 6,
+              "excerpt": "aining whistleblower confiden-\ntiality, advising staff of relevant \nlaws and policies, and protecting in-\nformation \nprovided \nby \nwhistle-\nblowers. \nRULE III \nTHE MEMBERS, DELEGATES, AND \nRESIDENT COMMISSIONER OF PUERTO \nRICO \nVoting \n1. Every Member shall be present \nwithin the Hall of the House during its \nsittings, unless excused or necessarily \nprevented, and shall vote on each ques-\ntion put, unless having a direct per-\nsonal or pecuniary interest in the \nevent of such question. \n2. (a) A Member m"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "QUALIFICATIONS",
+          "hits": [
+            {
+              "pdf_page": 30,
+              "excerpt": "ion relative to rules and proce-\ndures, and Senate rules and regulations, including floor and\ngallery rules.\n3. Corrupt practices.\n4. Credentials and qualifications of Members of the Senate,\ncontested elections, and acceptance of incompatible offices.\n5. Federal elections generally, including the election of the\nPresident, Vice President, and Members of the Congress.\n6. Government Printing Office, and the printing and correc-\ntion of the Congressional Record, as well as those matters pro-\nvided for under rule"
+            },
+            {
+              "pdf_page": 54,
+              "excerpt": "nization activities offered to all Gov-\nernment employees by professional organizations if the\nonly restrictions on membership relate to professional\nqualifications.\n(20) A plaque, trophy, or other item that is substantially\ncommemorative in nature and which is intended solely for\npresentation.\n(21) Anything for which, in an unusual case, a waiver is\ngranted by the Select Committee on Ethics.\n(22) Food or refreshments of a nominal value offered other\nthan as a part of a meal.\n(23) An item of little intrinsic"
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A07",
+      "title": "Quorum",
+      "constitutional_anchor_candidate": "Article I Section 5 Clause 1",
+      "legal_question": "Majority quorum and constitutionally permitted smaller-number actions",
+      "linked_operational_records": [
+        "ARTI-OP-001",
+        "ARTI-OP-002"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "RULE XX",
+          "hits": [
+            {
+              "pdf_page": 3,
+              "excerpt": "essed, ‘‘Those \nopposed, say ‘No.’ ’’. After a vote by \nvoice under this clause, the Speaker \nmay use such voting procedures as may \nbe invoked under rule XX. \nDiscretion to vote \n7. The Speaker is not required to vote \nin ordinary legislative proceedings, ex-\ncept when such vote would be decisive \nor when the House is engaged in voting \nby ballot. \nSpeaker pro tempore \n8. (a) The Speaker may appoint a \nMember to perform the duties of the \nChair. Except as specified in paragraph \n(b), such an appointme"
+            },
+            {
+              "pdf_page": 6,
+              "excerpt": "rooms \nleading thereto if such individual— \n(1) is a registered lobbyist or agent \nof a foreign principal as those terms \nare defined in clause 5 of rule XXV; \n(2) has any direct personal or pecu-\nniary interest in any legislative \nmeasure pending before the House or \nreported by a committee; \n(3) is in the employ of or represents \nany party or organization for the \npurpose of influencing, directly or in-\ndirectly, \nthe \npassage, \ndefeat, \nor \namendment of any legislative pro-\nposal; or \n(4) has been"
+            },
+            {
+              "pdf_page": 16,
+              "excerpt": "compensation paid by \nthe committee for any such staff is \ncommensurate with the work per-\nformed for the committee in accord-\nance with clause 8 of rule XXIII. \n(B) The use of any ‘‘associate’’ or \n‘‘shared’’ staff by a committee other \nthan the Committee on Appropriations \nshall be subject to the review of, and to \nany terms, conditions, or limitations \nestablished \nby, \nthe \nCommittee \non \nHouse Administration in connection \nwith the reporting of any primary or \nadditional expense resolution. \n(c)"
+            },
+            {
+              "pdf_page": 19,
+              "excerpt": "intelligence-related ac-\ntivities now conducted by the depart-\nment, agency, bureau, or subdivision \nreferred to in this clause. \n(k) Clause 12(a) of rule XXII does not \napply to meetings of a conference com-\nmittee respecting legislation (or any \npart thereof) reported by the Perma-\nnent Select Committee on Intelligence. \nRULE XI \nPROCEDURES OF COMMITTEES AND \nUNFINISHED BUSINESS \nIn general \n1. (a)(1)(A) The Rules of the House \nare the rules of its committees and \nsubcommittees so far as applicable."
+            },
+            {
+              "pdf_page": 22,
+              "excerpt": "Delegate, \nResident Commissioner, officer, or \nemployee of the House for a written \nwaiver in exceptional circumstances \nwith respect to clause 4 of rule XXIII. \n(6)(A) The committee shall offer \nannual ethics training to each Mem-\nber, \nDelegate, \nResident \nCommis-\nsioner, officer, and employee of the \nHouse. Such training shall— \n(i) involve the classes of employ-\nees for whom the committee deter-\nmines such training to be appro-\npriate; and \n(ii) include such knowledge of the \nCode of Official Cond"
+            }
+          ]
+        },
+        {
+          "search_term": "QUORUM",
+          "hits": [
+            {
+              "pdf_page": 2,
+              "excerpt": "and Debate \n31 \nXVIII.— The Committee of the Whole House on the state of the Union \n32 \nXIX.— Motions Following the Amendment Stage \nXX.— Voting and Quorum Calls \n34 \nXXI.— Restrictions on Certain Bills \n36 \nXXII.— House and Senate Relations \n38 \nXXIII.— Code of Official Conduct \n40 \nXXIV.— Limitations on Use of Official Funds \n42 \nXXV.— Limitations on Outside Earned Income and Acceptance of Gifts \n43 \nXXVI.— Financial Disclosure \n47 \nXXVII.— Disclosure by Members and Staff of Employment Negotiations"
+            },
+            {
+              "pdf_page": 13,
+              "excerpt": "(C) A hearing under subdivision (A), \nor any part thereof, shall be held in \nopen session, except when the com-\nmittee, in open session and with a \nquorum present, determines by record \nvote that the testimony to be taken at \nthat hearing on that day may be re-\nlated to a matter of national security. \nThe committee may by the same proce-\ndure close one subsequent day of hear-\ning. A transcript of all such hearings \nshall be printed and a copy thereof fur-\nnished to each Member, Delegate, and \nthe Re"
+            },
+            {
+              "pdf_page": 16,
+              "excerpt": "e ex officio members of \nthe select committee but shall have no \nvote in the select committee and may \nnot be counted for purposes of deter-\nmining a quorum thereof. \n(3) The Speaker and Minority Leader \neach may designate a respective lead-\nership staff member to assist in the ca-\npacity of the Speaker or Minority \nLeader as ex officio member, with the \nsame access to committee meetings, \nhearings, briefings, and materials as \nemployees of the select committee and \nVerDate dec 05 2003 \n14:38 Jan 16,"
+            },
+            {
+              "pdf_page": 19,
+              "excerpt": "verning its \nprocedure. Such rules— \n(A) shall be adopted in a meeting \nthat is open to the public unless the \ncommittee, in open session and with \na quorum present, determines by \nrecord vote that all or part of the \nmeeting on that day shall be closed \nto the public; \n(B) may not be inconsistent with \nthe Rules of the House or with those \nprovisions of law having the force \nand effect of Rules of the House; \n(C) shall in any event incorporate \nall of the succeeding provisions of \nthis clause to the"
+            },
+            {
+              "pdf_page": 21,
+              "excerpt": "posed of in the committee. \n(7) This paragraph does not apply to \nhearings of the Committee on Appro-\npriations \nunder \nclause \n4(a)(1) \nof \nrule X. \nQuorum requirements \n(h)(1) A measure or recommendation \nmay not be reported by a committee \nunless a majority of the committee is \nactually present. \n(2) Each committee may fix the num-\nber of its members to constitute a \nquorum for taking testimony and re-\nceiving evidence, which may not be \nless than two. \n(3) Each committee (other than the \nCommittee"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "QUORUM",
+          "hits": [
+            {
+              "pdf_page": 3,
+              "excerpt": "V.\nCommencement of daily sessions .......................................\n3\nV.\nSuspension and amendment of the rules ..........................\n4\nVI.\nQuorum—absent Senators may be sent for ......................\n4\nVII.\nMorning business ................................................................\n5\nVIII.\nOrder of business .................................................................\n6\nIX.\nMessages ..............................................................................\n6\nX.\nSpecial orders"
+            },
+            {
+              "pdf_page": 6,
+              "excerpt": "ate year designations were changed from 19— to 20— by S. Res. 299, 106–2, Apr.\n27, 2000.\nwhile the Senate is voting or ascertaining the presence of a\nquorum; and all questions and motions arising or made upon the\npresentation of such credentials shall be proceeded with until dis-\nposed of.\n2. The Secretary shall keep a record of the certificates of election\nand certificates of appointment of Senators by entering in a well-\nbound book kept for that purpose the date of the election or ap-\npointment, the"
+            },
+            {
+              "pdf_page": 7,
+              "excerpt": "ator designated by the Presiding Officer, leads the Senate from\nthe dais in reciting the Pledge of Allegiance to the Flag of the\nUnited States, and a Quorum being present, the Journal of the pre-\nceding day shall be read unless by nondebatable motion the read-\ning shall be waived, the question being, ‘‘Shall the Journal stand\napproved to date?’’, and any mistake made in the entries corrected.\nExcept as provided in subparagraph (b) the reading of the Journal\nshall not be suspended unless by unanimous c"
+            },
+            {
+              "pdf_page": 8,
+              "excerpt": "e rules.\n2. The rules of the Senate shall continue from one Congress to\nthe next Congress unless they are changed as provided in these\nrules.\nRULE VI\nQUORUM—ABSENT SENATORS MAY BE SENT FOR\n1. A quorum shall consist of a majority of the Senators duly cho-\nsen and sworn.\n2. No Senator shall absent himself from the service of the Senate\nwithout leave.\n3. If, at any time during the daily sessions of the Senate, a ques-\ntion shall be raised by any Senator as to the presence of a quorum,\nthe Presiding Offic"
+            },
+            {
+              "pdf_page": 8,
+              "excerpt": "ntinue from one Congress to\nthe next Congress unless they are changed as provided in these\nrules.\nRULE VI\nQUORUM—ABSENT SENATORS MAY BE SENT FOR\n1. A quorum shall consist of a majority of the Senators duly cho-\nsen and sworn.\n2. No Senator shall absent himself from the service of the Senate\nwithout leave.\n3. If, at any time during the daily sessions of the Senate, a ques-\ntion shall be raised by any Senator as to the presence of a quorum,\nthe Presiding Officer shall forthwith direct the Secretary to c"
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A08",
+      "title": "Chamber rulemaking",
+      "constitutional_anchor_candidate": "Article I Section 5 Clause 2",
+      "legal_question": "Each chamber determines its rules of proceedings",
+      "linked_operational_records": [
+        "ARTI-OP-004",
+        "ARTI-OP-005"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "RULE X",
+          "hits": [
+            {
+              "pdf_page": 3,
+              "excerpt": "essed, ‘‘Those \nopposed, say ‘No.’ ’’. After a vote by \nvoice under this clause, the Speaker \nmay use such voting procedures as may \nbe invoked under rule XX. \nDiscretion to vote \n7. The Speaker is not required to vote \nin ordinary legislative proceedings, ex-\ncept when such vote would be decisive \nor when the House is engaged in voting \nby ballot. \nSpeaker pro tempore \n8. (a) The Speaker may appoint a \nMember to perform the duties of the \nChair. Except as specified in paragraph \n(b), such an appointm"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "eting, \nhas recessed, or has adjourned. Ex-\npenses for such travel may be paid \nfrom applicable accounts of the House \ndescribed in clause 1(k)(1) of rule X on \nvouchers approved and signed solely by \nthe Speaker. \nCommittee appointment \n11. The Speaker shall appoint all se-\nlect, joint, and conference committees \nordered by the House. At any time \nafter an original appointment, the \nSpeaker may remove Members, Dele-\ngates, or the Resident Commissioner \nfrom, or appoint additional Members, \nDelegates,"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "— \n(1) a calendar day for purposes of \nsection 7 of the War Powers Resolu-\ntion (50 U.S.C. 1546); \n(2) a legislative day for purposes of \nclause 7 of rule XIII; \n(3) a calendar or legislative day for \npurposes of clause 7(c)(1) of rule \nXXII; or \n(4) a legislative day for purposes of \nclause 7 of rule XV. \nRULE II \nOTHER OFFICERS AND OFFICIALS \nElections \n1. There shall be elected at the com-\nmencement of each Congress, to con-\ntinue in office until their successors \nare chosen and qualified, a Clerk,"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "f rule XIII; \n(3) a calendar or legislative day for \npurposes of clause 7(c)(1) of rule \nXXII; or \n(4) a legislative day for purposes of \nclause 7 of rule XV. \nRULE II \nOTHER OFFICERS AND OFFICIALS \nElections \n1. There shall be elected at the com-\nmencement of each Congress, to con-\ntinue in office until their successors \nare chosen and qualified, a Clerk, a \nSergeant-at-Arms, a Chief Administra-\ntive Officer, and a Chaplain. Each of \nthese officers shall take an oath to sup-\nport the Constitution of"
+            },
+            {
+              "pdf_page": 5,
+              "excerpt": "ioner for the use of \nan electronic device for still photog-\nraphy or for audio or visual recording \nor broadcasting in contravention of \nclause 5 of rule XVII and any applica-\nble Speaker’s announced policy on \nelectronic devices. \n(2) A fine imposed pursuant to this \nparagraph shall be $500 for a first of-\nfense and $2,500 for any subsequent of-\nfense. \n(3)(A) The Sergeant-at-Arms shall \npromptly notify the Member, Delegate, \nor the Resident Commissioner, the \nSpeaker, the Chief Administrative Offi-"
+            }
+          ]
+        },
+        {
+          "search_term": "RULE XI",
+          "hits": [
+            {
+              "pdf_page": 4,
+              "excerpt": "— \n(1) a calendar day for purposes of \nsection 7 of the War Powers Resolu-\ntion (50 U.S.C. 1546); \n(2) a legislative day for purposes of \nclause 7 of rule XIII; \n(3) a calendar or legislative day for \npurposes of clause 7(c)(1) of rule \nXXII; or \n(4) a legislative day for purposes of \nclause 7 of rule XV. \nRULE II \nOTHER OFFICERS AND OFFICIALS \nElections \n1. There shall be elected at the com-\nmencement of each Congress, to con-\ntinue in office until their successors \nare chosen and qualified, a Clerk,"
+            },
+            {
+              "pdf_page": 5,
+              "excerpt": "or \nthe discharge of official responsibil-\nities that may require referral to the \nappropriate Federal or State authori-\nties under clause 3(a)(3) of rule XI. \nOffice of the Historian \n7. There is established an Office of \nthe Historian of the House of Rep-\nresentatives. The Speaker shall ap-\npoint and set the annual rate of pay for \nemployees of the Office of the Histo-\nrian. \nOffice of General Counsel \n8. (a) There is established an Office of \nGeneral Counsel for the purpose of pro-\nviding legal assi"
+            },
+            {
+              "pdf_page": 7,
+              "excerpt": "n of personal privacy), an adminis-\ntrative record relating to personnel, or \na record relating to a hearing that was \nclosed under clause 2(g)(2) of rule XI \nshall be made available if it has been in \nexistence for 50 years. \n(3) A record for which a time, sched-\nule, or condition for availability is \nspecified by order of the House shall be \nmade available in accordance with that \norder. Except as otherwise provided by \norder of the House, a record of a com-\nmittee for which a time, schedule, or \ncon"
+            },
+            {
+              "pdf_page": 8,
+              "excerpt": "s within the jurisdiction of \nthe standing committees listed in this \nclause shall be referred to those com-\nmittees, in accordance with clause 2 of \nrule XII, as follows: \n(a) Committee on Agriculture. \n(1) Adulteration of seeds, insect \npests, and protection of birds and \nanimals in forest reserves. \n(2) Agriculture generally. \n(3) Agricultural and industrial \nchemistry. \n(4) Agricultural colleges and ex-\nperiment stations. \n(5) Agricultural economics and \nresearch. \n(6) Agricultural education exten-"
+            },
+            {
+              "pdf_page": 13,
+              "excerpt": "authorizing and regulating the \ntaking of depositions by a member or \ncounsel of the committee, including \npursuant to subpoena under clause 2(m) \nof rule XI (which hereby is made appli-\ncable for such purpose). \n(B) A rule adopted by the committee \npursuant to this subparagraph— \n(i) may provide that a deponent be \ndirected to subscribe an oath or affir-\nmation before a person authorized by \nlaw to administer the same; and \n(ii) shall ensure that the minority \nmembers and staff of the committee \nare a"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "RULE XXII",
+          "hits": [
+            {
+              "pdf_page": 19,
+              "excerpt": "ns of rules XXIX and XXXI, including the confidentiality of infor-\nmation shall apply to any information and to the conduct of any\ndebate transacted.\nRULE XXII\nPRECEDENCE OF MOTIONS\n1. When a question is pending, no motion shall be received but—\nTo adjourn.\nTo adjourn to a day certain, or that when the Senate adjourn\nit shall be to a day certain.\nTo take a recess.\nTo proceed to the consideration of executive business.\nTo lay on the table.\nTo postpone indefinitely.\nTo postpone to a day certain.\nTo commit."
+            },
+            {
+              "pdf_page": 21,
+              "excerpt": "otion before the Senate. If cloture is then invoked on the motion\nto proceed, the question shall be on the motion to proceed, without\nfurther debate.\nRULE XXIII\nPRIVILEGE OF THE FLOOR\n1.7 Other than the Vice President and Senators, no person shall\nbe admitted to the floor of the Senate while in session, except as\nfollows:\nThe President of the United States and his private secretary.\nThe President elect and Vice President elect of the United\nStates.\nEx-Presidents and ex-Vice Presidents of the United State"
+            },
+            {
+              "pdf_page": 76,
+              "excerpt": "72\n(2) Notwithstanding the provisions of rule XXII of the Stand-\ning Rules of the Senate, to ensure that any cloture motion\nshall be offered for the purpose of bringing to a close debate,\nin no case shall it be in order for any cloture motion to be pre-\nsented on an amendable item during its first 12 hours of Sen-\nate debate: Provided, That all other provisions of rule XXII re-\nmain in status quo."
+            },
+            {
+              "pdf_page": 76,
+              "excerpt": "er for any cloture motion to be pre-\nsented on an amendable item during its first 12 hours of Sen-\nate debate: Provided, That all other provisions of rule XXII re-\nmain in status quo.\nSEC. 4. It is the sense of the Senate that both Leaders shall seek\nto attain an equal balance of the interests of the two parties when\nscheduling and debating legislative and executive business gen-\nerally, and in keeping with the present Senate precedents, a mo-\ntion to proceed to any Legislative or Executive Calendar item"
+            }
+          ]
+        },
+        {
+          "search_term": "RULE XXVI",
+          "hits": [
+            {
+              "pdf_page": 17,
+              "excerpt": "committee (except the Committee on Appro-\npriations) has reported any measure, by action taken in conformity\nwith the requirements of paragraph 7 of rule XXVI, no point of\norder shall lie with respect to that measure on the ground that\nhearings upon that measure by the committee were not conducted\nin accordance with the provisions of paragraph 4 of rule XXVI.\n5.4 Any measure or matter reported by any standing committee\nshall not be considered in the Senate unless the report of that com-\nmittee upon that"
+            },
+            {
+              "pdf_page": 17,
+              "excerpt": "to that measure on the ground that\nhearings upon that measure by the committee were not conducted\nin accordance with the provisions of paragraph 4 of rule XXVI.\n5.4 Any measure or matter reported by any standing committee\nshall not be considered in the Senate unless the report of that com-\nmittee upon that measure or matter has been available to Members\nfor at least two calendar days (excluding Sundays and legal holi-\ndays) prior to the consideration of that measure or matter. If hear-\nings have been hel"
+            },
+            {
+              "pdf_page": 35,
+              "excerpt": "g, select, and special\ncommittees unless otherwise specified.\nbers of the Committee on Governmental Affairs is initially com-\npleted.26\n*\n*\n*\n*\n*\n*\n*\nRULE XXVI\nCOMMITTEE PROCEDURE\n1.27 Each standing committee, including any subcommittee of\nany such committee, is authorized to hold such hearings, to sit and\nact at such times and places during the sessions, recesses, and ad-\njourned periods of the Senate, to require by subpoena or otherwise\nthe attendance of such witnesses and the production of such cor-\nr"
+            },
+            {
+              "pdf_page": 43,
+              "excerpt": "39\n34 As amended by S. Res. 281, 96–2, Mar. 11, 1980, effective Feb. 28, 1981, paragraph 1 of\nrule XXVII was repealed. Accordingly, subparagraphs (a), (b), (c), and (d) of paragraph 2 were\nrenumbered as paragraphs 1, 2, 3, and 4, respectively.\n35 As amended by S. Res. 28, 99–2, Feb. 27, 1986.\n36 Paragraph 2 added by S. Res. 16, 113–1, Jan. 24, 2013.\nRULE XXVII\nCOMMITTEE STAFF\n1.34 Staff members appointed to assist minority members of com-\nmittees pu"
+            },
+            {
+              "pdf_page": 43,
+              "excerpt": "paragraphs 1, 2, 3, and 4, respectively.\n35 As amended by S. Res. 28, 99–2, Feb. 27, 1986.\n36 Paragraph 2 added by S. Res. 16, 113–1, Jan. 24, 2013.\nRULE XXVII\nCOMMITTEE STAFF\n1.34 Staff members appointed to assist minority members of com-\nmittees pursuant to authority of a resolution described in para-\ngraph 9 of rule XXVI or other Senate resolution shall be accorded\nequitable treatment with respect to the fixing of salary rates, the\nassignment of facilities, and the accessibility of committee records."
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A09",
+      "title": "Discipline and expulsion",
+      "constitutional_anchor_candidate": "Article I Section 5 Clause 2",
+      "legal_question": "Discipline and expulsion subject to constitutional voting requirements",
+      "linked_operational_records": [
+        "ARTI-OP-001",
+        "ARTI-OP-002"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "CODE OF OFFICIAL CONDUCT",
+          "hits": [
+            {
+              "pdf_page": 2,
+              "excerpt": "lowing the Amendment Stage \nXX.— Voting and Quorum Calls \n34 \nXXI.— Restrictions on Certain Bills \n36 \nXXII.— House and Senate Relations \n38 \nXXIII.— Code of Official Conduct \n40 \nXXIV.— Limitations on Use of Official Funds \n42 \nXXV.— Limitations on Outside Earned Income and Acceptance of Gifts \n43 \nXXVI.— Financial Disclosure \n47 \nXXVII.— Disclosure by Members and Staff of Employment Negotiations \n47 \nXXVIII.— [Reserved] \n48\nXXIX.— General Provisions \n48 \n34"
+            },
+            {
+              "pdf_page": 9,
+              "excerpt": "se of \nnuclear energy as it has with respect \nto regulation of nonnuclear facilities \nand of use of nonnuclear energy. \n(g) Committee on Ethics. \nThe Code of Official Conduct. \n(h) Committee on Financial Serv-\nices. \n(1) Banks and banking, including \ndeposit insurance and Federal mon-\netary policy. \n(2) Economic stabilization, de-\nfense \nproduction, \nrenegotiation, \nand control of the price of commod-\nities, rents, and services. \n(3) Financial aid to commerce \nand industry (other than transpor-\ntation). \n(4) Insurance"
+            },
+            {
+              "pdf_page": 22,
+              "excerpt": "i) involve the classes of employ-\nees for whom the committee deter-\nmines such training to be appro-\npriate; and \n(ii) include such knowledge of the \nCode of Official Conduct and re-\nlated House rules as may be deter-\nmined appropriate by the com-\nmittee. \n(B)(i) A new Member, Delegate, \nResident Commissioner, officer, or \nemployee of the House shall receive \ntraining under this paragraph not \nVerDate dec 05 2003 \n15:16 Jan 06, 2025\nJkt 000000\nPO 00000\nFrm 00020\nFmt 7511\nSfmt 7511\nF:\\JSMITH\\PUBLICATIONS\\PAMPHLET\\119TH\\"
+            },
+            {
+              "pdf_page": 42,
+              "excerpt": "heir sig-\nnatures (or not) on the sheets prepared \nto accompany the conference report \nand joint explanatory statement of the \nmanagers. \nRULE XXIII \nCODE OF OFFICIAL CONDUCT \nThere is hereby established by and \nfor the House the following code of con-\nduct, to be known as the ‘‘Code of Offi-\ncial Conduct’’: \n1. A Member, Delegate, Resident \nCommissioner, officer, or employee \nof the House shall behave at all times \nin \na \nmanner \nthat \nshall \nreflect \ncreditably on the House. \n2. A Member, Delegate, Resident \nCommissi"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "DISCIPLINE",
+          "hits": []
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A10",
+      "title": "Journals and recorded votes",
+      "constitutional_anchor_candidate": "Article I Section 5 Clause 3",
+      "legal_question": "Journals, publication exceptions and yeas-and-nays requirements",
+      "linked_operational_records": [
+        "ARTI-OP-001",
+        "ARTI-OP-002"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "Journal",
+          "hits": [
+            {
+              "pdf_page": 3,
+              "excerpt": "1 \nRULES OF THE HOUSE OF REPRESENTATIVES \nONE HUNDRED NINETEENTH CONGRESS \nRULE I \nTHE SPEAKER \nApproval of the Journal \n1. The Speaker shall take the Chair \non every legislative day precisely at \nthe hour to which the House last ad-\njourned \nand \nimmediately \ncall \nthe \nHouse to order. Having examined and \napproved the Journal of the last day’s \nproceedings, the Speaker shall an-\nnounce to the House approval thereof. \nThe Speaker’s approval of the Journal \nshall b"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "lative day precisely at \nthe hour to which the House last ad-\njourned \nand \nimmediately \ncall \nthe \nHouse to order. Having examined and \napproved the Journal of the last day’s \nproceedings, the Speaker shall an-\nnounce to the House approval thereof. \nThe Speaker’s approval of the Journal \nshall be deemed agreed to unless a \nMember, Delegate, or Resident Com-\nmissioner demands a vote thereon. If \nsuch a vote is decided in the affirma-\ntive, it shall not be subject to a motion \nto reconsider. If such a v"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "nd \n(e). \nDistrict work periods \n13. (a) On any legislative day occur-\nring during a ‘‘district work period’’ as \ndesignated by the Speaker— \n(1) the Journal of the proceedings \nof the previous day shall be consid-\nered as approved; and \n(2) the Chair may at any time de-\nclare the House adjourned to meet at \na date and time, within the limits of \nclause 4, section 5, article I of the \nConstitution, to be announced by the \nChair in declaring the adjournment. \n(b) The Speaker may appoint Mem-\nbers to per"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "note all questions of order, with \nthe decisions thereon, the record of \nwhich shall be appended to the Jour-\nnal of each session; \n(2) enter on the Journal the hour at \nwhich the House adjourns; \n(3) complete the distribution of the \nJournal to Members, Delegates, and \nthe Resident Commissioner, together \nwith an accurate and complete index, \nas soon as possible after the close of \na session; and \n(4) send a copy of the Journal to \nthe executive of and to each branch \nof the legislature of every Stat"
+            },
+            {
+              "pdf_page": 27,
+              "excerpt": "XII \nRECEIPT AND REFERRAL OF MEASURES \nAND MATTERS \nMessages \n1. Messages received from the Senate, \nor from the President, shall be entered \non the Journal and published in the \nCongressional \nRecord \nof \nthe \npro-\nceedings of that day. \nReferral \n2. (a) The Speaker shall refer each \nbill, resolution, or other matter that \nrelates to a subject listed under a \nstanding committee named in clause 1 \nof rule X in accordance with the provi-\nsions of this clause. \n(b) The Speaker shall refer matters \nunder"
+            }
+          ]
+        },
+        {
+          "search_term": "RULE XX",
+          "hits": [
+            {
+              "pdf_page": 3,
+              "excerpt": "essed, ‘‘Those \nopposed, say ‘No.’ ’’. After a vote by \nvoice under this clause, the Speaker \nmay use such voting procedures as may \nbe invoked under rule XX. \nDiscretion to vote \n7. The Speaker is not required to vote \nin ordinary legislative proceedings, ex-\ncept when such vote would be decisive \nor when the House is engaged in voting \nby ballot. \nSpeaker pro tempore \n8. (a) The Speaker may appoint a \nMember to perform the duties of the \nChair. Except as specified in paragraph \n(b), such an appointme"
+            },
+            {
+              "pdf_page": 6,
+              "excerpt": "rooms \nleading thereto if such individual— \n(1) is a registered lobbyist or agent \nof a foreign principal as those terms \nare defined in clause 5 of rule XXV; \n(2) has any direct personal or pecu-\nniary interest in any legislative \nmeasure pending before the House or \nreported by a committee; \n(3) is in the employ of or represents \nany party or organization for the \npurpose of influencing, directly or in-\ndirectly, \nthe \npassage, \ndefeat, \nor \namendment of any legislative pro-\nposal; or \n(4) has been"
+            },
+            {
+              "pdf_page": 16,
+              "excerpt": "compensation paid by \nthe committee for any such staff is \ncommensurate with the work per-\nformed for the committee in accord-\nance with clause 8 of rule XXIII. \n(B) The use of any ‘‘associate’’ or \n‘‘shared’’ staff by a committee other \nthan the Committee on Appropriations \nshall be subject to the review of, and to \nany terms, conditions, or limitations \nestablished \nby, \nthe \nCommittee \non \nHouse Administration in connection \nwith the reporting of any primary or \nadditional expense resolution. \n(c)"
+            },
+            {
+              "pdf_page": 19,
+              "excerpt": "intelligence-related ac-\ntivities now conducted by the depart-\nment, agency, bureau, or subdivision \nreferred to in this clause. \n(k) Clause 12(a) of rule XXII does not \napply to meetings of a conference com-\nmittee respecting legislation (or any \npart thereof) reported by the Perma-\nnent Select Committee on Intelligence. \nRULE XI \nPROCEDURES OF COMMITTEES AND \nUNFINISHED BUSINESS \nIn general \n1. (a)(1)(A) The Rules of the House \nare the rules of its committees and \nsubcommittees so far as applicable."
+            },
+            {
+              "pdf_page": 22,
+              "excerpt": "Delegate, \nResident Commissioner, officer, or \nemployee of the House for a written \nwaiver in exceptional circumstances \nwith respect to clause 4 of rule XXIII. \n(6)(A) The committee shall offer \nannual ethics training to each Mem-\nber, \nDelegate, \nResident \nCommis-\nsioner, officer, and employee of the \nHouse. Such training shall— \n(i) involve the classes of employ-\nees for whom the committee deter-\nmines such training to be appro-\npriate; and \n(ii) include such knowledge of the \nCode of Official Cond"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "JOURNAL",
+          "hits": [
+            {
+              "pdf_page": 5,
+              "excerpt": "Senators elect or of Sen-\nators designate and other questions of privilege shall always be in\norder, except during the reading and correction of the Journal,\nwhile a question of order or a motion to adjourn is pending, or"
+            },
+            {
+              "pdf_page": 7,
+              "excerpt": "siding Officer, leads the Senate from\nthe dais in reciting the Pledge of Allegiance to the Flag of the\nUnited States, and a Quorum being present, the Journal of the pre-\nceding day shall be read unless by nondebatable motion the read-\ning shall be waived, the question being, ‘‘Shall the Journal stand\napproved to date?’’, and any mistake made in the entries corrected.\nExcept as provided in subparagraph (b) the reading of the Journal\nshall not be suspended unless by unanimous consent; and when\nany motion"
+            },
+            {
+              "pdf_page": 7,
+              "excerpt": "resent, the Journal of the pre-\nceding day shall be read unless by nondebatable motion the read-\ning shall be waived, the question being, ‘‘Shall the Journal stand\napproved to date?’’, and any mistake made in the entries corrected.\nExcept as provided in subparagraph (b) the reading of the Journal\nshall not be suspended unless by unanimous consent; and when\nany motion shall be made to amend or correct the same, it shall\nbe deemed a privileged question, and proceeded with until disposed\nof."
+            },
+            {
+              "pdf_page": 8,
+              "excerpt": "4\n(b) Whenever the Senate is proceeding under paragraph 2 of rule\nXXII, the reading of the Journal shall be dispensed with and shall\nbe considered approved to date.\n(c) The proceedings of the Senate shall be briefly and accurately\nstated on the Journal. Messages of the President in full; titles of\nbills and resolutions, and such parts as shall be affected by pro-\nposed amendments; every vote, and a brief statement of the con-\ntents of each peti"
+            },
+            {
+              "pdf_page": 8,
+              "excerpt": "nal shall be dispensed with and shall\nbe considered approved to date.\n(c) The proceedings of the Senate shall be briefly and accurately\nstated on the Journal. Messages of the President in full; titles of\nbills and resolutions, and such parts as shall be affected by pro-\nposed amendments; every vote, and a brief statement of the con-\ntents of each petition, memorial, or paper presented to the Senate,\nshall be entered.\n(d) The legislative, the executive, the confidential legislative pro-\nceedings, and th"
+            }
+          ]
+        },
+        {
+          "search_term": "YEAS AND NAYS",
+          "hits": [
+            {
+              "pdf_page": 12,
+              "excerpt": "8\nRULE XII\nVOTING PROCEDURE\n1. When the yeas and nays are ordered, the names of Senators\nshall be called alphabetically; and each Senator shall, without de-\nbate, declare his assent or dissent to the question, unless excused\nby the Senate; and no Senator shall be permitted to vote after the\ndecision shall have been announced by the Presiding Officer, but\nmay for sufficient reasons, with unanimous con"
+            },
+            {
+              "pdf_page": 14,
+              "excerpt": "st be put on the bill or resolution and then on the\npreamble, which may be withdrawn by a mover before an amend-\nment of the same, or ordering of the yeas and nays; or it may be\nlaid on the table without prejudice to the bill or resolution, and\nshall be a final disposition of such preamble.\n9. Whenever a private bill, except a bill for a pension, is under\nconsideration, it shall be in order to move the adoption of a resolu-\ntion to refer the bill to the Chief Commissioner of the Court of\nClaims for a report"
+            },
+            {
+              "pdf_page": 14,
+              "excerpt": "bated.\n2. Any motion, amendment, or resolution may be withdrawn or\nmodified by the mover at any time before a decision, amendment,\nor ordering of the yeas and nays, except a motion to reconsider,\nwhich shall not be withdrawn without leave.\n3. If the question in debate contains several propositions, any\nSenator may have the same divided, except a motion to strike out\nand insert, which shall not be divided; but the rejection of a motion\nto strike out and insert one proposition shall not prevent a motion\nto str"
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    },
+    {
+      "review_id": "ARTI-ADJ-A11",
+      "title": "Adjournment constraints",
+      "constitutional_anchor_candidate": "Article I Section 5 Clause 4",
+      "legal_question": "Interchamber consent and adjournment limitations",
+      "linked_operational_records": [
+        "ARTI-OP-009"
+      ],
+      "house_rule_evidence_candidates": [
+        {
+          "search_term": "adjourn",
+          "hits": [
+            {
+              "pdf_page": 3,
+              "excerpt": "loyee of the \nHouse to travel on the business of the \nHouse within or without the United \nStates, whether the House is meeting, \nhas recessed, or has adjourned. Ex-\npenses for such travel may be paid \nfrom applicable accounts of the House \ndescribed in clause 1(k)(1) of rule X on \nvouchers approved and signed solely by \nthe Speaker. \nCommittee appointment \n11. The Speaker shall appoint all se-\nlect, joint, and conference committees \nordered by the House. At any time \nafter an original appointment, the"
+            },
+            {
+              "pdf_page": 3,
+              "excerpt": "o its safety, the \nchair of the Committee of the Whole \nmay declare an emergency recess sub-\nject to the call of the Chair. \n(c) During any recess or adjournment \nof not more than three days, if the \nSpeaker is notified by the Sergeant-at- \nArms of an imminent impairment of \nthe place of reconvening at the time \npreviously appointed, then the Speaker \nmay, in consultation with the Minority \nLeader— \nVerDate dec 05 2003 \n15:16 Jan 06, 2025\nJkt 000000\nPO 00000\nFrm 00001\nFmt 7511\nSfmt 7511\nF:\\JSMITH\\PUBLI"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "of govern-\nment other than the Hall of the House \nif, in the opinion of the Speaker, the \npublic interest shall warrant it. \n(e) During any recess or adjournment \nof not more than three days, if in the \nopinion of the Speaker the public in-\nterest so warrants, then the Speaker, \nafter consultation with the Minority \nLeader, may reconvene the House at a \ntime other than that previously ap-\npointed, within the limits of clause 4, \nsection 5, article I of the Constitution, \nand notify Members, Delegates,"
+            },
+            {
+              "pdf_page": 4,
+              "excerpt": "r— \n(1) the Journal of the proceedings \nof the previous day shall be consid-\nered as approved; and \n(2) the Chair may at any time de-\nclare the House adjourned to meet at \na date and time, within the limits of \nclause 4, section 5, article I of the \nConstitution, to be announced by the \nChair in declaring the adjournment. \n(b) The Speaker may appoint Mem-\nbers to perform the duties of the Chair \nfor the duration of a district work pe-\nriod described in paragraph (a) as \nthough under clause 8(a). \n(c) E"
+            },
+            {
+              "pdf_page": 8,
+              "excerpt": "in-\nutes or transcripts of executive ses-\nsions, or evidence of witnesses in re-\nspect thereto, be disclosed or copied. \nDuring a period of recess or adjourn-\nment of longer than three days, the \nSpeaker may authorize compliance or \ntake such other action as the Speaker \nconsiders appropriate under the cir-\ncumstances. Upon the reconvening of \nthe House, all matters that transpired \nunder this clause shall promptly be \nlaid before the House by the Speaker. \n4. Nothing in this rule shall be con-\nstrued"
+            }
+          ]
+        }
+      ],
+      "senate_rule_evidence_candidates": [
+        {
+          "search_term": "ADJOURN",
+          "hits": [
+            {
+              "pdf_page": 4,
+              "excerpt": "ed items ......\n67\nSELECT STANDING ORDERS\nSenate procedure for the 117th Congress .........................\n71\nEmergency authority relating to Senate adjournments\nand recesses.\n72\nVotes shall be cast from assigned desk .............................\n72\nReading of conference reports ............................................\n72\nPublic disclosure of notice of intent to object to a meas-\nure or matter.\n72\nPermitting the waiving of the reading of an amendment\n74\nTo provide for expedited Senate considerati"
+            },
+            {
+              "pdf_page": 5,
+              "excerpt": "erform the du-\nties of the Chair, including the signing of duly enrolled bills and\njoint resolutions but such substitution shall not extend beyond an\nadjournment, except by unanimous consent; and the Senator so\nnamed shall have the right to name in open session, or, if absent,\nin writing, a Senator to perform the duties of the Chair, but not\nto extend beyond an adjournment, except by unanimous consent.\nRULE II\nPRESENTATION OF CREDENTIALS AND QUESTIONS OF PRIVILEGE\n1. The presentation of the credentials"
+            },
+            {
+              "pdf_page": 5,
+              "excerpt": "ed shall have the right to name in open session, or, if absent,\nin writing, a Senator to perform the duties of the Chair, but not\nto extend beyond an adjournment, except by unanimous consent.\nRULE II\nPRESENTATION OF CREDENTIALS AND QUESTIONS OF PRIVILEGE\n1. The presentation of the credentials of Senators elect or of Sen-\nators designate and other questions of privilege shall always be in\norder, except during the reading and correction of the Journal,\nwhile a question of order or a motion to adjourn is"
+            },
+            {
+              "pdf_page": 8,
+              "excerpt": "rs, which order shall be de-\ntermined without debate; and pending its execution, and until a\nquorum shall be present, no debate nor motion, except to adjourn,\nor to recess pursuant to a previous order entered by unanimous\nconsent, shall be in order."
+            },
+            {
+              "pdf_page": 10,
+              "excerpt": "while the Senate is voting or ascertaining the\npresence of a quorum, or while the Journal is being read, or while\na question of order or a motion to adjourn is pending.\n2. Messages shall be sent to the House of Representatives by the\nSecretary, who shall previously certify the determination of the\nSenate upon all bills, joint resolutions, and other resolutions which\nmay be communicated to the House, or in which its concurrence"
+            }
+          ]
+        }
+      ],
+      "constitutional_text_verified": false,
+      "amendment_effects_verified": false,
+      "procedural_rule_verified": false,
+      "current_applicability_verified": false,
+      "adjudication_status": "PENDING"
+    }
+  ],
+  "constitutional_matrix_structure": {
+    "root_type": "dict",
+    "root_keys": [
+      "schema_version",
+      "record_type",
+      "constitutional_scope",
+      "clause_record_count",
+      "new_clause_record_count",
+      "preserved_baseline_record_count",
+      "source_crosswalks",
+      "baseline_matrix",
+      "baseline_matrix_sha256",
+      "amendment_relationships_not_yet_adjudicated",
+      "statutory_authority_mapping_complete",
+      "delegation_mapping_complete",
+      "current_legal_effect_verified",
+      "execution_permission_admitted",
+      "repository_record_creates_legal_authority",
+      "missing_repository_record_proves_action_unlawful",
+      "missing_repository_record_restricts_private_activity",
+      "historical_source_digest_discrepancy",
+      "canonical_promotion",
+      "records"
+    ],
+    "note": "Matrix integrity checked; clause text not independently authenticated in this step"
+  },
+  "outstanding_requirements": [
+    "Authenticate Article I Sections 1-5 against authoritative constitutional text",
+    "Reconcile relevant constitutional amendments",
+    "Confirm exact House rule clauses and subsequent amendments",
+    "Confirm Senate standing rules and subsequent amendments",
+    "Separate constitutional powers from chamber and party procedures",
+    "Resolve actor-specific evidence and authority limits"
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

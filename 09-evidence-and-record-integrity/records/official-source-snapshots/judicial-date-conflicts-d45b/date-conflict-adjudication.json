@@ -1,0 +1,36 @@
+{
+    "schema":  "NCEC_D45B_DATE_CONFLICT_V1",
+    "conflict_id":  "NCEC-D45-PL119-76-ENACTMENT-DATE-001",
+    "public_law":  "119-76",
+    "bill":  "S. 3424",
+    "issue":  "CONFLICTING_OFFICIAL_DATE_REPRESENTATIONS",
+    "status":  "OPEN_BLOCKED",
+    "candidate_dates":  [
+                            "2025-02-06",
+                            "2026-02-06"
+                        ],
+    "controlling_date":  null,
+    "controlling_source":  null,
+    "source_records":  [
+                           "D45B-R01",
+                           "D45B-R02",
+                           "D45B-R03",
+                           "D45B-R04"
+                       ],
+    "known_chronology":  {
+                             "reported_senate_passage":  "2025-12-10",
+                             "reported_house_passage":  "2026-01-12",
+                             "chronology_basis":  "LOCAL_PDF_LEGISLATIVE_HISTORY_EXTRACTION",
+                             "independently_certified":  false
+                         },
+    "section_5_effective_date":  null,
+    "section_5_effective_date_status":  "CONDITIONAL_ONLY",
+    "section_6_rule_status":  "TEXT_OBSERVED_NOT_CERTIFIED",
+    "source_conflict_resolved":  false,
+    "independent_source_reconciliation":  "PENDING",
+    "exact_amendment_target_mapping":  "PENDING",
+    "vacancy_event_application":  "BLOCKED",
+    "current_authorized_seat_counts":  "UNVERIFIED",
+    "formal_admission":  false,
+    "execution_permission":  false
+}

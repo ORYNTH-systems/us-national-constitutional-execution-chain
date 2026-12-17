@@ -1,0 +1,36 @@
+﻿{
+    "step":  "191A-11",
+    "record_type":  "senate_standing_rules_historical_source_acquisition",
+    "created_utc":  "2026-11-17T19:57:13.9854537Z",
+    "constitutional_matrix_sha256":  "C3CE9470B96D059184C7C577F94565668DB98497CC11B095EA13CE11485F21D7",
+    "source_count":  2,
+    "acquired_count":  2,
+    "sources":  [
+                    {
+                        "source_id":  "SENATE-RULES-COMMITTEE-117",
+                        "url":  "https://www.rules.senate.gov/download/the-rules-of-the-senate-117th",
+                        "filename":  "senate-standing-rules-117-committee.pdf",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "C60C4CE565C8C9B6569FE6F99BAC8B862BC80F3D55F6C126F42FA4A03354E885",
+                        "bytes":  519673,
+                        "content_version":  "117th Congress / 2022 - pending local confirmation",
+                        "subsequent_amendments_verified":  false,
+                        "current_governing_effect_verified":  false
+                    },
+                    {
+                        "source_id":  "SENATE-RULES-GOVINFO-117",
+                        "url":  "https://www.govinfo.gov/content/pkg/CDOC-117sdoc9/pdf/CDOC-117sdoc9.pdf",
+                        "filename":  "senate-standing-rules-117-govinfo.pdf",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "EDA1311B19F515DB973FA73044B9C868CF6E41C962C076B6AB6102861891212E",
+                        "bytes":  488719,
+                        "content_version":  "117th Congress / 2022 - pending local confirmation",
+                        "subsequent_amendments_verified":  false,
+                        "current_governing_effect_verified":  false
+                    }
+                ],
+    "current_rule_version_adjudicated":  false,
+    "amendment_reconciliation_complete":  false,
+    "canonical_promotion":  false,
+    "execution_permission_admitted":  false
+}

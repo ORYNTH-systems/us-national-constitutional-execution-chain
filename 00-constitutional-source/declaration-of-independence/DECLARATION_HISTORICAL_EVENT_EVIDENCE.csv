@@ -1,0 +1,1 @@
+event_evidence_id,assertion_id,claim_id,evidence_source_id,evidence_source_span,evidence_exact_quote,event_type,event_date,event_date_precision,historical_actor_or_audience,evidence_proposition,verification_result

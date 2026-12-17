@@ -1,0 +1,65 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2N",
+  "created_utc": "2026-11-17T18:29:03.515784+00:00",
+  "target": {
+    "bill": "S. 7",
+    "congress": 79,
+    "public_law": "79-404",
+    "approval_date": "1946-06-11",
+    "statutes_at_large": "60 Stat. 237",
+    "document_requested": "Original signed enrolled act"
+  },
+  "archival_discovery": {
+    "custodian": "National Archives and Records Administration",
+    "record_group": "RG 11",
+    "record_group_title": "General Records of the United States Government",
+    "series_description": "Original enrolled acts and resolutions of Congress",
+    "microfilm_publication": "M1326",
+    "microfilm_period": "1893-1956",
+    "specific_roll": "NOT_IDENTIFIED",
+    "specific_item_identifier": "NOT_IDENTIFIED",
+    "national_archives_identifier": "NOT_IDENTIFIED",
+    "digitized_original": "NOT_LOCATED_IN_SEARCHES_PERFORMED",
+    "original_instrument_acquired": false
+  },
+  "source_register": [
+    {
+      "source": "NARA Records of U.S. Congress and Signed Laws",
+      "url": "https://www.archives.gov/legislative/research/getting-started/signed-laws",
+      "supports": "RG 11 custody and reference contact"
+    },
+    {
+      "source": "NARA Guide to Senate Records, Chapter 1",
+      "url": "https://www.archives.gov/legislative/guide/senate/chapter-01.html",
+      "supports": "Original enrolled acts and microfilm publication M1326"
+    },
+    {
+      "source": "NARA General Records of the United States Government",
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/011.html",
+      "supports": "RG 11 original signed laws and microfilm holdings"
+    },
+    {
+      "source": "NARA Guide to Senate Records, Chapter 17",
+      "url": "https://www.archives.gov/legislative/guide/senate/chapter-17.html",
+      "supports": "Absence of Senate Committee on Enrolled Bills records for 77th-79th Congresses"
+    }
+  ],
+  "next_acquisition_target": {
+    "contact": "archives1reference@nara.gov",
+    "action": "Request exact RG 11 item locator, M1326 roll if applicable, digital availability, and reproduction options",
+    "request_sent": false
+  },
+  "limitations": {
+    "source_pages_identify_collection_not_specific_original": true,
+    "catalog_item_match_confirmed": false,
+    "microfilm_roll_confirmed": false,
+    "independent_original_signature_verification": false,
+    "independent_original_approval_verification": false,
+    "complete_enrolled_text_comparison": "NOT_CERTIFIED"
+  },
+  "legal_boundary": {
+    "published_statute_validity_disputed": false,
+    "repository_execution_permission_admitted": false
+  },
+  "baseline_sha256": "762d5549d65e0e07b5c876bc69179920b523d6784e85f532a357963e3572322b"
+}

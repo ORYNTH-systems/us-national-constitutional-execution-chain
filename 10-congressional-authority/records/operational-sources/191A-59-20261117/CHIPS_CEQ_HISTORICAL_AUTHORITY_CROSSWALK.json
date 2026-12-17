@@ -1,0 +1,55 @@
+{
+  "batch": "191A-59",
+  "title": "Historical CEQ and CHIPS statutory authority crosswalk",
+  "historical_cfr_edition": "2024-07-01",
+  "historical_section": "40 CFR 1501.4",
+  "historical_section_sha256": "018A8905279588D620BB640FB675CBEB7CC7805D395015B5353C07EC522C2653",
+  "records": [
+    {
+      "id": "CROSS-001",
+      "historical_reference": "40 CFR 1501.4(a)",
+      "statutory_reference": "15 USC 4659(d)(2)",
+      "finding": "Historical CEQ procedures and statutory categorical exclusions are distinct sources of authority.",
+      "status": "SOURCE_SUPPORTED_DISTINCTION"
+    },
+    {
+      "id": "CROSS-002",
+      "historical_reference": "40 CFR 1501.4(b)",
+      "statutory_reference": "15 USC 4659(d)(2)",
+      "finding": "Historical CEQ extraordinary-circumstances procedures cannot automatically be imposed on or excluded from the statutory pathway without legal analysis.",
+      "status": "LEGAL_INTERPRETATION_HOLD"
+    },
+    {
+      "id": "CROSS-003",
+      "historical_reference": "40 CFR 1501.4(c)-(e)",
+      "statutory_reference": "15 USC 4659(d)(1)-(2)",
+      "finding": "Agency-created, borrowed, and congressionally specified categorical exclusions must be distinguished.",
+      "status": "SOURCE_SUPPORTED_DISTINCTION"
+    },
+    {
+      "id": "CROSS-004",
+      "historical_reference": "40 CFR 1501.4, 2024 edition",
+      "statutory_reference": "15 USC 4659(d)(2)",
+      "finding": "Effect of the statutory reference to 40 CFR 1501.4 or a successor regulation following CEQ removal remains unresolved.",
+      "status": "LEGAL_INTERPRETATION_HOLD"
+    },
+    {
+      "id": "CROSS-005",
+      "historical_reference": "2025 CEQ removal; 2026 final rule",
+      "statutory_reference": "15 USC 4659(d)",
+      "finding": "CEQ regulatory removal does not itself establish repeal of the separate CHIPS statutory provision.",
+      "status": "SOURCE_SUPPORTED_DISTINCTION"
+    }
+  ],
+  "interpretation_holds": 2,
+  "required_next_evidence": [
+    "Full applicable Commerce NEPA procedures and effective dates",
+    "Historical statutory-reference interpretation",
+    "Relevant post-removal agency procedural changes",
+    "Project-specific eligibility and extraordinary-circumstances evidence"
+  ],
+  "statutory_incorporation_resolved": false,
+  "current_law_fully_verified": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

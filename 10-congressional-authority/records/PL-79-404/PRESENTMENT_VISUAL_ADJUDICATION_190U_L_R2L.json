@@ -1,0 +1,40 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2L",
+  "created_utc": "2026-11-17T18:25:38.003272+00:00",
+  "adjudication_type": "VISUAL_SOURCE_REVIEW",
+  "source": {
+    "document": "Congressional Record",
+    "publication_date": "1946-06-01",
+    "printed_page": 6073,
+    "pdf_page": 1,
+    "repository_file": "10-congressional-authority/records/PL-79-404/acquisition-007-enrollment-presentment-1946/CONGRESSIONAL_RECORD_1946-06-01_PRESENTMENT_S7.pdf",
+    "sha256": "385c45eb78d0df5ab370f6535cae3d95a1050e3afacacfc8da79de63656b181c",
+    "acquisition_manifest_sha256": "d0e61f750d665bcd9a0403ec9a2995bc908ce2998033c52b62642bba36a974f3"
+  },
+  "finding": {
+    "event_heading": "ENROLLED BILL PRESENTED",
+    "bill_number_visual_reading": "S. 7",
+    "reported_presentment_date": "1946-05-31",
+    "recipient": "President of the United States",
+    "bill_subject": "administrative procedure",
+    "bill_number_visual_status": "VISUALLY_CONFIRMED",
+    "event_status": "CONTEMPORANEOUS_REPORT_VERIFIED"
+  },
+  "ocr_reconciliation": {
+    "extracted_text": "<S. 'j)",
+    "visual_reading": "(S. 7)",
+    "classification": "PDF_TEXT_EXTRACTION_ERROR",
+    "original_pdf_modified": false,
+    "original_manifest_modified": false,
+    "resolution_record": "THIS_ADJUDICATION"
+  },
+  "limitations": {
+    "original_signed_enrolled_bill": "NOT_ACQUIRED",
+    "complete_enrolled_text_identity": "NOT_CERTIFIED",
+    "independent_presidential_approval": "NOT_VERIFIED",
+    "presentment_evidence": "CONGRESSIONAL_RECORD_REPORT_NOT_ORIGINAL_PRESENTMENT_RECEIPT"
+  },
+  "legal_boundary": {
+    "execution_permission_admitted": false
+  }
+}

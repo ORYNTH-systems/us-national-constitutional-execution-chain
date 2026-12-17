@@ -1,0 +1,47 @@
+﻿{
+    "step":  "191A-19",
+    "purpose":  "Article I Sections 1-5 constitutional source authentication",
+    "source_records":  [
+                           {
+                               "source_id":  "NARA-CONSTITUTION",
+                               "url":  "https://www.archives.gov/founding-docs/constitution-transcript",
+                               "filename":  "nara-constitution-original.html",
+                               "http_status":  200,
+                               "bytes":  70555,
+                               "sha256":  "1F1312439D49932C19745D08391BE7A310B8AC00879515F50E25F75EACB63E13",
+                               "expected_markers":  [
+                                                        "Article. I.",
+                                                        "Section. 5."
+                                                    ],
+                               "matched_markers":  [
+                                                       "Article. I.",
+                                                       "Section. 5."
+                                                   ],
+                               "status":  "ACQUIRED_UNADJUDICATED"
+                           },
+                           {
+                               "source_id":  "NARA-AMENDMENTS",
+                               "url":  "https://www.archives.gov/founding-docs/amendments-11-27",
+                               "filename":  "nara-amendments-11-27.html",
+                               "http_status":  200,
+                               "bytes":  57662,
+                               "sha256":  "D95E6A790313BD7E93ABDD311159DB139DE63BB9A373D67C583B0C9CC44AB3A2",
+                               "expected_markers":  [
+                                                        "AMENDMENT XVII",
+                                                        "AMENDMENT XX",
+                                                        "AMENDMENT XXVI"
+                                                    ],
+                               "matched_markers":  [
+                                                       "AMENDMENT XVII",
+                                                       "AMENDMENT XX",
+                                                       "AMENDMENT XXVI"
+                                                   ],
+                               "status":  "ACQUIRED_UNADJUDICATED"
+                           }
+                       ],
+    "findings_baseline_sha256":  "AD26155B151EC24C1A725E5712210901C8B91BC0E25BC406F1D99553D5944C9F",
+    "constitutional_text_authenticated":  false,
+    "amendment_reconciliation_complete":  false,
+    "canonical_promotion":  false,
+    "execution_permission_admitted":  false
+}

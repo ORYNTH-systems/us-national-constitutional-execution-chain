@@ -1,0 +1,445 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P48B",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "repository_status_count":  380,
+    "predecessor_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-exception-resolution-register.json",
+    "predecessor_sha256":  "7CBBB7C83609E56EE27DED8C2F295EC0DAB5F60E9B2C89B50F35D1FC1E774B17",
+    "protected_artifacts_verified":  173,
+    "allowed_hosts":  [
+                          "www.govinfo.gov",
+                          "govinfo.gov",
+                          "uscode.house.gov",
+                          "www.congress.gov",
+                          "congress.gov",
+                          "www.uscourts.gov"
+                      ],
+    "acquisition_attempts":  13,
+    "acquired":  8,
+    "blocked":  5,
+    "sources":  [
+                    {
+                        "id":  "P48B-S01",
+                        "filename":  "USCODE-2025-title28-sec152.htm",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/USCODE-2025-title28/html/USCODE-2025-title28-partI-chap6-sec152.htm",
+                        "final_url":  "https://www.govinfo.gov/error",
+                        "redirect_chain":  [
+                                               {
+                                                   "from":  "https://www.govinfo.gov/content/pkg/USCODE-2025-title28/html/USCODE-2025-title28-partI-chap6-sec152.htm",
+                                                   "to":  "https://www.govinfo.gov/error",
+                                                   "http_status":  302
+                                               }
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-001",
+                                                  "EX-002",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:26.6135392Z",
+                        "status":  "BLOCKED",
+                        "http_status":  200,
+                        "content_type":  "text/html",
+                        "sha256":  null,
+                        "bytes":  null,
+                        "failure":  "Access challenge or error representation.",
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S02",
+                        "filename":  "USCODE-current-title28-sec152.htm",
+                        "requested_url":  "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title28-section152\u0026num=0\u0026edition=prelim",
+                        "final_url":  null,
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-001",
+                                                  "EX-002",
+                                                  "EX-005",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:26.8635540Z",
+                        "status":  "BLOCKED",
+                        "http_status":  null,
+                        "content_type":  null,
+                        "sha256":  null,
+                        "bytes":  null,
+                        "failure":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (404) Not Found.\"",
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S03",
+                        "filename":  "PLAW-119publ76-current.htm",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/PLAW-119publ76/html/PLAW-119publ76.htm",
+                        "final_url":  "https://www.govinfo.gov/content/pkg/PLAW-119publ76/html/PLAW-119publ76.htm",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-004",
+                                                  "EX-005",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:26.9586631Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html",
+                        "sha256":  "1C5C6B37C321F6BB8AC8B51AA871C17A8F1684D2CF9D447F2219F85A228E009D",
+                        "bytes":  13092,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S04",
+                        "filename":  "PLAW-119publ76-current.pdf",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/PLAW-119publ76/pdf/PLAW-119publ76.pdf",
+                        "final_url":  "https://www.govinfo.gov/content/pkg/PLAW-119publ76/pdf/PLAW-119publ76.pdf",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-004",
+                                                  "EX-005",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "PDF",
+                        "retrieved_utc":  "2026-11-24T02:00:27.1658177Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "application/pdf",
+                        "sha256":  "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE",
+                        "bytes":  195891,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S05",
+                        "filename":  "PLAW-119publ76-current-mods.xml",
+                        "requested_url":  "https://www.govinfo.gov/metadata/pkg/PLAW-119publ76/mods.xml",
+                        "final_url":  "https://www.govinfo.gov/metadata/pkg/PLAW-119publ76/mods.xml",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-004"
+                                              ],
+                        "representation":  "XML",
+                        "retrieved_utc":  "2026-11-24T02:00:27.2749252Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "application/xml",
+                        "sha256":  "6DD3C02FB6EC6948477A5A4A8DBF11BD786554E5A44881180C6220B83964001C",
+                        "bytes":  15876,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S06",
+                        "filename":  "S3424-119-actions.htm",
+                        "requested_url":  "https://www.congress.gov/bill/119th-congress/senate-bill/3424/all-actions",
+                        "final_url":  null,
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-003",
+                                                  "EX-004"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:27.4154563Z",
+                        "status":  "BLOCKED",
+                        "http_status":  null,
+                        "content_type":  null,
+                        "sha256":  null,
+                        "bytes":  null,
+                        "failure":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S07",
+                        "filename":  "S3424-119-committees.htm",
+                        "requested_url":  "https://www.congress.gov/bill/119th-congress/senate-bill/3424/committees",
+                        "final_url":  null,
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-003"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:27.5171508Z",
+                        "status":  "BLOCKED",
+                        "http_status":  null,
+                        "content_type":  null,
+                        "sha256":  null,
+                        "bytes":  null,
+                        "failure":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S08",
+                        "filename":  "S3424-119-all-info.htm",
+                        "requested_url":  "https://www.congress.gov/bill/119th-congress/senate-bill/3424/all-info",
+                        "final_url":  null,
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-003",
+                                                  "EX-004",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:27.6436424Z",
+                        "status":  "BLOCKED",
+                        "http_status":  null,
+                        "content_type":  null,
+                        "sha256":  null,
+                        "bytes":  null,
+                        "failure":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S09",
+                        "filename":  "BILLS-119s3424enr.pdf",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/BILLS-119s3424enr/pdf/BILLS-119s3424enr.pdf",
+                        "final_url":  "https://www.govinfo.gov/content/pkg/BILLS-119s3424enr/pdf/BILLS-119s3424enr.pdf",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-004",
+                                                  "EX-005"
+                                              ],
+                        "representation":  "PDF",
+                        "retrieved_utc":  "2026-11-24T02:00:27.8358855Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "application/pdf",
+                        "sha256":  "025EC6E39FF84763D33495ACB6D5621947003FAC31A8BA5BEE0C9A1B8F8689E4",
+                        "bytes":  208402,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S10",
+                        "filename":  "PLAW-109publ8.htm",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/PLAW-109publ8/html/PLAW-109publ8.htm",
+                        "final_url":  "https://www.govinfo.gov/content/pkg/PLAW-109publ8/html/PLAW-109publ8.htm",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-002",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:28.1508369Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html",
+                        "sha256":  "5EAEAE8035D3E15128EBA9D5DF6036C1AF1EA039FA52B0ED291243EF192C720E",
+                        "bytes":  688398,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S11",
+                        "filename":  "PLAW-112publ121.htm",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/PLAW-112publ121/html/PLAW-112publ121.htm",
+                        "final_url":  "https://www.govinfo.gov/content/pkg/PLAW-112publ121/html/PLAW-112publ121.htm",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-002",
+                                                  "EX-003",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:28.2447635Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html",
+                        "sha256":  "DCE68032D1A778DB59B49775A88D7930D0F4BD39977EB98B66A526B55AE5BF06",
+                        "bytes":  11283,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S12",
+                        "filename":  "PLAW-115publ72.htm",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/PLAW-115publ72/html/PLAW-115publ72.htm",
+                        "final_url":  "https://www.govinfo.gov/content/pkg/PLAW-115publ72/html/PLAW-115publ72.htm",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-002",
+                                                  "EX-003",
+                                                  "EX-005",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:28.3405092Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html",
+                        "sha256":  "53F26571B759AFEB0E8A25304A22F35CD11DDBD632C890F06C509DE06AA26BAD",
+                        "bytes":  37755,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    },
+                    {
+                        "id":  "P48B-S13",
+                        "filename":  "PLAW-116publ325.htm",
+                        "requested_url":  "https://www.govinfo.gov/content/pkg/PLAW-116publ325/html/PLAW-116publ325.htm",
+                        "final_url":  "https://www.govinfo.gov/content/pkg/PLAW-116publ325/html/PLAW-116publ325.htm",
+                        "redirect_chain":  [
+
+                                           ],
+                        "exception_targets":  [
+                                                  "EX-002",
+                                                  "EX-003",
+                                                  "EX-005",
+                                                  "EX-006"
+                                              ],
+                        "representation":  "HTML",
+                        "retrieved_utc":  "2026-11-24T02:00:28.4527107Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html",
+                        "sha256":  "65DE647A760A729C3D29C6DC4309523105FA99F33F7D7A1C51B8B2224FD42BF2",
+                        "bytes":  28337,
+                        "failure":  null,
+                        "substantive_identity_verified":  false,
+                        "substantive_review":  false,
+                        "legal_admission":  false
+                    }
+                ],
+    "exception_coverage":  [
+                               {
+                                   "exception_id":  "P48A-EX-001",
+                                   "prior_status":  "HTTP_302_REDIRECT_UNRESOLVED",
+                                   "acquisition_attempts":  2,
+                                   "acquired_representations":  0,
+                                   "source_ids":  [
+
+                                                  ],
+                                   "resolution_verified":  false,
+                                   "formal_closure":  false,
+                                   "execution_permission":  false
+                               },
+                               {
+                                   "exception_id":  "P48A-EX-002",
+                                   "prior_status":  "OBSERVED_UNRESOLVED",
+                                   "acquisition_attempts":  6,
+                                   "acquired_representations":  4,
+                                   "source_ids":  [
+                                                      "P48B-S10",
+                                                      "P48B-S11",
+                                                      "P48B-S12",
+                                                      "P48B-S13"
+                                                  ],
+                                   "resolution_verified":  false,
+                                   "formal_closure":  false,
+                                   "execution_permission":  false
+                               },
+                               {
+                                   "exception_id":  "P48A-EX-003",
+                                   "prior_status":  "NOT_VERIFIED",
+                                   "acquisition_attempts":  6,
+                                   "acquired_representations":  3,
+                                   "source_ids":  [
+                                                      "P48B-S11",
+                                                      "P48B-S12",
+                                                      "P48B-S13"
+                                                  ],
+                                   "resolution_verified":  false,
+                                   "formal_closure":  false,
+                                   "execution_permission":  false
+                               },
+                               {
+                                   "exception_id":  "P48A-EX-004",
+                                   "prior_status":  "OPEN_BLOCKED",
+                                   "acquisition_attempts":  6,
+                                   "acquired_representations":  4,
+                                   "source_ids":  [
+                                                      "P48B-S03",
+                                                      "P48B-S04",
+                                                      "P48B-S05",
+                                                      "P48B-S09"
+                                                  ],
+                                   "resolution_verified":  false,
+                                   "formal_closure":  false,
+                                   "execution_permission":  false
+                               },
+                               {
+                                   "exception_id":  "P48A-EX-005",
+                                   "prior_status":  "PENDING_SUBSTANTIVE_RECONCILIATION",
+                                   "acquisition_attempts":  6,
+                                   "acquired_representations":  5,
+                                   "source_ids":  [
+                                                      "P48B-S03",
+                                                      "P48B-S04",
+                                                      "P48B-S09",
+                                                      "P48B-S12",
+                                                      "P48B-S13"
+                                                  ],
+                                   "resolution_verified":  false,
+                                   "formal_closure":  false,
+                                   "execution_permission":  false
+                               },
+                               {
+                                   "exception_id":  "P48A-EX-006",
+                                   "prior_status":  "PENDING",
+                                   "acquisition_attempts":  9,
+                                   "acquired_representations":  6,
+                                   "source_ids":  [
+                                                      "P48B-S03",
+                                                      "P48B-S04",
+                                                      "P48B-S10",
+                                                      "P48B-S11",
+                                                      "P48B-S12",
+                                                      "P48B-S13"
+                                                  ],
+                                   "resolution_verified":  false,
+                                   "formal_closure":  false,
+                                   "execution_permission":  false
+                               }
+                           ],
+    "congressional_report_evidence_verified":  false,
+    "official_correction_verified":  false,
+    "exhaustive_statutory_coverage":  false,
+    "exceptions_closed":  0,
+    "legal_admission":  false,
+    "execution_permission":  false
+}

@@ -1,0 +1,130 @@
+{
+  "crosswalk_version": "0.1.0",
+  "source_acquisition": "2026-11-17-nara-reacquisition-001",
+  "source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+  "historical_source_discrepancy": "unresolved",
+  "canonical_promotion": false,
+  "section_count": 10,
+  "sections": [
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-01",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-01",
+      "constitutional_designator": "Article I, Section 1",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-02",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-02",
+      "constitutional_designator": "Article I, Section 2",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-03",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-03",
+      "constitutional_designator": "Article I, Section 3",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-04",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-04",
+      "constitutional_designator": "Article I, Section 4",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-05",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-05",
+      "constitutional_designator": "Article I, Section 5",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-06",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-06",
+      "constitutional_designator": "Article I, Section 6",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-07",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-07",
+      "constitutional_designator": "Article I, Section 7",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-08",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-08",
+      "constitutional_designator": "Article I, Section 8",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-09",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-09",
+      "constitutional_designator": "Article I, Section 9",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    },
+    {
+      "crosswalk_id": "NCEC-ARTICLE-I-CROSSWALK-10",
+      "existing_section_record_id": "NCEC-CONST-ARTICLE-I-SECTION-10",
+      "constitutional_designator": "Article I, Section 10",
+      "new_source_sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "new_source_artifact": "00-constitutional-source/records/acquisition-events/2026-11-17-nara-reacquisition-001/constitution.html",
+      "anchor_match_count": 1,
+      "source_anchor_status": "located_in_new_acquisition",
+      "text_extraction_status": "not_performed",
+      "legal_interpretation_status": "not_performed",
+      "authority_admission_status": "pending"
+    }
+  ]
+}

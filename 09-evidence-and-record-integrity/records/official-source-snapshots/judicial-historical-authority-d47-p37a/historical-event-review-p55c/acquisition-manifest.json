@@ -1,0 +1,863 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P55A",
+    "created_utc":  "2026-11-24T02:52:24.0100806Z",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "repository_status_count":  454,
+    "predecessor_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/additional-office-evidence-p54c/additional-office-evidence-review.json",
+    "predecessor_anchor_sha256":  "9592CA6AEA105759452F738D65CC8AFAE55F4909596B4E153A0FBD0865E6D449",
+    "protected_artifacts_verified":  247,
+    "source_targets":  6,
+    "acquired":  5,
+    "blocked":  1,
+    "sources":  [
+                    {
+                        "id":  "P55A-S01",
+                        "district_code":  "DE",
+                        "requested_url":  "https://www.deb.uscourts.gov/node/12768",
+                        "source_class":  "OFFICIAL_COURT_ANNOUNCEMENT",
+                        "purpose":  "Dorsey death announcement and historical service observation",
+                        "representation":  "html",
+                        "retrieved_utc":  "2026-11-24T02:52:19.2246639Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html; charset=utf-8",
+                        "redirect_location":  null,
+                        "filename":  "P55A-S01-DE.html",
+                        "sha256":  "3EC54D44AC3FE2E6ACD290D5A06A6AA8F06545200785D1CDB37F8E7AA165B013",
+                        "bytes":  28014,
+                        "failure":  null,
+                        "substantive_archive_review_completed":  false,
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    },
+                    {
+                        "id":  "P55A-S02",
+                        "district_code":  "DE",
+                        "requested_url":  "https://www.ded.uscourts.gov/sites/ded/files/news/The%20Designation%20of%20Chief%20Judge%20of%20the%20United%20States%20Bankruptcy%20Court%20for%20the%20District%20of%20Delaware.pdf",
+                        "source_class":  "OFFICIAL_JUDICIAL_ORDER",
+                        "purpose":  "Separate chief judge designation authority and term",
+                        "representation":  "pdf",
+                        "retrieved_utc":  "2026-11-24T02:52:19.8061176Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "application/pdf",
+                        "redirect_location":  null,
+                        "filename":  "P55A-S02-DE.pdf",
+                        "sha256":  "EF3AF6D396693EB80E2F42378304FFBDEF5A0BE0E99DB30644F3B5C2067DF490",
+                        "bytes":  132446,
+                        "failure":  null,
+                        "substantive_archive_review_completed":  false,
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    },
+                    {
+                        "id":  "P55A-S03",
+                        "district_code":  "DE",
+                        "requested_url":  "https://www.youngconaway.com/news/partner-john-t-dorsey-appointed-to-the-bench-of-the-u-s-bankruptcy-court-for-the-district-of-delaware/",
+                        "source_class":  "NON_GOVERNMENT_CORROBORATION",
+                        "purpose":  "Contemporaneous May 2019 appointment announcement",
+                        "representation":  "html",
+                        "retrieved_utc":  "2026-11-24T02:52:20.1849408Z",
+                        "status":  "BLOCKED",
+                        "http_status":  null,
+                        "content_type":  null,
+                        "redirect_location":  null,
+                        "filename":  "P55A-S03-DE.html",
+                        "sha256":  null,
+                        "bytes":  0,
+                        "failure":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
+                        "substantive_archive_review_completed":  false,
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    },
+                    {
+                        "id":  "P55A-S04",
+                        "district_code":  "DE",
+                        "requested_url":  "https://insolvencyondemand.com/index.php/speakers/john-t-dorsey-esq",
+                        "source_class":  "NON_GOVERNMENT_CORROBORATION",
+                        "purpose":  "Reported June 11 2019 swearing-in date",
+                        "representation":  "html",
+                        "retrieved_utc":  "2026-11-24T02:52:21.4039565Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html; charset=UTF-8",
+                        "redirect_location":  null,
+                        "filename":  "P55A-S04-DE.html",
+                        "sha256":  "55A6D87537281C4856B56564BCA43BD04D4FEA4B6EBA2A9111A0F04632D16B18",
+                        "bytes":  48829,
+                        "failure":  null,
+                        "substantive_archive_review_completed":  false,
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    },
+                    {
+                        "id":  "P55A-S05",
+                        "district_code":  "NATIONAL",
+                        "requested_url":  "https://www.fjc.gov/node/11907501",
+                        "source_class":  "OFFICIAL_JUDICIAL_RESEARCH",
+                        "purpose":  "Historical authorized judgeship counts and expiration events",
+                        "representation":  "html",
+                        "retrieved_utc":  "2026-11-24T02:52:23.5244919Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html; charset=utf-8",
+                        "redirect_location":  null,
+                        "filename":  "P55A-S05-NATIONAL.html",
+                        "sha256":  "1EF518ED63B3AC0E96DD8F9C542C930DCD66D2F8EF6388D0A9657316C00378AC",
+                        "bytes":  85542,
+                        "failure":  null,
+                        "substantive_archive_review_completed":  false,
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    },
+                    {
+                        "id":  "P55A-S06",
+                        "district_code":  "FL-M",
+                        "requested_url":  "https://content.govdelivery.com/accounts/USFEDCOURTS/bulletins/2afa630",
+                        "source_class":  "OFFICIAL_COURT_DISTRIBUTED_NOTICE",
+                        "purpose":  "Separate Jacksonville retirement and Orlando additional-office recruitment",
+                        "representation":  "html",
+                        "retrieved_utc":  "2026-11-24T02:52:23.9803170Z",
+                        "status":  "ACQUIRED",
+                        "http_status":  200,
+                        "content_type":  "text/html; charset=utf-8",
+                        "redirect_location":  null,
+                        "filename":  "P55A-S06-FL-M.html",
+                        "sha256":  "CF34CEED377E87BF1F0EA734A9A51C9FCE91F344F8BC95B5FB215611A04EB101",
+                        "bytes":  11805,
+                        "failure":  null,
+                        "substantive_archive_review_completed":  false,
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    }
+                ],
+    "visual_supplement":  {
+                              "supplement_id":  "NCEC-D47-MI-E-ADMIN-19-02-VISUAL",
+                              "repository_source_path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/additional-office-evidence-p54c/P54A-S05-MI-E.pdf",
+                              "source_sha256":  "0BB3732CFB7B406463A57F70364C6E5DD66404AB8109B84B1F618C219F170D4B",
+                              "examination_origin":  "INDEPENDENT_VISUAL_REVIEW_OF_EXACT_P54A_ARCHIVE_SOURCE",
+                              "newly_examined_pages":  [
+                                                           2,
+                                                           3
+                                                       ],
+                              "previously_examined_pages":  [
+                                                                1
+                                                            ],
+                              "cumulative_pages_examined":  3,
+                              "total_pages":  3,
+                              "issuing_officer":  "Phillip J. Shefferly",
+                              "issuing_role":  "Chief Judge",
+                              "order_date":  "2019-06-03",
+                              "visible_handwritten_signature_observed":  true,
+                              "signature_authenticity_independently_verified":  false,
+                              "retrospective_directive":  {
+                                                              "executor":  "Clerk of Court",
+                                                              "action":  "REASSIGN_PENDING_FLINT_CASES_AND_ASSOCIATED_ADVERSARY_PROCEEDINGS",
+                                                              "target_judge":  "Joel D. Applebaum",
+                                                              "timing":  "AS_SOON_AS_REASONABLY_PRACTICABLE",
+                                                              "exclusion":  "EXHIBIT_A",
+                                                              "source_page":  1
+                                                          },
+                              "prospective_directive":  {
+                                                            "executor":  "Clerk of Court",
+                                                            "action":  "ASSIGN_SUBSEQUENTLY_FILED_FLINT_BANKRUPTCY_CASES_AND_ADVERSARY_PROCEEDINGS",
+                                                            "target_judge":  "Joel D. Applebaum",
+                                                            "timing":  "AS_SOON_AS_REASONABLY_PRACTICABLE",
+                                                            "source_page":  2
+                                                        },
+                              "exclusion_register":  {
+                                                         "exhibit":  "A",
+                                                         "source_page":  3,
+                                                         "list_date":  "2019-05-30",
+                                                         "retained_judge":  "Daniel S. Opperman",
+                                                         "observed_entry_count":  17,
+                                                         "observed_case_identifiers":  [
+                                                                                           "19-3002",
+                                                                                           "18-31596",
+                                                                                           "18-3058",
+                                                                                           "16-31651",
+                                                                                           "18-3056",
+                                                                                           "18-3057",
+                                                                                           "17-30077",
+                                                                                           "18-3016",
+                                                                                           "18-3019",
+                                                                                           "12-32264",
+                                                                                           "19-3018",
+                                                                                           "19-3015",
+                                                                                           "16-30102",
+                                                                                           "18-31345",
+                                                                                           "18-3070",
+                                                                                           "18-3072",
+                                                                                           "18-32122"
+                                                                                       ],
+                                                         "identifier_membership_visually_examined":  true,
+                                                         "case_names_reproduced":  false,
+                                                         "actual_retention_verified":  false
+                                                     },
+                              "original_appointment_instrument_verified":  false,
+                              "statutory_office_attribution_verified":  false,
+                              "actual_reassignment_completion_verified":  false,
+                              "actual_prospective_assignment_verified":  false,
+                              "independent_effect_evidence_verified":  false,
+                              "legal_admission":  false,
+                              "execution_permission":  false
+                          },
+    "preliminary_research_observations":  [
+                                              {
+                                                  "observation_id":  "P55A-O01",
+                                                  "district_code":  "DE",
+                                                  "judicial_identity":  "John T. Dorsey",
+                                                  "event_type":  "DEATH_ANNOUNCEMENT",
+                                                  "announcement_date":  "2026-04-15",
+                                                  "source_ids":  [
+                                                                     "P55A-S01"
+                                                                 ],
+                                                  "exact_death_date":  null,
+                                                  "vacancy_effective_date":  null,
+                                                  "candidate_qualifying_cause":  "DEATH",
+                                                  "actual_vacancy_ordinal":  null,
+                                                  "refill_disposition":  "UNDETERMINED",
+                                                  "acquired_source_ids":  [
+                                                                              "P55A-S01"
+                                                                          ],
+                                                  "substantive_archive_review_completed":  false,
+                                                  "original_appointment_instrument_verified":  false,
+                                                  "appointment_event_verified":  false,
+                                                  "vacancy_event_verified":  false,
+                                                  "statutory_seat_identity_verified":  false,
+                                                  "controlling_date_certified":  false,
+                                                  "legal_admission":  false,
+                                                  "execution_permission":  false
+                                              },
+                                              {
+                                                  "observation_id":  "P55A-O02",
+                                                  "district_code":  "DE",
+                                                  "judicial_identity":  "John T. Dorsey",
+                                                  "event_type":  "CHIEF_JUDGE_DESIGNATION",
+                                                  "reported_commencement_date":  "2024-07-01",
+                                                  "reported_scheduled_end":  "2027-06-30",
+                                                  "earlier_termination_condition":  "UNTIL_FURTHER_NOTICE",
+                                                  "statutory_basis":  "28 USC 154(b)",
+                                                  "source_ids":  [
+                                                                     "P55A-S02"
+                                                                 ],
+                                                  "relationship":  "DESIGNATION_DISTINCT_FROM_ORIGINAL_APPOINTMENT",
+                                                  "acquired_source_ids":  [
+                                                                              "P55A-S02"
+                                                                          ],
+                                                  "substantive_archive_review_completed":  false,
+                                                  "original_appointment_instrument_verified":  false,
+                                                  "appointment_event_verified":  false,
+                                                  "vacancy_event_verified":  false,
+                                                  "statutory_seat_identity_verified":  false,
+                                                  "controlling_date_certified":  false,
+                                                  "legal_admission":  false,
+                                                  "execution_permission":  false
+                                              },
+                                              {
+                                                  "observation_id":  "P55A-O03",
+                                                  "district_code":  "DE",
+                                                  "judicial_identity":  "John T. Dorsey",
+                                                  "event_type":  "APPOINTMENT_ANNOUNCEMENT",
+                                                  "announcement_date":  "2019-05-21",
+                                                  "source_ids":  [
+                                                                     "P55A-S03"
+                                                                 ],
+                                                  "evidence_class":  "NON_GOVERNMENT_CORROBORATION",
+                                                  "original_appointment_decision_date":  null,
+                                                  "acquired_source_ids":  [
+
+                                                                          ],
+                                                  "substantive_archive_review_completed":  false,
+                                                  "original_appointment_instrument_verified":  false,
+                                                  "appointment_event_verified":  false,
+                                                  "vacancy_event_verified":  false,
+                                                  "statutory_seat_identity_verified":  false,
+                                                  "controlling_date_certified":  false,
+                                                  "legal_admission":  false,
+                                                  "execution_permission":  false
+                                              },
+                                              {
+                                                  "observation_id":  "P55A-O04",
+                                                  "district_code":  "DE",
+                                                  "judicial_identity":  "John T. Dorsey",
+                                                  "event_type":  "REPORTED_SWEARING_IN",
+                                                  "candidate_date":  "2019-06-11",
+                                                  "source_ids":  [
+                                                                     "P55A-S04"
+                                                                 ],
+                                                  "evidence_class":  "NON_GOVERNMENT_CORROBORATION",
+                                                  "conditional_anniversary":  "2034-06-11",
+                                                  "candidate_duration_years":  15,
+                                                  "candidate_date_basis":  "SWEARING_DATE_PROXY_ONLY",
+                                                  "threshold_reliance":  "BLOCKED",
+                                                  "acquired_source_ids":  [
+                                                                              "P55A-S04"
+                                                                          ],
+                                                  "substantive_archive_review_completed":  false,
+                                                  "original_appointment_instrument_verified":  false,
+                                                  "appointment_event_verified":  false,
+                                                  "vacancy_event_verified":  false,
+                                                  "statutory_seat_identity_verified":  false,
+                                                  "controlling_date_certified":  false,
+                                                  "legal_admission":  false,
+                                                  "execution_permission":  false
+                                              },
+                                              {
+                                                  "observation_id":  "P55A-O05",
+                                                  "district_code":  "NATIONAL",
+                                                  "event_type":  "HISTORICAL_AUTHORIZED_JUDGESHIP_SERIES",
+                                                  "source_ids":  [
+                                                                     "P55A-S05"
+                                                                 ],
+                                                  "relationship":  "AGGREGATE_AND_DISTRICT_AUTHORIZATION_CONTEXT",
+                                                  "historical_seat_identity_certified":  false,
+                                                  "acquired_source_ids":  [
+                                                                              "P55A-S05"
+                                                                          ],
+                                                  "substantive_archive_review_completed":  false,
+                                                  "original_appointment_instrument_verified":  false,
+                                                  "appointment_event_verified":  false,
+                                                  "vacancy_event_verified":  false,
+                                                  "statutory_seat_identity_verified":  false,
+                                                  "controlling_date_certified":  false,
+                                                  "legal_admission":  false,
+                                                  "execution_permission":  false
+                                              },
+                                              {
+                                                  "observation_id":  "P55A-O06",
+                                                  "district_code":  "FL-M",
+                                                  "event_type":  "DISTINCT_RECRUITMENT_ORIGINS",
+                                                  "announcement_date":  "2020-12-04",
+                                                  "jacksonville_origin":  "ANTICIPATED_JERRY_FUNK_RETIREMENT",
+                                                  "orlando_origin":  "NEW_2017_TEMPORARY_JUDGESHIP",
+                                                  "source_ids":  [
+                                                                     "P55A-S06"
+                                                                 ],
+                                                  "robson_attribution":  "PRIORITY_CANDIDATE_UNVERIFIED",
+                                                  "vaughan_prior_attribution":  "SUSPENDED",
+                                                  "acquired_source_ids":  [
+                                                                              "P55A-S06"
+                                                                          ],
+                                                  "substantive_archive_review_completed":  false,
+                                                  "original_appointment_instrument_verified":  false,
+                                                  "appointment_event_verified":  false,
+                                                  "vacancy_event_verified":  false,
+                                                  "statutory_seat_identity_verified":  false,
+                                                  "controlling_date_certified":  false,
+                                                  "legal_admission":  false,
+                                                  "execution_permission":  false
+                                              }
+                                          ],
+    "institutional_records_requirements":  [
+                                               {
+                                                   "request_id":  "P55A-R01",
+                                                   "district_code":  "DE",
+                                                   "proposed_custodian":  "Office of the Circuit Executive or Clerk, Third Circuit",
+                                                   "judicial_identities":  [
+                                                                               "John T. Dorsey",
+                                                                               "Karen B. Owens"
+                                                                           ],
+                                                   "requested_records":  [
+                                                                             "Final original appointment instruments",
+                                                                             "Appointment decision and effective dates",
+                                                                             "Public records linking appointments to PL115-72 section 1003(a)(1)"
+                                                                         ],
+                                                   "disposition":  "DRAFT_NOT_TRANSMITTED",
+                                                   "public_release_only":  true,
+                                                   "records_received":  false,
+                                                   "legal_admission":  false
+                                               },
+                                               {
+                                                   "request_id":  "P55A-R02",
+                                                   "district_code":  "DE",
+                                                   "proposed_custodian":  "Clerk, Bankruptcy Court or relevant Third Circuit records custodian",
+                                                   "judicial_identities":  [
+                                                                               "John T. Dorsey"
+                                                                           ],
+                                                   "requested_records":  [
+                                                                             "Official record of date judicial service ended",
+                                                                             "Official vacancy-effective date if separately recorded",
+                                                                             "Public vacancy classification or subsequent recruitment authority"
+                                                                         ],
+                                                   "disposition":  "DRAFT_NOT_TRANSMITTED",
+                                                   "public_release_only":  true,
+                                                   "records_received":  false,
+                                                   "legal_admission":  false
+                                               },
+                                               {
+                                                   "request_id":  "P55A-R03",
+                                                   "district_code":  "MI-E",
+                                                   "proposed_custodian":  "Office of the Circuit Executive or Clerk, Sixth Circuit",
+                                                   "judicial_identities":  [
+                                                                               "Joel D. Applebaum"
+                                                                           ],
+                                                   "requested_records":  [
+                                                                             "Original May 23 2019 appointment instrument",
+                                                                             "May 31 2019 effective appointment confirmation",
+                                                                             "Public records identifying additional-office or succession origin",
+                                                                             "Public records linking appointment to PL115-72 section 1003(a)(3)"
+                                                                         ],
+                                                   "disposition":  "DRAFT_NOT_TRANSMITTED",
+                                                   "public_release_only":  true,
+                                                   "records_received":  false,
+                                                   "legal_admission":  false
+                                               },
+                                               {
+                                                   "request_id":  "P55A-R04",
+                                                   "district_code":  "FL-M",
+                                                   "proposed_custodian":  "Office of the Circuit Executive or Clerk, Eleventh Circuit",
+                                                   "judicial_identities":  [
+                                                                               "Grace E. Robson",
+                                                                               "Tiffany P. Geyer"
+                                                                           ],
+                                                   "requested_records":  [
+                                                                             "Final appointment instruments and effective dates",
+                                                                             "Public records identifying recruitment-to-appointment relationships",
+                                                                             "Public records distinguishing additional office from Jennemann succession",
+                                                                             "Public records linking relevant appointment to PL115-72 section 1003(a)(2)"
+                                                                         ],
+                                                   "disposition":  "DRAFT_NOT_TRANSMITTED",
+                                                   "public_release_only":  true,
+                                                   "records_received":  false,
+                                                   "legal_admission":  false
+                                               },
+                                               {
+                                                   "request_id":  "P55A-R05",
+                                                   "district_code":  "NATIONAL",
+                                                   "proposed_custodian":  "Administrative Office of the US Courts or relevant circuit records custodians",
+                                                   "judicial_identities":  [
+
+                                                                           ],
+                                                   "requested_records":  [
+                                                                             "Historical district authorized office counts",
+                                                                             "Publicly releasable appointment and vacancy chronology",
+                                                                             "Records identifying statutory vacancy ordinal methodology if maintained"
+                                                                         ],
+                                                   "disposition":  "DRAFT_NOT_TRANSMITTED",
+                                                   "public_release_only":  true,
+                                                   "records_received":  false,
+                                                   "legal_admission":  false
+                                               }
+                                           ],
+    "inherited_candidate_dispositions":  {
+                                             "florida_robson":  "PRIORITY_CANDIDATE_CROSS_SOURCE_INFERENCE",
+                                             "florida_vaughan":  "PRIOR_ATTRIBUTION_SUSPENDED",
+                                             "florida_geyer":  "SEPARATE_SUCCESSION_CANDIDATE",
+                                             "michigan_applebaum":  "PRIORITY_CANDIDATE_NOT_STATUTORY_ATTRIBUTION",
+                                             "delaware_owens":  "OFFICIAL_APPOINTMENT_DATE_CORROBORATED",
+                                             "delaware_dorsey_original_appointment_date":  "UNRESOLVED",
+                                             "collective_delaware_office_associations":  2
+                                         },
+    "inherited_conditional_candidate_dates":  [
+                                                  {
+                                                      "district_code":  "DE",
+                                                      "judicial_identity":  "Karen B. Owens",
+                                                      "date_basis":  "OFFICIAL_REPORTED_APPOINTMENT_DATE",
+                                                      "candidate_base_date":  "2019-06-17",
+                                                      "candidate_duration_years":  15,
+                                                      "expected_anniversary":  "2034-06-17",
+                                                      "source_ids":  [
+                                                                         "P54A-S08"
+                                                                     ],
+                                                      "calculated_anniversary":  "2034-06-17",
+                                                      "arithmetic_verified":  true,
+                                                      "threshold_reliance":  "BLOCKED",
+                                                      "controlling_appointment_date":  null,
+                                                      "controlling_threshold_date":  null,
+                                                      "statutory_office_attribution_verified":  false,
+                                                      "appointment_event_verified":  false,
+                                                      "controlling_date_certified":  false,
+                                                      "legal_admission":  false,
+                                                      "execution_permission":  false
+                                                  },
+                                                  {
+                                                      "district_code":  "MI-E",
+                                                      "judicial_identity":  "Joel D. Applebaum",
+                                                      "date_basis":  "CORROBORATED_REPORTED_EFFECTIVE_APPOINTMENT_DATE",
+                                                      "candidate_base_date":  "2019-05-31",
+                                                      "candidate_duration_years":  15,
+                                                      "expected_anniversary":  "2034-05-31",
+                                                      "source_ids":  [
+                                                                         "P54A-S05",
+                                                                         "P54A-S07"
+                                                                     ],
+                                                      "calculated_anniversary":  "2034-05-31",
+                                                      "arithmetic_verified":  true,
+                                                      "threshold_reliance":  "BLOCKED",
+                                                      "controlling_appointment_date":  null,
+                                                      "controlling_threshold_date":  null,
+                                                      "statutory_office_attribution_verified":  false,
+                                                      "appointment_event_verified":  false,
+                                                      "controlling_date_certified":  false,
+                                                      "legal_admission":  false,
+                                                      "execution_permission":  false
+                                                  },
+                                                  {
+                                                      "district_code":  "FL-M",
+                                                      "judicial_identity":  "Grace E. Robson",
+                                                      "date_basis":  "REPORTED_SWEARING_DATE_PROXY_ONLY",
+                                                      "candidate_base_date":  "2021-11-03",
+                                                      "candidate_duration_years":  10,
+                                                      "expected_anniversary":  "2031-11-03",
+                                                      "source_ids":  [
+                                                                         "P54A-S03"
+                                                                     ],
+                                                      "calculated_anniversary":  "2031-11-03",
+                                                      "arithmetic_verified":  true,
+                                                      "threshold_reliance":  "BLOCKED",
+                                                      "controlling_appointment_date":  null,
+                                                      "controlling_threshold_date":  null,
+                                                      "statutory_office_attribution_verified":  false,
+                                                      "appointment_event_verified":  false,
+                                                      "controlling_date_certified":  false,
+                                                      "legal_admission":  false,
+                                                      "execution_permission":  false
+                                                  }
+                                              ],
+    "statutory_appointment_targets":  [
+                                          {
+                                              "target_id":  "P52A-AP01",
+                                              "district_code":  "DE",
+                                              "circuit":  3,
+                                              "statutory_provision":  "PL115-72 section 1003(a)(1)",
+                                              "candidate_office_slot":  1,
+                                              "statutory_seat_id":  null,
+                                              "candidate_appointment_date":  null,
+                                              "appointment_event_verified":  false
+                                          },
+                                          {
+                                              "target_id":  "P52A-AP02",
+                                              "district_code":  "DE",
+                                              "circuit":  3,
+                                              "statutory_provision":  "PL115-72 section 1003(a)(1)",
+                                              "candidate_office_slot":  2,
+                                              "statutory_seat_id":  null,
+                                              "candidate_appointment_date":  null,
+                                              "appointment_event_verified":  false
+                                          },
+                                          {
+                                              "target_id":  "P52A-AP03",
+                                              "district_code":  "FL-M",
+                                              "circuit":  11,
+                                              "statutory_provision":  "PL115-72 section 1003(a)(2)",
+                                              "candidate_office_slot":  1,
+                                              "statutory_seat_id":  null,
+                                              "candidate_appointment_date":  null,
+                                              "appointment_event_verified":  false
+                                          },
+                                          {
+                                              "target_id":  "P52A-AP04",
+                                              "district_code":  "MI-E",
+                                              "circuit":  6,
+                                              "statutory_provision":  "PL115-72 section 1003(a)(3)",
+                                              "candidate_office_slot":  1,
+                                              "statutory_seat_id":  null,
+                                              "candidate_appointment_date":  null,
+                                              "appointment_event_verified":  false
+                                          }
+                                      ],
+    "inherited_exception_register":  [
+                                         {
+                                             "id":  "P48A-EX-001",
+                                             "category":  "STATUTORY_SOURCE_COVERAGE",
+                                             "subject":  "2025 United States Code representation",
+                                             "status":  "HTTP_302_REDIRECT_UNRESOLVED",
+                                             "priority":  1,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/post-2023-statutory-coverage-p47c/post-2023-statutory-coverage-review.json",
+                                             "required_evidence":  [
+                                                                       "Official redirect destination or alternative official representation",
+                                                                       "Verified source identity and edition",
+                                                                       "Retrieval timestamp and SHA256",
+                                                                       "Comparison against 2024 statutory representation"
+                                                                   ],
+                                             "closure_condition":  "OFFICIAL_REPRESENTATION_VERIFIED_OR_COVERAGE_LIMIT_DOCUMENTED",
+                                             "blocks":  [
+                                                            "EXHAUSTIVE_POST_2023_COVERAGE"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-002",
+                                             "category":  "HISTORICAL_STATUTORY_REFERENCE",
+                                             "subject":  "PL109-8 section 1223(b)(2)(C)",
+                                             "status":  "OBSERVED_UNRESOLVED",
+                                             "priority":  1,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-judicial-authority-reconciliation.json",
+                                             "required_evidence":  [
+                                                                       "Exact enacted cross-reference",
+                                                                       "Official correction or superseding provision if any",
+                                                                       "Subsequent Delaware-specific statutory treatment",
+                                                                       "Documented interpretation boundary"
+                                                                   ],
+                                             "closure_condition":  "CROSS_REFERENCE_RESOLVED_OR_EXPLICITLY_RETAINED_AS_BLOCKING",
+                                             "blocks":  [
+                                                            "AFFECTED_DELAWARE_HISTORICAL_CHAIN",
+                                                            "AFFECTED_DELAWARE_SEAT_CERTIFICATION"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-003",
+                                             "category":  "CONGRESSIONAL_REAUTHORIZATION",
+                                             "subject":  "PL112-121 section 4",
+                                             "status":  "NOT_VERIFIED",
+                                             "priority":  1,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-judicial-authority-reconciliation.json",
+                                             "required_evidence":  [
+                                                                       "Applicable congressional committee review records",
+                                                                       "Administrative Office supporting report",
+                                                                       "Workload cost revenue and filing evidence",
+                                                                       "Relationship to subsequent reauthorization"
+                                                                   ],
+                                             "closure_condition":  "REVIEW_REQUIREMENT_AND_AVAILABLE_COMPLIANCE_EVIDENCE_RECONCILED",
+                                             "blocks":  [
+                                                            "REAUTHORIZATION_COMPLIANCE_CERTIFICATION"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-004",
+                                             "category":  "ENACTMENT_DATE_CONFLICT",
+                                             "subject":  "PL119-76 approval-date discrepancy",
+                                             "status":  "OPEN_BLOCKED",
+                                             "priority":  1,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-judicial-authority-reconciliation.json",
+                                             "required_evidence":  [
+                                                                       "Preserved conflicting source representations",
+                                                                       "Independent corroborating approval records",
+                                                                       "Official correction search",
+                                                                       "Documented source conflict adjudication",
+                                                                       "Applicable admission review"
+                                                                   ],
+                                             "closure_condition":  "CONTROLLING_DATE_ADMISSION_REQUIREMENTS_SATISFIED",
+                                             "blocks":  [
+                                                            "CONTROLLING_ENACTMENT_DATE",
+                                                            "CONTROLLING_EFFECTIVE_DATE",
+                                                            "DEPENDENT_STATUTORY_CONSEQUENCES"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-005",
+                                             "category":  "SUCCESSOR_TEMPORAL_SEMANTICS",
+                                             "subject":  "Predecessor and successor vacancy predicates",
+                                             "status":  "PENDING_SUBSTANTIVE_RECONCILIATION",
+                                             "priority":  1,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-judicial-authority-reconciliation.json",
+                                             "required_evidence":  [
+                                                                       "Fifteen immediate amendment-target rules",
+                                                                       "Twenty-six preliminary predicate mappings",
+                                                                       "Strict versus inclusive temporal semantics",
+                                                                       "Predecessor and successor ordinal separation",
+                                                                       "Appointment-dependent temporal origins",
+                                                                       "Exact first eligible day analysis"
+                                                                   ],
+                                             "closure_condition":  "SOURCE_BOUND_TEMPORAL_RULES_RECONCILED_WITHOUT_UNSUPPORTED_DATES",
+                                             "blocks":  [
+                                                            "CONTROLLING_THRESHOLD_DATES",
+                                                            "VACANCY_ORDINAL_CERTIFICATION"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-006",
+                                             "category":  "HISTORICAL_DEPENDENCY_COVERAGE",
+                                             "subject":  "Nine identified statutory instruments",
+                                             "status":  "PENDING",
+                                             "priority":  1,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-judicial-authority-reconciliation.json",
+                                             "required_evidence":  [
+                                                                       "1992 originating authorization",
+                                                                       "1996 appointment-origin amendment",
+                                                                       "2005 and 2012 extension provisions",
+                                                                       "2017 intervening amendment and successor provisions",
+                                                                       "2020 intervening amendment and successor provisions",
+                                                                       "2026 amendment and effective-date predicates",
+                                                                       "Bounded intervening-law coverage examination"
+                                                                   ],
+                                             "closure_condition":  "DEPENDENCY_SCOPE_AND_REMAINING_GAPS_EXPLICITLY_ADJUDICATED",
+                                             "blocks":  [
+                                                            "EXHAUSTIVE_STATUTORY_CHAIN_CERTIFICATION"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-007",
+                                             "category":  "CONSTITUTIONAL_SOURCE_PROVENANCE",
+                                             "subject":  "NARA Constitution retrieval discrepancy",
+                                             "status":  "OPEN_BLOCKED",
+                                             "priority":  2,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-judicial-authority-reconciliation.json",
+                                             "required_evidence":  [
+                                                                       "Both original source representations",
+                                                                       "Both retrieval fingerprints and timestamps",
+                                                                       "Documented substantive comparison",
+                                                                       "Source conflict policy adjudication"
+                                                                   ],
+                                             "closure_condition":  "SOURCE_DISCREPANCY_RECONCILED_UNDER_EXISTING_POLICY",
+                                             "blocks":  [
+                                                            "AFFECTED_CONSTITUTIONAL_SOURCE_ADMISSION"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-008",
+                                             "category":  "PROVENANCE_AUDIT_RENDERING",
+                                             "subject":  "Constitution hydration audit rendering defect",
+                                             "status":  "CORRECTION_PENDING",
+                                             "priority":  2,
+                                             "source_anchor":  "00-constitutional-source/records/CONSTITUTION_HYDRATION_PROVENANCE_AUDIT.md",
+                                             "required_evidence":  [
+                                                                       "Exact committed audit representation",
+                                                                       "Original historical commit and blob identifiers",
+                                                                       "Independent reconstruction of omitted values",
+                                                                       "Append-only correction or separately authorized repair"
+                                                                   ],
+                                             "closure_condition":  "RENDERING_DEFECT_REPRODUCED_AND_CORRECTED_WITH_PROVENANCE",
+                                             "blocks":  [
+                                                            "AFFECTED_AUDIT_RECORD_CERTIFICATION"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         },
+                                         {
+                                             "id":  "P48A-EX-009",
+                                             "category":  "INSTITUTIONAL_PUBLICATION_METADATA",
+                                             "subject":  "Table 11 publication scope discrepancy",
+                                             "status":  "OBSERVED_UNRESOLVED",
+                                             "priority":  2,
+                                             "source_anchor":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-judicial-authority-reconciliation.json",
+                                             "required_evidence":  [
+                                                                       "Official publication index representation",
+                                                                       "Corresponding Table 11 PDF",
+                                                                       "Comparison of listed and actual observation years",
+                                                                       "Documented limitations on longitudinal reliance"
+                                                                   ],
+                                             "closure_condition":  "PUBLICATION_SCOPE_RECONCILED_OR_RELIANCE_LIMITED",
+                                             "blocks":  [
+                                                            "AFFECTED_LONGITUDINAL_DATA_CERTIFICATION"
+                                                        ],
+                                             "resolution_verified":  false,
+                                             "formal_closure":  false,
+                                             "legal_admission":  false,
+                                             "execution_permission":  false
+                                         }
+                                     ],
+    "additional_research_exceptions":  [
+                                           {
+                                               "correction_id":  "NCEC-D47-FL-M-APPOINTMENT-ATTRIBUTION-001",
+                                               "district_code":  "FL-M",
+                                               "statutory_provision":  "PL115-72 section 1003(a)(2)",
+                                               "predecessor_candidate":  "Lori V. Vaughan",
+                                               "predecessor_record_preserved":  true,
+                                               "reported_appointment_date":  "2020-02-25",
+                                               "contradictory_recruitment_date":  "2020-12-04",
+                                               "contradiction_source_ids":  [
+                                                                                "P53B-S01",
+                                                                                "P53B-S02",
+                                                                                "P53B-S03",
+                                                                                "P53B-S04"
+                                                                            ],
+                                               "disposition":  "PRIOR_ATTRIBUTION_SUSPENDED",
+                                               "prior_threshold_reliance":  "BLOCKED",
+                                               "original_additional_office_appointee":  "UNRESOLVED",
+                                               "replacement_candidate":  null,
+                                               "controlling_appointment_date":  null,
+                                               "controlling_threshold_date":  null,
+                                               "final_exclusion_certified":  false,
+                                               "formal_closure":  false,
+                                               "legal_admission":  false,
+                                               "execution_permission":  false
+                                           }
+                                       ],
+    "inherited_followup_requirements":  [
+                                            {
+                                                "district_code":  "FL-M",
+                                                "requirement":  "OBTAIN_ROBSON_ORIGINAL_APPOINTMENT_INSTRUMENT_AND_EFFECTIVE_DATE"
+                                            },
+                                            {
+                                                "district_code":  "FL-M",
+                                                "requirement":  "ESTABLISH_ROBSON_RECRUITMENT_TO_ADDITIONAL_OFFICE_RELATIONSHIP"
+                                            },
+                                            {
+                                                "district_code":  "MI-E",
+                                                "requirement":  "OBTAIN_APPLEBAUM_ORIGINAL_APPOINTMENT_INSTRUMENT_AND_OFFICE_ATTRIBUTION"
+                                            },
+                                            {
+                                                "district_code":  "MI-E",
+                                                "requirement":  "EXAMINE_REMAINING_ADMINISTRATIVE_ORDER_PAGES_AND_EXHIBIT_A"
+                                            },
+                                            {
+                                                "district_code":  "MI-E",
+                                                "requirement":  "RECONSTRUCT_PRE_AND_POST_2017_OFFICE_OCCUPANCY_AND_SUCCESSION"
+                                            },
+                                            {
+                                                "district_code":  "DE",
+                                                "requirement":  "OBTAIN_DORSEY_ORIGINAL_APPOINTMENT_INSTRUMENT_AND_EFFECTIVE_DATE"
+                                            },
+                                            {
+                                                "district_code":  "DE",
+                                                "requirement":  "OBTAIN_OWENS_ORIGINAL_APPOINTMENT_INSTRUMENT"
+                                            },
+                                            {
+                                                "district_code":  "DE",
+                                                "requirement":  "RESOLVE_INDIVIDUAL_STATUTORY_OFFICE_AND_TEMPORAL_RELATIONSHIPS"
+                                            }
+                                        ],
+    "next_research_wave":  {
+                               "wave":  "02",
+                               "districts":  [
+                                                 "MD",
+                                                 "PR",
+                                                 "FL-S"
+                                             ],
+                               "predicates":  7,
+                               "disposition":  "PLANNED_AFTER_ACQUISITION_REVIEW",
+                               "wave_01_formal_closure":  false
+                           },
+    "limitations":  {
+                        "preliminary_acquisition_only":  true,
+                        "records_requests_transmitted":  0,
+                        "original_appointment_instruments_verified":  0,
+                        "appointment_events_verified":  0,
+                        "vacancy_events_verified":  0,
+                        "statutory_seat_identities_verified":  0,
+                        "controlling_dates_certified":  0,
+                        "district_seat_authority_certified":  0,
+                        "actual_administrative_effects_verified":  0,
+                        "inherited_exceptions_closed":  0,
+                        "additional_research_exceptions_closed":  0,
+                        "historical_dependency_closure":  false,
+                        "exhaustive_statutory_coverage":  false,
+                        "statutory_chain_certified":  false,
+                        "r137_formal_gate":  "NOT_VERIFIED",
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    }
+}

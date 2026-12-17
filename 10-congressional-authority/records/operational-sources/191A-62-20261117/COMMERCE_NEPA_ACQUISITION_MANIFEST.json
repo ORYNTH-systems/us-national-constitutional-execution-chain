@@ -1,0 +1,37 @@
+{
+  "batch": "191A-62",
+  "purpose": "Official Commerce NEPA procedure source acquisition",
+  "sources": [
+    {
+      "document_number": "2025-12272",
+      "publication_date": "2025-07-01",
+      "title": "Procedures for Considering Environmental Impacts",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-07-01/pdf/2025-12272.pdf",
+      "local_path": "10-congressional-authority\\records\\operational-sources\\191A-62-20261117\\2025-12272.pdf",
+      "bytes": 223829,
+      "sha256": "BF66E148D444D68EE5D7A21F293284271E4E435E9D8619C8F16410E337E6EA99"
+    },
+    {
+      "document_number": "2025-14110",
+      "publication_date": "2025-07-28",
+      "title": "Procedures for Considering Environmental Impacts; Correction",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-07-28/pdf/2025-14110.pdf",
+      "local_path": "10-congressional-authority\\records\\operational-sources\\191A-62-20261117\\2025-14110.pdf",
+      "bytes": 225402,
+      "sha256": "38E8461971BA6ED59115A54581F29B286C43C8ED50C6EFDE8D693516FE4889B2"
+    },
+    {
+      "document_number": "2024-29088",
+      "publication_date": "2024-12-11",
+      "title": "National Environmental Policy Act; Proposed Implementing Procedures and Categorical Exclusions",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-11/pdf/2024-29088.pdf",
+      "local_path": "10-congressional-authority\\records\\operational-sources\\191A-62-20261117\\2024-29088.pdf",
+      "bytes": 244101,
+      "sha256": "F6C1D4A89669C8F4012145343D6D1DB2D1730660B457E765952F74B4D19E98B0"
+    }
+  ],
+  "legal_applicability_verified": false,
+  "current_law_verified": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

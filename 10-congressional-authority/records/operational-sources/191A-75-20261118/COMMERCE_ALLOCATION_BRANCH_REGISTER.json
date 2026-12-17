@@ -1,0 +1,153 @@
+{
+  "step": "191A-75-R1",
+  "case": "CHIPS_ACT_PUBLIC_LAW_117_167",
+  "statutory_locator": "Division A, section 102(a)(4)",
+  "source_hashes": {
+    "public_law": "D54282D575A016EA573DDFFE5A40177362A3088720582AB750F15A5CD0AE3E65",
+    "crosswalk": "60DC2E250FEF6C302FC3B747940DA892F5E0B700C828DBF4DABDCB183D7441D2",
+    "predicates": "E4476B05D9C98434B38FEB0C394096D394DD0562F84C159803222F8B88A48061"
+  },
+  "statutory_anchor_evidence": {
+    "PRESIDENTIAL_SUBMISSION": {
+      "pdf_page": 9,
+      "anchor": "SUBMISSION OF COST ESTIMATES",
+      "excerpt": "hnology nodes under subsection (e) of that section, as added by section 103 of this Act. (4) ALLOCATION AUTHORITY.— (A) SUBMISSION OF COST ESTIMATES.—The President President. shall submit to Congress detailed account, program, and project allocations of the full amount made available under subsection (a)(2)— (i) for fiscal years 2022 and 2023, not later than Time period. 60 days after the date of enactment of this Act; and Deadline. (ii) for each subsequent fiscal year through 2026, as part of the annual budget submission of the Presi- dent under section 1105(a) of title 31, United States Code. (B) ALTERNATE ALLOCATION.— (i) IN GENERAL.—The"
+    },
+    "ALTERNATE_ALLOCATION": {
+      "pdf_page": 9,
+      "anchor": "ALTERNATE ALLOCATION",
+      "excerpt": ", as part of the annual budget submission of the Presi- dent under section 1105(a) of title 31, United States Code. (B) ALTERNATE ALLOCATION.— (i) IN GENERAL.—The Committees on Appropria- tions of the House of Representatives and the Senate may provide for alternate allocation of amounts made available under subsection (a)(2), including by account, program, and project. (ii) ALLOCATION BY PRESIDENT.— (I) NO ALTERNATE ALLOCATIONS.—If Congress has not enacted legislation establishing alternate allocations, including by account, program, andPUBLAWS with LAP5T8D0R2PROD on dkrause VerDate Sep 11 2014 13:57 Sep 27, 2022 Jkt 029139 PO 0016"
+    },
+    "NO_ALTERNATE": {
+      "pdf_page": 9,
+      "anchor": "NO ALTERNATE ALLOCATIONS",
+      "excerpt": " made available under subsection (a)(2), including by account, program, and project. (ii) ALLOCATION BY PRESIDENT.— (I) NO ALTERNATE ALLOCATIONS.—If Congress has not enacted legislation establishing alternate allocations, including by account, program, andPUBLAWS with LAP5T8D0R2PROD on dkrause VerDate Sep 11 2014 13:57 Sep 27, 2022 Jkt 029139 PO 00167 Frm 00009 Fmt 6580 Sfmt 6581 E:\\PUBLAW\\PUBL167.117 PUBL167"
+    },
+    "INSUFFICIENT_ALTERNATE": {
+      "pdf_page": 10,
+      "anchor": "INSUFFICIENT ALTERNATE ALLOCATION",
+      "excerpt": "he President or apportioned or allotted by account, program, and project pursuant to title 31, United States Code. (II) INSUFFICIENT ALTERNATE ALLOCATION.—If Congress enacts legislation establishing alternate allocations, including by account, program, and project, for amounts made available under sub- section (a)(2) that are less than the full amount appropriated under that subsection, the difference between the amount appropriated and the alter- nate allocation shall be allocated by the President and apportioned and allotted by account, program, and project pursuant to title 31, United States Code. (b) CHIPS FOR AMERICA DEFENSE FUND.— (1) ESTA"
+    },
+    "TITLE31_EXECUTION": {
+      "pdf_page": 10,
+      "anchor": "apportioned and allotted",
+      "excerpt": ", the difference between the amount appropriated and the alter- nate allocation shall be allocated by the President and apportioned and allotted by account, program, and project pursuant to title 31, United States Code. (b) CHIPS FOR AMERICA DEFENSE FUND.— (1) ESTABLISHMENT.—There is established in the Treasury of the United States a fund to be known as the ‘‘Creating Helpful Incentives to Produce Semiconductors (CHIPS) for America Defense Fund’’ (referred to in this subsection as the ‘‘Fund’’) to provide for those requirements that are necessary to carry out section 9903(b) of the William M. (Mac) Thornberry National Defense Authorizat"
+    }
+  },
+  "branches": [
+    {
+      "branch_id": "CHIPS-ALLOC-BR-001",
+      "condition": "Congress enacted applicable alternate allocations covering the full amount",
+      "required_evidence": [
+        "Enacted alternate-allocation legislation",
+        "Applicable fiscal-year and account/program/project allocations",
+        "Full amount reconciliation",
+        "Applicable Title 31 fiscal-control evidence"
+      ],
+      "historical_condition_verified": false,
+      "branch_selected": false
+    },
+    {
+      "branch_id": "CHIPS-ALLOC-BR-002",
+      "condition": "Congress enacted applicable alternate allocations for less than the full amount",
+      "required_evidence": [
+        "Enacted alternate-allocation legislation",
+        "Congressional allocation total",
+        "Verified difference from full appropriation",
+        "Presidential allocation and apportionment/allotment evidence for difference"
+      ],
+      "historical_condition_verified": false,
+      "branch_selected": false
+    },
+    {
+      "branch_id": "CHIPS-ALLOC-BR-003",
+      "condition": "Congress did not enact applicable alternate allocations by the statutory deadline",
+      "required_evidence": [
+        "Full-year Commerce/Justice/Science appropriations enactment date",
+        "Legislative search and negative-evidence assessment",
+        "Presidential allocation records",
+        "Applicable Title 31 apportionment and allotment records"
+      ],
+      "historical_condition_verified": false,
+      "branch_selected": false
+    }
+  ],
+  "fiscal_years": [
+    {
+      "fiscal_year": 2022,
+      "original_enacted_appropriation_usd": 24000000000,
+      "applicable_alternate_allocation_law": null,
+      "full_year_cjs_appropriations_enactment_date": null,
+      "congressional_alternate_allocation_usd": null,
+      "presidential_allocation_evidence": null,
+      "apportionment_evidence": null,
+      "allotment_evidence": null,
+      "selected_branch": null,
+      "legal_effect_adjudicated": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "fiscal_year": 2023,
+      "original_enacted_appropriation_usd": 7000000000,
+      "applicable_alternate_allocation_law": null,
+      "full_year_cjs_appropriations_enactment_date": null,
+      "congressional_alternate_allocation_usd": null,
+      "presidential_allocation_evidence": null,
+      "apportionment_evidence": null,
+      "allotment_evidence": null,
+      "selected_branch": null,
+      "legal_effect_adjudicated": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "fiscal_year": 2024,
+      "original_enacted_appropriation_usd": 6300000000,
+      "applicable_alternate_allocation_law": null,
+      "full_year_cjs_appropriations_enactment_date": null,
+      "congressional_alternate_allocation_usd": null,
+      "presidential_allocation_evidence": null,
+      "apportionment_evidence": null,
+      "allotment_evidence": null,
+      "selected_branch": null,
+      "legal_effect_adjudicated": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "fiscal_year": 2025,
+      "original_enacted_appropriation_usd": 6100000000,
+      "applicable_alternate_allocation_law": null,
+      "full_year_cjs_appropriations_enactment_date": null,
+      "congressional_alternate_allocation_usd": null,
+      "presidential_allocation_evidence": null,
+      "apportionment_evidence": null,
+      "allotment_evidence": null,
+      "selected_branch": null,
+      "legal_effect_adjudicated": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "fiscal_year": 2026,
+      "original_enacted_appropriation_usd": 6600000000,
+      "applicable_alternate_allocation_law": null,
+      "full_year_cjs_appropriations_enactment_date": null,
+      "congressional_alternate_allocation_usd": null,
+      "presidential_allocation_evidence": null,
+      "apportionment_evidence": null,
+      "allotment_evidence": null,
+      "selected_branch": null,
+      "legal_effect_adjudicated": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "interpretation_limits": [
+    "Branches are conditional analytical classifications",
+    "No alternate-allocation law verified in this step",
+    "Absence of alternate legislation not established",
+    "Statutory deadline requires fiscal-year-specific verification",
+    "Presidential allocation and Title 31 controls remain unverified",
+    "No transaction-level execution permission established"
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false,
+  "modifies_prior_evidence": false
+}

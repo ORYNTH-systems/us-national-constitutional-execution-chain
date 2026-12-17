@@ -1,0 +1,290 @@
+<mods xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd" ID="P0b002ee1de5bf91b">
+    <name type="corporate">
+         <namePart>United States Government Publishing Office</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">publisher</roleTerm>
+              <roleTerm authority="marcrelator" type="code">pbl</roleTerm>
+        </role>
+         <role>
+              <roleTerm authority="marcrelator" type="text">distributor</roleTerm>
+              <roleTerm authority="marcrelator" type="code">dst</roleTerm>
+        </role>
+    </name>
+    <name type="corporate">
+         <namePart>United States</namePart>
+         <namePart>National Archives and Records Administration</namePart>
+         <namePart>Office of the Federal Register</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">author</roleTerm>
+              <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+        </role>
+         <description>Government Organization</description>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <genre authority="marcgt">government publication</genre>
+    <language>
+         <languageTerm type="code" authority="iso639-2b">eng</languageTerm>
+    </language>
+    <extension>
+         <collectionCode>PLAW</collectionCode>
+         <category>Bills and Statutes</category>
+         <searchTitle>An act to amend titles 11 and 28, United States Code, to modify the compensation payable to trustees serving in cases under chapter 7 of title 11, United States Code, to extend the term of certain temporary offices of bankruptcy judges, and for other purposes.;Bankruptcy Administration Improvement Act of 2025;Public Law 119-76;</searchTitle>
+         <waisDatabaseName>119_cong_public_laws</waisDatabaseName>
+         <branch>legislative</branch>
+         <dateIngested>2026-02-13</dateIngested>
+         <associatedBills>S. 3424, 119th Congress
+					</associatedBills>
+         <associatedBills>S. 3424, 119th Congress
+					</associatedBills>
+    </extension>
+    <titleInfo>
+         <title>An act to amend titles 11 and 28, United States Code, to modify the compensation payable to trustees serving in cases under chapter 7 of title 11, United States Code, to extend the term of certain temporary offices of bankruptcy judges, and for other purposes.</title>
+    </titleInfo>
+    <titleInfo type="alternative">
+         <title>Bankruptcy Administration Improvement Act of 2025</title>
+    </titleInfo>
+    <titleInfo type="alternative">
+         <title>Public Law 119-76</title>
+    </titleInfo>
+    <originInfo>
+         <publisher>U.S. Government Publishing Office</publisher>
+         <dateIssued encoding="w3cdtf">2025-02-06</dateIssued>
+         <issuance>monographic</issuance>
+    </originInfo>
+    <physicalDescription>
+         <note type="source content type">deposited</note>
+         <digitalOrigin>born digital</digitalOrigin>
+         <extent>6 digital object pages</extent>
+    </physicalDescription>
+    <classification authority="sudocs">AE 2.110:119-76</classification>
+    <identifier type="uri">https://www.govinfo.gov/app/details/PLAW-119publ76</identifier>
+    <identifier type="local">P0b002ee1de5bf91b</identifier>
+    <identifier type="ILS system id">001467463</identifier>
+    <identifier type="former package identifier">f:publ076_119</identifier>
+    <recordInfo>
+         <recordContentSource authority="marcorg">DGPO</recordContentSource>
+         <recordCreationDate encoding="w3cdtf">2026-02-13</recordCreationDate>
+         <recordChangeDate encoding="w3cdtf">2026-02-13</recordChangeDate>
+         <recordIdentifier source="DGPO">PLAW-119publ76</recordIdentifier>
+         <recordOrigin>machine generated</recordOrigin>
+         <languageOfCataloging>
+              <languageTerm type="code" authority="iso639-2b">eng</languageTerm>
+        </languageOfCataloging>
+    </recordInfo>
+    <accessCondition type="GPO scope determination">fdlp</accessCondition>
+    <extension>
+         <docClass>PUBLIC</docClass>
+         <accessId>PLAW-119publ76</accessId>
+         <congress>119</congress>
+         <number>76</number>
+         <bill congress="119" context="side note" number="3424" priority="primary" type="S"></bill>
+         <bill congress="119" context="legislative history" number="3424" priority="primary" type="S"></bill>
+         <shortTitle>Bankruptcy Administration Improvement Act of 2025</shortTitle>
+         <isAppropriation>false</isAppropriation>
+         <legislativeHistory>LEGISLATIVE HISTORY--S. 3424:&amp;lt;br/&amp;gt;&amp;lt;br/&amp;gt;&amp;lt;br/&amp;gt;CONGRESSIONAL RECORD:&amp;lt;br/&amp;gt;                                                        Vol. 171 (2025):&amp;lt;br/&amp;gt;                                    Dec. 10, considered and passed &amp;lt;br/&amp;gt;                                        Senate.&amp;lt;br/&amp;gt;                                                        Vol. 172 (2026):&amp;lt;br/&amp;gt;                                    Jan. 12, considered and passed &amp;lt;br/&amp;gt;                                        House.&amp;lt;br/&amp;gt;&amp;lt;br/&amp;gt;                                  </legislativeHistory>
+         <USCode title="11">
+                                
+              <section number="330"></section>
+                                
+              <section detail="(b)(1)" number="330"></section>
+                                
+              <chapter number="11"></chapter>
+                                
+              <chapter number="7"></chapter>
+                            
+        </USCode>
+         <USCode title="28">
+                                
+              <section detail="note" number="152"></section>
+                                
+              <section detail="(a)(1)(A)" number="1930"></section>
+                                
+              <section detail="(a)(6)" number="1930"></section>
+                                
+              <section detail="(a)(6)(B)" number="1930"></section>
+                                
+              <section number="1931"></section>
+                                
+              <section detail="note" number="1931"></section>
+                                
+              <section number="589a"></section>
+                                
+              <section detail="(b)" number="589a"></section>
+                                
+              <section detail="(f)" number="589a"></section>
+                            
+        </USCode>
+         <statuteAtLarge volume="140">
+                                
+              <pages pages="740"></pages>
+                                
+              <pages pages="741"></pages>
+                                
+              <pages pages="742"></pages>
+                                
+              <pages pages="743"></pages>
+                                
+              <pages pages="744"></pages>
+                            
+        </statuteAtLarge>
+    </extension>
+    <originInfo>
+         <publisher>U.S. Government Publishing Office</publisher>
+         <dateIssued encoding="w3cdtf">2025-02-06</dateIssued>
+         <issuance>monographic</issuance>
+    </originInfo>
+    <physicalDescription>
+         <note type="source content type">deposited</note>
+         <digitalOrigin>born digital</digitalOrigin>
+         <extent>6 p.</extent>
+    </physicalDescription>
+    <classification authority="sudocs">AE 2.110:119-76</classification>
+    <identifier type="local">P0b002ee1de5bf91b</identifier>
+    <identifier type="uri">https://www.govinfo.gov/app/details/PLAW-119publ76</identifier>
+    <identifier type="former package identifier">f:publ076_119</identifier>
+    <identifier type="preferred citation">Public Law 119-76</identifier>
+    <location>
+         <url displayLabel="Content Detail" access="object in context">https://www.govinfo.gov/app/details/PLAW-119publ76</url>
+         <url displayLabel="HTML rendition" access="raw object">https://www.govinfo.gov/content/pkg/PLAW-119publ76/html/PLAW-119publ76.htm</url>
+         <url displayLabel="PDF rendition" access="raw object">https://www.govinfo.gov/content/pkg/PLAW-119publ76/pdf/PLAW-119publ76.pdf</url>
+         <url displayLabel="USLM rendition" access="raw object">https://www.govinfo.gov/content/pkg/PLAW-119publ76/uslm/PLAW-119publ76.xml</url>
+    </location>
+    <accessCondition type="GPO scope determination">fdlp</accessCondition>
+    <recordInfo>
+         <recordContentSource authority="marcorg">DGPO</recordContentSource>
+         <recordCreationDate encoding="w3cdtf">2026-02-13</recordCreationDate>
+         <recordChangeDate encoding="w3cdtf">2026-02-13</recordChangeDate>
+         <recordIdentifier source="DGPO">PLAW-119publ76</recordIdentifier>
+         <recordOrigin>machine generated</recordOrigin>
+         <languageOfCataloging>
+              <languageTerm type="code" authority="iso639-2b">eng</languageTerm>
+        </languageOfCataloging>
+    </recordInfo>
+    <extension>
+         <docClass>PUBLIC</docClass>
+         <accessId>PLAW-119publ76</accessId>
+         <congress>119</congress>
+         <number>76</number>
+         <bill congress="119" context="side note" number="3424" priority="primary" type="S"></bill>
+         <bill congress="119" context="legislative history" number="3424" priority="primary" type="S"></bill>
+         <shortTitle>Bankruptcy Administration Improvement Act of 2025</shortTitle>
+         <isAppropriation>false</isAppropriation>
+         <legislativeHistory>LEGISLATIVE HISTORY--S. 3424:&amp;lt;br/&amp;gt;&amp;lt;br/&amp;gt;&amp;lt;br/&amp;gt;CONGRESSIONAL RECORD:&amp;lt;br/&amp;gt;                                                        Vol. 171 (2025):&amp;lt;br/&amp;gt;                                    Dec. 10, considered and passed &amp;lt;br/&amp;gt;                                        Senate.&amp;lt;br/&amp;gt;                                                        Vol. 172 (2026):&amp;lt;br/&amp;gt;                                    Jan. 12, considered and passed &amp;lt;br/&amp;gt;                                        House.&amp;lt;br/&amp;gt;&amp;lt;br/&amp;gt;                                  </legislativeHistory>
+         <USCode title="11">
+                                
+              <section number="330"></section>
+                                
+              <section detail="(b)(1)" number="330"></section>
+                                
+              <chapter number="11"></chapter>
+                                
+              <chapter number="7"></chapter>
+                            
+        </USCode>
+         <USCode title="28">
+                                
+              <section detail="note" number="152"></section>
+                                
+              <section detail="(a)(1)(A)" number="1930"></section>
+                                
+              <section detail="(a)(6)" number="1930"></section>
+                                
+              <section detail="(a)(6)(B)" number="1930"></section>
+                                
+              <section number="1931"></section>
+                                
+              <section detail="note" number="1931"></section>
+                                
+              <section number="589a"></section>
+                                
+              <section detail="(b)" number="589a"></section>
+                                
+              <section detail="(f)" number="589a"></section>
+                            
+        </USCode>
+         <statuteAtLarge volume="140">
+                                
+              <pages pages="740"></pages>
+                                
+              <pages pages="741"></pages>
+                                
+              <pages pages="742"></pages>
+                                
+              <pages pages="743"></pages>
+                                
+              <pages pages="744"></pages>
+                            
+        </statuteAtLarge>
+    </extension>
+    <relatedItem type="isReferencedBy">
+         <titleInfo>
+              <title>United States Senate Bill 3424 (119th Congress)</title>
+        </titleInfo>
+         <identifier type="Congressional Bill citation">S. 3424</identifier>
+         <extension>
+              <congress>119</congress>
+              <context>side note</context>
+        </extension>
+    </relatedItem>
+    <relatedItem type="isReferencedBy">
+         <titleInfo>
+              <title>United States Senate Bill 3424 (119th Congress)</title>
+        </titleInfo>
+         <identifier type="Congressional Bill citation">S. 3424</identifier>
+         <extension>
+              <congress>119</congress>
+              <context>legislative history</context>
+        </extension>
+    </relatedItem>
+    <relatedItem type="isReferencedBy">
+         <titleInfo>
+              <title>United States Code</title>
+              <partNumber>Title 11 Section 330</partNumber>
+              <partNumber>Title 11 Section 330(b)(1)</partNumber>
+              <partNumber>Title 11 Chapter 11</partNumber>
+              <partNumber>Title 11 Chapter 7</partNumber>
+        </titleInfo>
+         <identifier type="USC citation">11 U.S.C. 330</identifier>
+         <identifier type="USC citation">11 U.S.C. 330(b)(1)</identifier>
+         <identifier type="USC citation">11 U.S.C. Chapter 11</identifier>
+         <identifier type="USC citation">11 U.S.C. Chapter 7</identifier>
+    </relatedItem>
+    <relatedItem type="isReferencedBy">
+         <titleInfo>
+              <title>United States Code</title>
+              <partNumber>Title 28 Section 152note</partNumber>
+              <partNumber>Title 28 Section 1930(a)(1)(A)</partNumber>
+              <partNumber>Title 28 Section 1930(a)(6)</partNumber>
+              <partNumber>Title 28 Section 1930(a)(6)(B)</partNumber>
+              <partNumber>Title 28 Section 1931</partNumber>
+              <partNumber>Title 28 Section 1931note</partNumber>
+              <partNumber>Title 28 Section 589a</partNumber>
+              <partNumber>Title 28 Section 589a(b)</partNumber>
+              <partNumber>Title 28 Section 589a(f)</partNumber>
+        </titleInfo>
+         <identifier type="USC citation">28 U.S.C. 152note</identifier>
+         <identifier type="USC citation">28 U.S.C. 1930(a)(1)(A)</identifier>
+         <identifier type="USC citation">28 U.S.C. 1930(a)(6)</identifier>
+         <identifier type="USC citation">28 U.S.C. 1930(a)(6)(B)</identifier>
+         <identifier type="USC citation">28 U.S.C. 1931</identifier>
+         <identifier type="USC citation">28 U.S.C. 1931note</identifier>
+         <identifier type="USC citation">28 U.S.C. 589a</identifier>
+         <identifier type="USC citation">28 U.S.C. 589a(b)</identifier>
+         <identifier type="USC citation">28 U.S.C. 589a(f)</identifier>
+    </relatedItem>
+    <relatedItem type="isReferencedBy">
+         <titleInfo>
+              <title>United States Statutes at Large</title>
+              <partNumber>Volume 140 Page 740</partNumber>
+              <partNumber>Volume 140 Page 741</partNumber>
+              <partNumber>Volume 140 Page 742</partNumber>
+              <partNumber>Volume 140 Page 743</partNumber>
+              <partNumber>Volume 140 Page 744</partNumber>
+        </titleInfo>
+         <identifier type="Statute citation">140 Stat. 740</identifier>
+         <identifier type="Statute citation">140 Stat. 741</identifier>
+         <identifier type="Statute citation">140 Stat. 742</identifier>
+         <identifier type="Statute citation">140 Stat. 743</identifier>
+         <identifier type="Statute citation">140 Stat. 744</identifier>
+    </relatedItem>
+</mods>

@@ -1,0 +1,18 @@
+{
+  "manifest_version": "NCEC-CANONICALIZATION-SOURCE-MANIFEST-V1",
+  "status": "PROVISIONAL",
+  "rfc8785": {
+    "source_url": "https://www.rfc-editor.org/rfc/rfc8785.txt",
+    "sha256": "63d52294eb0e3f0014174288186d388b4ddbf2c67d1ce8af1d9726eb0c3ab240",
+    "source_bytes": 41879,
+    "appendix_b_rows": 26,
+    "finite_number_examples_passed": 24,
+    "nonfinite_cases_identified": 2,
+    "vector_transcription_sha256": "524b171b257c78d1a99b255ecb2da5109e52f97f8080650a26058309da0a2568"
+  },
+  "jcs_formal_conformance": "NOT_ESTABLISHED",
+  "independent_source_comparison": "UNRESOLVED",
+  "historical_proposal_mapping": "NOT_ADMITTED",
+  "nara_provenance_exception": "OPEN_BLOCKED",
+  "execution_permission": false
+}

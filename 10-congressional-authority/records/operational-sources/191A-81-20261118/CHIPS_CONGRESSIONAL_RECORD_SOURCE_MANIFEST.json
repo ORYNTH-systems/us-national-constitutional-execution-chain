@@ -1,0 +1,83 @@
+{
+  "step": "191A-81",
+  "purpose": "CONGRESSIONAL_RECORD_CHIPS_ALLOCATION_TABLE_ACQUISITION",
+  "prior_discrepancy_register_sha256": "112B892FB9D91BE72540BC6274930120B94228FD30AEC18B33339B1B217A6075",
+  "record_count": 3,
+  "records": [
+    {
+      "id": "CREC-2022-12-20",
+      "date": "2022-12-20",
+      "chamber": "Senate",
+      "fiscal_years": [
+        2023
+      ],
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2022-12-20/pdf/CREC-2022-12-20-senate.pdf",
+      "filename": "congressional-record-2022-12-20-senate.pdf",
+      "bytes": 64507482,
+      "pdf_pages": 765,
+      "sha256": "5EF71229D84813F0EC0D93549497FA403D57FEF838DB2DEB658161E447432D3F",
+      "candidate_pdf_pages": [
+        114,
+        121,
+        165,
+        477
+      ],
+      "candidate_page_count": 4,
+      "table_values_adjudicated": false,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "id": "CREC-2024-03-05",
+      "date": "2024-03-05",
+      "chamber": "Senate",
+      "fiscal_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-05/pdf/CREC-2024-03-05-pt1-PgS1223.pdf",
+      "filename": "congressional-record-2024-03-05-senate.pdf",
+      "bytes": 74878778,
+      "pdf_pages": 986,
+      "sha256": "5F46243E2976B003C79C7A36E4713B90F49A1016E6FA846C7592A6767FC0E8D2",
+      "candidate_pdf_pages": [
+        192,
+        193
+      ],
+      "candidate_page_count": 2,
+      "table_values_adjudicated": false,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "id": "CREC-2026-01-08",
+      "date": "2026-01-08",
+      "chamber": "House",
+      "fiscal_years": [
+        2026
+      ],
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-08/pdf/CREC-2026-01-08-bk3.pdf",
+      "filename": "congressional-record-2026-01-08-house.pdf",
+      "bytes": 10699777,
+      "pdf_pages": 342,
+      "sha256": "50C3005FF1039BF1456AAE92AA125787756281BCD110EC4144BACA92AA3A9B19",
+      "candidate_pdf_pages": [
+        3,
+        12
+      ],
+      "candidate_page_count": 2,
+      "table_values_adjudicated": false,
+      "legal_effect_adjudicated": false
+    }
+  ],
+  "limitations": [
+    "Acquisition does not establish agency allocation performance",
+    "Published allocation tables require row-level reconciliation",
+    "Statutory cross-reference discrepancy remains unresolved",
+    "Classified annex has not been acquired or verified",
+    "Official Congressional Record source dates differ from the approximate dates in the public laws",
+    "No execution permission admitted"
+  ],
+  "historical_allocation_branches_resolved": 0,
+  "execution_permission_admitted": false,
+  "modifies_prior_evidence": false
+}

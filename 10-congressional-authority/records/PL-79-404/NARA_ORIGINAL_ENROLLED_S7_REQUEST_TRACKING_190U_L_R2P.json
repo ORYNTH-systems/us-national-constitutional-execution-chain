@@ -1,0 +1,33 @@
+{
+    "record_id":  "NCEC-PL79-404-190U-L-R2P",
+    "created_utc":  "2026-11-17T18:32:08.4370717Z",
+    "request_type":  "ORIGINAL_ENROLLED_INSTRUMENT_ARCHIVAL_REFERENCE",
+    "recipient":  "archives1reference@nara.gov",
+    "bill":  "S. 7",
+    "congress":  79,
+    "public_law":  "79-404",
+    "source_baseline":  {
+                            "sha256":  "3bd598d6cde27e6f417f78f58e10b29b3172be71db266f00aab0378f4dc7e11b",
+                            "record":  "R2O"
+                        },
+    "request_file":  {
+                         "sha256":  "661a71f99e7bbb71695a082020edbf040252efd961b35aea2979dcdc53d73485",
+                         "path":  "NARA_ORIGINAL_ENROLLED_S7_REQUEST_190U_L_R2P.txt"
+                     },
+    "submission":  {
+                       "reference_number":  null,
+                       "status":  "NOT_SENT",
+                       "submitted_utc":  null,
+                       "response_received":  false
+                   },
+    "outstanding":  {
+                        "original_enrolled_instrument":  "NOT_ACQUIRED",
+                        "independent_presidential_approval":  "PENDING",
+                        "complete_enrolled_text_comparison":  "NOT_CERTIFIED",
+                        "exact_archival_locator":  "NOT_IDENTIFIED"
+                    },
+    "legal_boundary":  {
+                           "repository_execution_permission_admitted":  false,
+                           "published_statute_validity_disputed":  false
+                       }
+}

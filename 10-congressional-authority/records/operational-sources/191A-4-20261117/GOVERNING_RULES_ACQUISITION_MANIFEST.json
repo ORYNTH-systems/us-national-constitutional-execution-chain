@@ -1,0 +1,81 @@
+﻿{
+    "step":  "191A-4",
+    "acquired_utc":  "2026-11-17T19:51:33.3328399Z",
+    "matrix_sha256":  "C3CE9470B96D059184C7C577F94565668DB98497CC11B095EA13CE11485F21D7",
+    "sources":  [
+                    {
+                        "source_id":  "HOUSE-119-RULES",
+                        "url":  "https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf",
+                        "filename":  "house-119-rules.pdf",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "2B13BE7C56689C1A5C225B6ECFE7C5C646227E4F68DD2F66247B3BE38BEA90D6",
+                        "bytes":  333623,
+                        "error":  null,
+                        "current_version_verified":  false,
+                        "substantive_rules_verified":  false,
+                        "legal_effect_adjudicated":  false
+                    },
+                    {
+                        "source_id":  "HOUSE-RULES-RESOURCES",
+                        "url":  "https://rules.house.gov/resources",
+                        "filename":  "house-rules-resources.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "E16050CE08DBE858DE5668F1C245CFDFC37A04AD63274EE2EE959D41B6E58604",
+                        "bytes":  42200,
+                        "error":  null,
+                        "current_version_verified":  false,
+                        "substantive_rules_verified":  false,
+                        "legal_effect_adjudicated":  false
+                    },
+                    {
+                        "source_id":  "HOUSE-119-ADOPTION",
+                        "url":  "https://rules.house.gov/bill/119/h-res-5",
+                        "filename":  "house-119-adoption.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "8A7A57BDCC17A2142CA34B1B8F94553494B07FE34151D5F4D1C10ED5755160ED",
+                        "bytes":  43699,
+                        "error":  null,
+                        "current_version_verified":  false,
+                        "substantive_rules_verified":  false,
+                        "legal_effect_adjudicated":  false
+                    },
+                    {
+                        "source_id":  "HOUSE-COMMITTEE-RULES",
+                        "url":  "https://rules.house.gov/resources/rules-committees-house-representatives",
+                        "filename":  "house-committee-rules-index.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "829B0E81A1471A1EE52B7C64D12C7377820AA408A1DB1523E55863001D85D808",
+                        "bytes":  42905,
+                        "error":  null,
+                        "current_version_verified":  false,
+                        "substantive_rules_verified":  false,
+                        "legal_effect_adjudicated":  false
+                    },
+                    {
+                        "source_id":  "SENATE-STANDING-RULES",
+                        "url":  "https://www.rules.senate.gov/rules-of-the-senate",
+                        "filename":  "senate-standing-rules.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "6F763DC485991460E2BAAECA69B41CC37C3D017E23EF7FB6AAD222850A003F15",
+                        "bytes":  389949,
+                        "error":  null,
+                        "current_version_verified":  false,
+                        "substantive_rules_verified":  false,
+                        "legal_effect_adjudicated":  false
+                    },
+                    {
+                        "source_id":  "SENATE-PROCEDURE",
+                        "url":  "https://www.senate.gov/legislative/rules_procedure.htm",
+                        "filename":  "senate-procedure-resources.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "112E9899D99D716A24DEB714B6ABA71EB11F00410178424D1C52896F34006188",
+                        "bytes":  19494,
+                        "error":  null,
+                        "current_version_verified":  false,
+                        "substantive_rules_verified":  false,
+                        "legal_effect_adjudicated":  false
+                    }
+                ],
+    "canonical_promotion":  false,
+    "execution_permission_admitted":  false
+}

@@ -1,0 +1,67 @@
+{
+  "step": "191A-94-C-R1",
+  "publication_method": "EXCLUSIVE_CREATE",
+  "captured_at_utc": "2026-11-18T20:01:50.145439+00:00",
+  "dependency": {
+    "step": "191A-93-E",
+    "sha256": "FEE1EB7395F48B289D2619EC0ED69FB95AD9D6B16639CCAB7D16EC2A43286B7B"
+  },
+  "prior_capture_limitation": "Step 191A-94-B reported SHA256 values for in-memory responses but did not preserve the original response bytes.",
+  "sources": [
+    {
+      "id": "NIST_2022_IMPLEMENTATION",
+      "url": "https://www.nist.gov/news-events/news/2022/09/biden-administration-releases-implementation-strategy-50-billion-chips",
+      "final_url": "https://www.nist.gov/news-events/news/2022/09/biden-administration-releases-implementation-strategy-50-billion-chips",
+      "filename": "nist-2022-implementation-current.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 85118,
+      "prior_observed_sha256": "D623904804A79BB0F583AADD3168EAFAEEE00F1F5B3AC4222EE6B55CFA4C4B9F",
+      "current_capture_sha256": "DBF138E9F3F97D5A64DA4697B1B540B6034D9D17165A231B1C1397E7C687982B",
+      "byte_identity": "DIFFERENT",
+      "content_anchor_status": "PASS",
+      "verified_anchors": [
+        "September 7, 2022",
+        "National Institute of Standards"
+      ],
+      "prior_capture_bytes_available": false,
+      "full_text_equivalence": "UNADJUDICATED",
+      "change_cause": "UNDETERMINED",
+      "source_class": "AGENCY_ANNOUNCEMENT",
+      "authority_class": "CORROBORATING_ONLY",
+      "original_delegation_instrument": false
+    },
+    {
+      "id": "NIST_2023_LEADERSHIP",
+      "url": "https://www.nist.gov/news-events/news/2023/02/us-department-commerce-announces-chips-america-leaders-and-staff",
+      "final_url": "https://www.nist.gov/news-events/news/2023/02/us-department-commerce-announces-chips-america-leaders-and-staff",
+      "filename": "nist-2023-leadership-current.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 104786,
+      "prior_observed_sha256": "4386671B6E78B887916D7F9629298682F1EB55CD70CA5F5A581CBA87C9B4CE40",
+      "current_capture_sha256": "25B3BE47EDD22FA29D3FFEFD8168D9F7F94587F6A721FE050D82519F63EA4176",
+      "byte_identity": "DIFFERENT",
+      "content_anchor_status": "PASS",
+      "verified_anchors": [
+        "February 17, 2023",
+        "CHIPS Program Office"
+      ],
+      "prior_capture_bytes_available": false,
+      "full_text_equivalence": "UNADJUDICATED",
+      "change_cause": "UNDETERMINED",
+      "source_class": "AGENCY_ANNOUNCEMENT",
+      "authority_class": "CORROBORATING_ONLY",
+      "original_delegation_instrument": false
+    }
+  ],
+  "findings": {
+    "source_capture_status": "CURRENT_VERSIONS_PRESERVED",
+    "historical_byte_identity": "DISCREPANCY_PRESERVED",
+    "substantive_equivalence": "UNADJUDICATED",
+    "original_signed_delegation": "UNVERIFIED",
+    "february_13_2023_notification": "UNVERIFIED",
+    "fy2026_allocation_instrument": "UNVERIFIED",
+    "fy2026_congressional_notification": "UNVERIFIED",
+    "legal_effect": "UNADJUDICATED",
+    "execution_permission": false
+  }
+}

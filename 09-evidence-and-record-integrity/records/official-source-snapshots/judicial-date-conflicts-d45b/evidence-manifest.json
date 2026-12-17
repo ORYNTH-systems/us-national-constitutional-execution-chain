@@ -1,0 +1,23 @@
+{
+    "schema":  "NCEC_D45B_EVIDENCE_MANIFEST_V1",
+    "conflict_id":  "NCEC-D45-PL119-76-ENACTMENT-DATE-001",
+    "execution_mode":  "OFFLINE_LOCAL_PRESERVATION",
+    "network_used":  false,
+    "protected_source":  {
+                             "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-119publ76.pdf",
+                             "sha256":  "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE"
+                         },
+    "output_files":  [
+                         "official-date-representations.csv",
+                         "date-conflict-adjudication.json",
+                         "evidence-manifest.json"
+                     ],
+    "source_record_count":  4,
+    "local_pdf_evidence_records":  2,
+    "external_reported_records":  2,
+    "external_source_bytes_preserved":  false,
+    "external_retrieval_timestamps_verified":  false,
+    "conflict_status":  "OPEN_BLOCKED",
+    "formal_admission":  false,
+    "execution_permission":  false
+}

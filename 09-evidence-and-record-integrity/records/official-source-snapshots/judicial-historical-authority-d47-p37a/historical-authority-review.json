@@ -1,0 +1,104 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P37A",
+    "created_utc":  "2026-11-24T00:45:40.2821810Z",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "record_class":  "PRELIMINARY_HISTORICAL_EVIDENCE",
+    "review_origin":  "EXTERNAL_ASSISTANT_SOURCE_REVIEW",
+    "independent_human_legal_review":  false,
+    "formal_legal_admission":  false,
+    "acquisition":  {
+                        "operation":  "D47-C18-R137-P36B",
+                        "historical_candidates_acquired":  3,
+                        "manifest_sha256":  "D8AED52DC4E3F0CB8C74FE863966CFFEDB64C51B02F1984CFAA3C5229B7B4370",
+                        "source_fingerprints_verified":  4,
+                        "external_historical_text_examination_reported":  3,
+                        "external_immediate_target_review_reported":  15
+                    },
+    "inventory":  {
+                      "operation":  "D47-C18-R137-P36D",
+                      "text_files_scanned":  329,
+                      "matching_files":  0,
+                      "reparse_points_skipped":  0,
+                      "oversize_files_skipped":  0,
+                      "finding":  "NO_MATCHES_IN_SCANNED_TEXT_CORPUS",
+                      "exhaustive_repository_absence_proven":  false
+                  },
+    "historical_instruments":  [
+                                   {
+                                       "public_law":  "102-361",
+                                       "provision":  "Section 3",
+                                       "source_file":  "PLAW-102publ361.pdf",
+                                       "sha256":  "601CF3457A886875202A51D4394DF2D348064DBD1BD1CCDA4CDDE62C8DE00BA0",
+                                       "representation":  "STATUTE-106-Pg965",
+                                       "review_status":  "EXTERNALLY_EXAMINED",
+                                       "authority_class":  "HISTORICAL_TEMPORARY_JUDGESHIPS",
+                                       "current_seat_count_certified":  false
+                                   },
+                                   {
+                                       "public_law":  "109-8",
+                                       "provision":  "Section 1223(b)-(c)",
+                                       "source_file":  "PLAW-109publ8.pdf",
+                                       "sha256":  "D5EF9F082347FCB15A221A518D04F7AEFF836423077922E233D36E55C77B08EB",
+                                       "review_status":  "EXTERNALLY_EXAMINED",
+                                       "authority_class":  "AUTHORIZATION_AND_EXTENSION",
+                                       "current_seat_count_certified":  false
+                                   },
+                                   {
+                                       "public_law":  "112-121",
+                                       "provision":  "Section 2(a)-(c); Section 4",
+                                       "source_file":  "PLAW-112publ121.pdf",
+                                       "sha256":  "E4A46E19AAF17C219A750E9033BABA2471B1FB0DB0AE66A510B569509AD3AA19",
+                                       "review_status":  "EXTERNALLY_EXAMINED",
+                                       "authority_class":  "EXTENSION_AND_REVIEW_REQUIREMENT",
+                                       "current_seat_count_certified":  false
+                                   }
+                               ],
+    "preliminary_exceptions":  [
+                                   {
+                                       "exception_id":  "NCEC-D47-PL109-8-1223-B2C-XREF-001",
+                                       "source":  "Public Law 109-8",
+                                       "provision":  "Section 1223(b)(2)(C)",
+                                       "statutory_location":  "119 Stat. 198",
+                                       "reported_observation":  "Delaware vacancy provision references paragraph (1)(F), while Delaware authorization appears in paragraph (1)(C) and Maryland in paragraph (1)(F).",
+                                       "status":  "OBSERVED_UNRESOLVED",
+                                       "source_text_corrected":  false,
+                                       "subsequent_legislation_reconciliation":  "PENDING",
+                                       "controlling_interpretation_admitted":  false
+                                   },
+                                   {
+                                       "exception_id":  "NCEC-D47-PL112-121-SEC4-REVIEW-001",
+                                       "source":  "Public Law 112-121",
+                                       "provision":  "Section 4",
+                                       "statutory_location":  "126 Stat. 349",
+                                       "reported_observation":  "Congressional Judiciary Committee review and Administrative Office reporting requirements preceding further reauthorization.",
+                                       "status":  "REQUIREMENT_OBSERVED_COMPLIANCE_UNVERIFIED",
+                                       "compliance_evidence":  "PENDING",
+                                       "subsequent_applicability":  "PENDING",
+                                       "legal_consequence_adjudicated":  false
+                                   }
+                               ],
+    "vacancy_predicates":  [
+                               "APPOINTMENT_RELATIVE_TEMPORAL_ORIGIN",
+                               "ENACTMENT_RELATIVE_TEMPORAL_ORIGIN",
+                               "STRICT_MORE_THAN_THRESHOLD",
+                               "INCLUSIVE_OR_MORE_THRESHOLD",
+                               "DISTRICT_SPECIFIC_VACANCY_ORDINAL",
+                               "QUALIFYING_VACANCY_CAUSE",
+                               "TERM_EXPIRATION_DISTINCTION",
+                               "PRESERVED_PREDECESSOR_PROVISIONS"
+                           ],
+    "controlling_status":  {
+                               "historical_approval_date_supported":  "2026-02-06",
+                               "conditional_section_5_effective_date":  "2026-04-01",
+                               "controlling_enactment_date_admitted":  false,
+                               "enactment_date_conflict":  "OPEN_BLOCKED",
+                               "nara_provenance_exception":  "OPEN_BLOCKED",
+                               "amendment_chain_certified":  false,
+                               "effective_date_certified":  false,
+                               "current_authorized_seats_certified":  false,
+                               "r137_formal_gate":  "NOT_VERIFIED",
+                               "execution_permission":  false
+                           }
+}

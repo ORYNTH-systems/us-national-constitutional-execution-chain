@@ -1,0 +1,33 @@
+{
+  "step": "191A-37-R4",
+  "source_institution": "Office of the Law Revision Counsel",
+  "source_cutoff": "Public Law 119-124 (October 15, 2026)",
+  "retrieved_at_utc": "2026-11-17T21:09:50.640392+00:00",
+  "source_count": 2,
+  "status": "OFFICIAL_SOURCE_ACQUIRED_RECONCILIATION_PENDING",
+  "post_cutoff_amendments_verified": false,
+  "current_law_through_2026_11_17_verified": false,
+  "individual_delegations_verified": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false,
+  "sources": [
+    {
+      "section": "4652",
+      "title": "Semiconductor incentives",
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s4652/",
+      "final_url": "https://uscode.house.gov/us/usc/119-124/t15/s4652/",
+      "filename": "olrc-119-124-title15-section4652.html",
+      "sha256": "A4BE1DECF840131503A84550EFE98F80D3D069ECF06FC8CAD90397D844A37E51",
+      "bytes": 61909
+    },
+    {
+      "section": "4659",
+      "title": "Additional authorities",
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s4659/",
+      "final_url": "https://uscode.house.gov/us/usc/119-124/t15/s4659/",
+      "filename": "olrc-119-124-title15-section4659.html",
+      "sha256": "623E3A9D938FD00F7A47ED106A3CE09395443EF1B8B3EB9A87C1F9D9533BAC07",
+      "bytes": 18018
+    }
+  ]
+}

@@ -1,0 +1,1368 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P41B",
+    "record_class":  "PRELIMINARY_CONSOLIDATED_DEPENDENCY_MAPPING",
+    "created_utc":  "2026-11-24T01:00:50.9124917Z",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "protected_record_binding":  {
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/statutory-dependency-register.json":  "AF207A10373A645225A3C557993AB2569D328C9AD29CF7BDF64F5A573E370015",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/district-statutory-applicability-matrix.json":  "618E25A038D0DB0F20BCD4F2E7EE72B65C7EF90CB5C641E8880E8CC71D021F52",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/statutory-predicate-reconciliation.json":  "B58AB4B07572E39CAF56947A794E4F68C933BD697844431C24C432112415D32A",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/temporal-dependency-correction.json":  "DBF292256BFA92B7BF35DFE7E793F7C99CCA7EE9B7A7C29882FF22E277420EA1",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.htm":  "289A78C5C5052EAA0ADB6F8B60DCC51CB4554A48C4A6FC30D2B0E753E132537A",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.pdf":  "0BACE81DF26895C6925ED3FB25231A270E264EB4C4954CF469F96980DE469758",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.htm":  "8F26CE32F2447289BB467BA37D0F826CFCF35B9BD9CF5F7AD24889FD6C33698D",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.pdf":  "2800A8D34079A7D776C71B860CCEFD8483C42145832C420186A425F23C6AAABA",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.htm":  "F1E6D25241D42CD10F6705A5853371E0D1A40E0639160F38032E69BB3CB98FEC",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.pdf":  "9F1868C0573F6A15068D7A3CEE9A6765E4BFAEEAA0DA89BFABF9367A69F1B9C4",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/acquisition-manifest.json":  "76339D08BB08209CF0299EC1DB1506F9DBC1F51115BE8F212DD9A0DC08798290",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/intervening-amendment-review.json":  "4A221EA481AD46CA9C35A85AFCD057A37E7E00801BDFF67B9FCD4F0D4AF24FEF"
+                                 },
+    "underlying_source_binding":  [
+                                      {
+                                          "id":  "LAW-1992",
+                                          "public_law":  "102-361",
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-102publ361.pdf",
+                                          "sha256":  "601CF3457A886875202A51D4394DF2D348064DBD1BD1CCDA4CDDE62C8DE00BA0",
+                                          "bytes":  359925
+                                      },
+                                      {
+                                          "id":  "LAW-2005",
+                                          "public_law":  "109-8",
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-109publ8.pdf",
+                                          "sha256":  "D5EF9F082347FCB15A221A518D04F7AEFF836423077922E233D36E55C77B08EB",
+                                          "bytes":  1146403
+                                      },
+                                      {
+                                          "id":  "LAW-2012",
+                                          "public_law":  "112-121",
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-112publ121.pdf",
+                                          "sha256":  "E4A46E19AAF17C219A750E9033BABA2471B1FB0DB0AE66A510B569509AD3AA19",
+                                          "bytes":  126932
+                                      },
+                                      {
+                                          "id":  "LAW-2017",
+                                          "public_law":  "115-72",
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-115publ72.pdf",
+                                          "sha256":  "F5AD7FEEFB1EDBBD8F9AEE7322F184D43482E95CA21B1873844AA2CB02E0EC68",
+                                          "bytes":  225614
+                                      },
+                                      {
+                                          "id":  "LAW-2020",
+                                          "public_law":  "116-325",
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-116publ325.pdf",
+                                          "sha256":  "0C51A43916543412270877FF52AA2365C55324F459FF07377BED8E3701F266C3",
+                                          "bytes":  218170
+                                      },
+                                      {
+                                          "id":  "LAW-2026",
+                                          "public_law":  "119-76",
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-119publ76.pdf",
+                                          "sha256":  "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE",
+                                          "bytes":  195891
+                                      },
+                                      {
+                                          "id":  "ACQUISITION-MANIFEST",
+                                          "public_law":  null,
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/acquisition-manifest.json",
+                                          "sha256":  "D8AED52DC4E3F0CB8C74FE863966CFFEDB64C51B02F1984CFAA3C5229B7B4370",
+                                          "bytes":  6684
+                                      },
+                                      {
+                                          "id":  "HISTORICAL-REVIEW",
+                                          "public_law":  null,
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/historical-authority-review.json",
+                                          "sha256":  "DA029D793DF5A8DD590636EFF319DD8135391FBB46E426EFBF8D6A57C7CBF965",
+                                          "bytes":  6900
+                                      },
+                                      {
+                                          "id":  "DATE-ADJUDICATION",
+                                          "public_law":  null,
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-date-conflicts-d45h/date-adjudication-evidence.json",
+                                          "sha256":  "542ECBB264DFB53119519139E3772E3D484CEC64C7FE8A2E780BA6CF170F3DA8",
+                                          "bytes":  6561
+                                      },
+                                      {
+                                          "id":  "CONDITIONAL-EFFECTIVITY",
+                                          "public_law":  null,
+                                          "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-effective-date-d46c/conditional-effectivity-adjudication.json",
+                                          "sha256":  "E7362E2700D72E84B00FFD54989B1E4A26BDCDA1883238DA3818F04ECCAE557A",
+                                          "bytes":  2184
+                                      }
+                                  ],
+    "intervening_source_binding":  [
+                                       {
+                                           "id":  "P40B-S01-HTML",
+                                           "law":  "PL104-317",
+                                           "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.htm",
+                                           "sha256":  "289A78C5C5052EAA0ADB6F8B60DCC51CB4554A48C4A6FC30D2B0E753E132537A",
+                                           "bytes":  44066,
+                                           "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-104publ317/html/PLAW-104publ317.htm",
+                                           "representation":  "html"
+                                       },
+                                       {
+                                           "id":  "P40B-S01-PDF",
+                                           "law":  "PL104-317",
+                                           "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.pdf",
+                                           "sha256":  "0BACE81DF26895C6925ED3FB25231A270E264EB4C4954CF469F96980DE469758",
+                                           "bytes":  246202,
+                                           "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-104publ317/pdf/PLAW-104publ317.pdf",
+                                           "representation":  "pdf"
+                                       },
+                                       {
+                                           "id":  "P40B-S02-HTML",
+                                           "law":  "PL115-31",
+                                           "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.htm",
+                                           "sha256":  "8F26CE32F2447289BB467BA37D0F826CFCF35B9BD9CF5F7AD24889FD6C33698D",
+                                           "bytes":  2441539,
+                                           "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-115publ31/html/PLAW-115publ31.htm",
+                                           "representation":  "html"
+                                       },
+                                       {
+                                           "id":  "P40B-S02-PDF",
+                                           "law":  "PL115-31",
+                                           "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.pdf",
+                                           "sha256":  "2800A8D34079A7D776C71B860CCEFD8483C42145832C420186A425F23C6AAABA",
+                                           "bytes":  2030090,
+                                           "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-115publ31/pdf/PLAW-115publ31.pdf",
+                                           "representation":  "pdf"
+                                       },
+                                       {
+                                           "id":  "P40B-S03-HTML",
+                                           "law":  "PL116-159",
+                                           "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.htm",
+                                           "sha256":  "F1E6D25241D42CD10F6705A5853371E0D1A40E0639160F38032E69BB3CB98FEC",
+                                           "bytes":  148173,
+                                           "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-116publ159/html/PLAW-116publ159.htm",
+                                           "representation":  "html"
+                                       },
+                                       {
+                                           "id":  "P40B-S03-PDF",
+                                           "law":  "PL116-159",
+                                           "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.pdf",
+                                           "sha256":  "9F1868C0573F6A15068D7A3CEE9A6765E4BFAEEAA0DA89BFABF9367A69F1B9C4",
+                                           "bytes":  300725,
+                                           "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-116publ159/pdf/PLAW-116publ159.pdf",
+                                           "representation":  "pdf"
+                                       }
+                                   ],
+    "identified_statutory_instruments":  [
+                                             "102-361",
+                                             "104-317",
+                                             "109-8",
+                                             "112-121",
+                                             "115-31",
+                                             "115-72",
+                                             "116-159",
+                                             "116-325",
+                                             "119-76"
+                                         ],
+    "intervening_amendment_findings":  [
+                                           {
+                                               "finding_id":  "P41A-AMEND-1996-001",
+                                               "public_law":  "104-317",
+                                               "provision":  "Title III Section 307",
+                                               "citation":  "110 Stat. 3852",
+                                               "enactment_date":  "1996-10-19",
+                                               "amended_law":  "102-361",
+                                               "amended_provision":  "Section 3(b), first sentence",
+                                               "prior_temporal_origin":  "DATE_OF_ENACTMENT",
+                                               "revised_temporal_origin":  "APPOINTMENT_DATE_OF_JUDGE_FILLING_TEMPORARY_POSITION",
+                                               "html_source":  "PLAW-104publ317.htm",
+                                               "pdf_source":  "PLAW-104publ317.pdf",
+                                               "review_status":  "EXTERNAL_TEXT_REVIEW_REPORTED",
+                                               "appointment_history_verified":  false,
+                                               "current_office_effect_certified":  false
+                                           },
+                                           {
+                                               "finding_id":  "P41A-AMEND-2017-001",
+                                               "public_law":  "115-31",
+                                               "provision":  "Division E Title III Section 307",
+                                               "citation":  "131 Stat. 347-348",
+                                               "enactment_date":  "2017-05-05",
+                                               "amended_law":  "112-121",
+                                               "amended_provision":  "Section 2(a)(2)",
+                                               "modification":  "EXPANDS_EXCEPTION_LIST_AND_ADDS_F_G_H",
+                                               "affected_districts":  [
+                                                                          "MI-E",
+                                                                          "PR",
+                                                                          "VA-E"
+                                                                      ],
+                                               "vacancy_ordinal":  1,
+                                               "threshold_years":  6,
+                                               "comparator":  "GREATER_THAN_OR_EQUAL",
+                                               "temporal_origin":  "ENACTMENT_OF_AMENDED_2012_ACT",
+                                               "qualifying_causes":  [
+                                                                         "DEATH",
+                                                                         "RETIREMENT",
+                                                                         "RESIGNATION",
+                                                                         "REMOVAL"
+                                                                     ],
+                                               "statutory_consequence":  "QUALIFYING_VACANCY_NOT_FILLED",
+                                               "html_source":  "PLAW-115publ31.htm",
+                                               "pdf_source":  "PLAW-115publ31.pdf",
+                                               "review_status":  "EXTERNAL_TEXT_REVIEW_REPORTED",
+                                               "vacancy_history_verified":  false,
+                                               "current_office_effect_certified":  false
+                                           },
+                                           {
+                                               "finding_id":  "P41A-AMEND-2020-001",
+                                               "public_law":  "116-159",
+                                               "provision":  "Division A Section 139",
+                                               "enactment_date":  "2020-10-01",
+                                               "amended_law":  "112-121",
+                                               "amended_provision":  "Section 2(b)(2)(C)(i)",
+                                               "affected_district":  "TN-E",
+                                               "vacancy_ordinal":  1,
+                                               "prior_threshold_years":  5,
+                                               "revised_threshold_years":  9,
+                                               "modification":  "THRESHOLD_EXTENSION",
+                                               "html_source":  "PLAW-116publ159.htm",
+                                               "pdf_source":  "PLAW-116publ159.pdf",
+                                               "review_status":  "EXTERNAL_HTML_TEXT_REVIEW_REPORTED",
+                                               "pdf_text_crosscheck":  "PENDING",
+                                               "vacancy_history_verified":  false,
+                                               "current_office_effect_certified":  false
+                                           }
+                                       ],
+    "supplemental_pdf_crosscheck":  {
+                                        "finding_id":  "P41A-AMEND-2020-001",
+                                        "source":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.pdf",
+                                        "source_sha256":  "9F1868C0573F6A15068D7A3CEE9A6765E4BFAEEAA0DA89BFABF9367A69F1B9C4",
+                                        "review_origin":  "EXTERNAL_ASSISTANT_PDF_TEXT_EXTRACTION",
+                                        "provision":  "Division A Section 139",
+                                        "amended_public_law":  "112-121",
+                                        "amended_provision":  "Section 2(b)(2)(C)(i)",
+                                        "district":  "TN-E",
+                                        "vacancy_ordinal":  1,
+                                        "prior_years":  5,
+                                        "revised_years":  9,
+                                        "result":  "HTML_AND_PDF_AMENDMENT_TEXT_CONSISTENT",
+                                        "visual_page_review":  false,
+                                        "human_legal_review":  false,
+                                        "vacancy_event_verified":  false,
+                                        "controlling_legal_effect_certified":  false
+                                    },
+    "dependency_rows":  [
+                            {
+                                "row_id":  "AMEND-001-DE-1",
+                                "amendment_target":  "AMEND-001",
+                                "district_code":  "DE",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(a)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "DELAWARE_CROSS_REFERENCE_UNRESOLVED",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  null,
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-001-DE-2",
+                                "amendment_target":  "AMEND-001",
+                                "district_code":  "DE",
+                                "reported_vacancy_ordinal":  2,
+                                "originating_provision":  "4(a)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "DELAWARE_CROSS_REFERENCE_UNRESOLVED",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  null,
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-002-MI-E-1",
+                                "amendment_target":  "AMEND-002",
+                                "district_code":  "MI-E",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(a)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76",
+                                                                         "115-31"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_2017_SIX_YEAR_EXCEPTION_SCOPE",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  null,
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-003-NV-1",
+                                "amendment_target":  "AMEND-003",
+                                "district_code":  "NV",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(b)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-003-NC-E-1",
+                                "amendment_target":  "AMEND-003",
+                                "district_code":  "NC-E",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(b)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-003-VA-E-1",
+                                "amendment_target":  "AMEND-003",
+                                "district_code":  "VA-E",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(b)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76",
+                                                                         "115-31"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_2017_SIX_YEAR_EXCEPTION_SCOPE",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-004-DE-3",
+                                "amendment_target":  "AMEND-004",
+                                "district_code":  "DE",
+                                "reported_vacancy_ordinal":  3,
+                                "originating_provision":  "4(b)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "DELAWARE_CROSS_REFERENCE_UNRESOLVED",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-004-DE-4",
+                                "amendment_target":  "AMEND-004",
+                                "district_code":  "DE",
+                                "reported_vacancy_ordinal":  4,
+                                "originating_provision":  "4(b)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "DELAWARE_CROSS_REFERENCE_UNRESOLVED",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-004-DE-5",
+                                "amendment_target":  "AMEND-004",
+                                "district_code":  "DE",
+                                "reported_vacancy_ordinal":  5,
+                                "originating_provision":  "4(b)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "DELAWARE_CROSS_REFERENCE_UNRESOLVED",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-004-DE-6",
+                                "amendment_target":  "AMEND-004",
+                                "district_code":  "DE",
+                                "reported_vacancy_ordinal":  6,
+                                "originating_provision":  "4(b)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "DELAWARE_CROSS_REFERENCE_UNRESOLVED",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-005-FL-S-1",
+                                "amendment_target":  "AMEND-005",
+                                "district_code":  "FL-S",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(b)(2)(C)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-005-FL-S-2",
+                                "amendment_target":  "AMEND-005",
+                                "district_code":  "FL-S",
+                                "reported_vacancy_ordinal":  2,
+                                "originating_provision":  "4(b)(2)(C)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-006-MD-1",
+                                "amendment_target":  "AMEND-006",
+                                "district_code":  "MD",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(b)(2)(D)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_PREDECESSOR_ORDINAL_AND_COMPARATOR",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-007-MI-E-2",
+                                "amendment_target":  "AMEND-007",
+                                "district_code":  "MI-E",
+                                "reported_vacancy_ordinal":  2,
+                                "originating_provision":  "4(b)(2)(E)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-31",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_2017_SIX_YEAR_EXCEPTION_SCOPE",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-008-PR-1",
+                                "amendment_target":  "AMEND-008",
+                                "district_code":  "PR",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(b)(2)(F)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-31",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_2017_SIX_YEAR_EXCEPTION_SCOPE",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-009-GA-S-1",
+                                "amendment_target":  "AMEND-009",
+                                "district_code":  "GA-S",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(c)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-009-NJ-1",
+                                "amendment_target":  "AMEND-009",
+                                "district_code":  "NJ",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(c)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-009-NY-N-1",
+                                "amendment_target":  "AMEND-009",
+                                "district_code":  "NY-N",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(c)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-009-SC-1",
+                                "amendment_target":  "AMEND-009",
+                                "district_code":  "SC",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(c)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-010-MD-2",
+                                "amendment_target":  "AMEND-010",
+                                "district_code":  "MD",
+                                "reported_vacancy_ordinal":  2,
+                                "originating_provision":  "4(c)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_PREDECESSOR_ORDINAL_AND_COMPARATOR",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-010-MD-3",
+                                "amendment_target":  "AMEND-010",
+                                "district_code":  "MD",
+                                "reported_vacancy_ordinal":  3,
+                                "originating_provision":  "4(c)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_PREDECESSOR_ORDINAL_AND_COMPARATOR",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-011-DE-7",
+                                "amendment_target":  "AMEND-011",
+                                "district_code":  "DE",
+                                "reported_vacancy_ordinal":  7,
+                                "originating_provision":  "4(d)(2)(A)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "102-361",
+                                                                         "104-317",
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_1996_APPOINTMENT_DATE_ORIGIN",
+                                                                "DELAWARE_CROSS_REFERENCE_UNRESOLVED",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-012-PR-2",
+                                "amendment_target":  "AMEND-012",
+                                "district_code":  "PR",
+                                "reported_vacancy_ordinal":  2,
+                                "originating_provision":  "4(d)(2)(B)(i)",
+                                "candidate_dependency_instruments":  [
+                                                                         "102-361",
+                                                                         "104-317",
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "115-72",
+                                                                         "116-325",
+                                                                         "119-76",
+                                                                         "115-31"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_2017_SIX_YEAR_EXCEPTION_SCOPE",
+                                                                "REVIEW_1996_APPOINTMENT_DATE_ORIGIN",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2032-10-26",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-013-TN-E-1",
+                                "amendment_target":  "AMEND-013",
+                                "district_code":  "TN-E",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(e)(2)(A)",
+                                "candidate_dependency_instruments":  [
+                                                                         "102-361",
+                                                                         "104-317",
+                                                                         "109-8",
+                                                                         "112-121",
+                                                                         "116-159",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_2020_NINE_YEAR_EXTENSION",
+                                                                "REVIEW_1996_APPOINTMENT_DATE_ORIGIN",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-014-NC-M-1",
+                                "amendment_target":  "AMEND-014",
+                                "district_code":  "NC-M",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "4(f)(2)(A)",
+                                "candidate_dependency_instruments":  [
+                                                                         "102-361",
+                                                                         "104-317",
+                                                                         "112-121",
+                                                                         "116-325",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "REVIEW_1996_APPOINTMENT_DATE_ORIGIN",
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  "2031-01-12",
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            },
+                            {
+                                "row_id":  "AMEND-015-FL-M-1",
+                                "amendment_target":  "AMEND-015",
+                                "district_code":  "FL-M",
+                                "reported_vacancy_ordinal":  1,
+                                "originating_provision":  "1003(b)(2)(A)",
+                                "candidate_dependency_instruments":  [
+                                                                         "115-72",
+                                                                         "119-76"
+                                                                     ],
+                                "dependency_review_flags":  [
+                                                                "VERIFY_HISTORICAL_VACANCY_SEQUENCE",
+                                                                "VERIFY_SUCCESSOR_PROVISION_APPLICABILITY"
+                                                            ],
+                                "prior_candidate_threshold":  null,
+                                "prior_candidate_threshold_reliance":  "BLOCKED_PENDING_SUCCESSOR_RECONCILIATION",
+                                "historical_lineage_certified":  false,
+                                "controlling_origin_date":  null,
+                                "controlling_threshold_date":  null,
+                                "appointment_event_verified":  false,
+                                "vacancy_event_verified":  false,
+                                "vacancy_ordinal_certified":  false,
+                                "authorized_seat_certified":  false,
+                                "legal_admission":  false,
+                                "execution_permission":  false
+                            }
+                        ],
+    "district_evidence_requirements":  [
+                                           {
+                                               "district_code":  "DE",
+                                               "preliminary_predicates":  7,
+                                               "row_ids":  [
+                                                               "AMEND-001-DE-1",
+                                                               "AMEND-001-DE-2",
+                                                               "AMEND-004-DE-3",
+                                                               "AMEND-004-DE-4",
+                                                               "AMEND-004-DE-5",
+                                                               "AMEND-004-DE-6",
+                                                               "AMEND-011-DE-7"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "FL-M",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-015-FL-M-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "FL-S",
+                                               "preliminary_predicates":  2,
+                                               "row_ids":  [
+                                                               "AMEND-005-FL-S-1",
+                                                               "AMEND-005-FL-S-2"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "GA-S",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-009-GA-S-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "MD",
+                                               "preliminary_predicates":  3,
+                                               "row_ids":  [
+                                                               "AMEND-006-MD-1",
+                                                               "AMEND-010-MD-2",
+                                                               "AMEND-010-MD-3"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "MI-E",
+                                               "preliminary_predicates":  2,
+                                               "row_ids":  [
+                                                               "AMEND-002-MI-E-1",
+                                                               "AMEND-007-MI-E-2"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "NC-E",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-003-NC-E-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "NC-M",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-014-NC-M-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "NJ",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-009-NJ-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "NV",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-003-NV-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "NY-N",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-009-NY-N-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "PR",
+                                               "preliminary_predicates":  2,
+                                               "row_ids":  [
+                                                               "AMEND-008-PR-1",
+                                                               "AMEND-012-PR-2"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "SC",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-009-SC-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "TN-E",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-013-TN-E-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           },
+                                           {
+                                               "district_code":  "VA-E",
+                                               "preliminary_predicates":  1,
+                                               "row_ids":  [
+                                                               "AMEND-003-VA-E-1"
+                                                           ],
+                                               "required_evidence":  [
+                                                                         "ORIGINATING_TEMPORARY_OFFICE_AUTHORIZATION",
+                                                                         "OFFICIAL_APPOINTMENT_DATE_WHERE_MATERIAL",
+                                                                         "HISTORICAL_VACANCY_EVENT_DATE",
+                                                                         "QUALIFYING_VACANCY_CAUSE",
+                                                                         "DISTRICT_VACANCY_ORDINAL",
+                                                                         "REFILL_OR_NONREFILL_DISPOSITION",
+                                                                         "CURRENT_OFFICE_AUTHORIZATION",
+                                                                         "CURRENT_OCCUPANCY_OR_VACANCY_STATUS"
+                                                                     ],
+                                               "evidence_status":  "NOT_VERIFIED",
+                                               "office_authority_certified":  false
+                                           }
+                                       ],
+    "historical_exceptions":  [
+                                  {
+                                      "exception_id":  "NCEC-D47-PL109-8-1223-B2C-XREF-001",
+                                      "source":  "Public Law 109-8",
+                                      "provision":  "Section 1223(b)(2)(C)",
+                                      "statutory_location":  "119 Stat. 198",
+                                      "reported_observation":  "Delaware vacancy provision references paragraph (1)(F), while Delaware authorization appears in paragraph (1)(C) and Maryland in paragraph (1)(F).",
+                                      "status":  "OBSERVED_UNRESOLVED",
+                                      "source_text_corrected":  false,
+                                      "subsequent_legislation_reconciliation":  "PENDING",
+                                      "controlling_interpretation_admitted":  false
+                                  },
+                                  {
+                                      "exception_id":  "NCEC-D47-PL112-121-SEC4-REVIEW-001",
+                                      "source":  "Public Law 112-121",
+                                      "provision":  "Section 4",
+                                      "statutory_location":  "126 Stat. 349",
+                                      "reported_observation":  "Congressional Judiciary Committee review and Administrative Office reporting requirements preceding further reauthorization.",
+                                      "status":  "REQUIREMENT_OBSERVED_COMPLIANCE_UNVERIFIED",
+                                      "compliance_evidence":  "PENDING",
+                                      "subsequent_applicability":  "PENDING",
+                                      "legal_consequence_adjudicated":  false
+                                  }
+                              ],
+    "accounting":  {
+                       "identified_instruments":  9,
+                       "amendment_targets_mapped":  15,
+                       "preliminary_predicates_mapped":  26,
+                       "districts_mapped":  15,
+                       "district_lineages_certified":  0,
+                       "controlling_dates_certified":  0,
+                       "appointment_events_verified":  0,
+                       "vacancy_events_verified":  0
+                   },
+    "limitations":  {
+                        "candidate_lineage_is_not_certified":  true,
+                        "prior_candidate_dates_not_admitted":  true,
+                        "intervening_amendment_effects_not_fully_resolved":  true,
+                        "historical_event_evidence_missing":  true,
+                        "complete_amendment_search_certified":  false,
+                        "historical_dependency_closure":  "PENDING",
+                        "delaware_xref":  "OBSERVED_UNRESOLVED",
+                        "reauthorization_compliance":  "NOT_VERIFIED",
+                        "enactment_date_conflict":  "OPEN_BLOCKED",
+                        "nara_provenance_exception":  "OPEN_BLOCKED",
+                        "amendment_chain_certified":  false,
+                        "current_authorized_seats_certified":  false,
+                        "r137_formal_gate":  "NOT_VERIFIED",
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    }
+}

@@ -1,0 +1,19 @@
+{
+  "batch": "191A-56",
+  "source": "Official GovInfo CFR annual edition",
+  "edition_year": 2024,
+  "title": 40,
+  "volume": 37,
+  "revision_date": "2024-07-01",
+  "source_url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-40/CFR-2024-title40-vol37.xml",
+  "http_status": 200,
+  "filename": "CFR-2024-title40-vol37.xml",
+  "bytes": 5377682,
+  "sha256": "AA4108603D6CC9279DA0392F1992EFFB170E39C7A8DC29C682DE693AD6BA1376",
+  "part_1501_identified": true,
+  "section_1501_4_identified": true,
+  "historical_source_only": true,
+  "current_2026_applicability_verified": false,
+  "statutory_incorporation_adjudicated": false,
+  "execution_permission_admitted": false
+}

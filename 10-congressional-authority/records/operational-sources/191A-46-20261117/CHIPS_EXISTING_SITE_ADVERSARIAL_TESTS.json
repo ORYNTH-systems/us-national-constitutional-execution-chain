@@ -1,0 +1,234 @@
+{
+  "step": "191A-46",
+  "scope": "SYNTHETIC_NECESSARY_CONDITION_TESTS_4659_D_2_A",
+  "source_cutoff": "Public Law 119-124 (2026-10-15)",
+  "predicate_register_sha256": "2A19CE0D374C4B7F0526144FCDF2DFD5E1532D0785EED923B36C57D3829FEC54",
+  "test_count": 14,
+  "passed": 14,
+  "failed": 0,
+  "limitations": [
+    "PREDICATES_SUPPORTED is not a legal categorical-exclusion determination",
+    "Boundary finding is an input, not a computed legal interpretation",
+    "No actual project or agency action was evaluated",
+    "No independent federal review requirements were cleared",
+    "No post-cutoff legislation was verified",
+    "No official's delegated execution authority was verified",
+    "Synthetic tests do not validate a production enforcement implementation"
+  ],
+  "interpretation_hold_preserved": true,
+  "project_specific_applicability_verified": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false,
+  "results": [
+    {
+      "test_id": "S01",
+      "scenario": "No Commerce assistance",
+      "inputs": {
+        "qualifying_commerce_assistance": false,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S02",
+      "scenario": "Unknown assistance classification",
+      "inputs": {
+        "qualifying_commerce_assistance": null,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S03",
+      "scenario": "Recipient owns site",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "PREDICATES_SUPPORTED",
+      "observed": "PREDICATES_SUPPORTED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S04",
+      "scenario": "Recipient leases site",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "PREDICATES_SUPPORTED",
+      "observed": "PREDICATES_SUPPORTED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S05",
+      "scenario": "Neither ownership nor lease",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": false,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S06",
+      "scenario": "Ownership evidence missing",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": null,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S07",
+      "scenario": "No similar development",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": false,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S08",
+      "scenario": "Development timing unknown",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": null,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S09",
+      "scenario": "Boundary finding adverse",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": false
+      },
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S10",
+      "scenario": "Boundary interpretation unresolved",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": null
+      },
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S11",
+      "scenario": "All necessary findings supported",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": true,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "PREDICATES_SUPPORTED",
+      "observed": "PREDICATES_SUPPORTED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S12",
+      "scenario": "One disqualifier and one unknown",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": false,
+        "similar_development_at_relevant_date": null,
+        "reviewed_statutory_boundary_finding": null
+      },
+      "expected": "NOT_ESTABLISHED",
+      "observed": "NOT_ESTABLISHED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S13",
+      "scenario": "All necessary findings unknown",
+      "inputs": {
+        "qualifying_commerce_assistance": null,
+        "site_owned_or_leased": null,
+        "similar_development_at_relevant_date": null,
+        "reviewed_statutory_boundary_finding": null
+      },
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "test_id": "S14",
+      "scenario": "Unknown ownership despite other support",
+      "inputs": {
+        "qualifying_commerce_assistance": true,
+        "site_owned_or_leased": null,
+        "similar_development_at_relevant_date": true,
+        "reviewed_statutory_boundary_finding": true
+      },
+      "expected": "UNRESOLVED",
+      "observed": "UNRESOLVED",
+      "pass": true,
+      "final_categorical_exclusion_admitted": false,
+      "execution_permission_admitted": false
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "step": "191A-92-B",
+  "record_type": "PRESIDENTIAL_DELEGATION_EVIDENCE",
+  "publication_method": "EXCLUSIVE_CREATE",
+  "source_documents": {
+    "prior_register": {
+      "path_at_verification": "10-congressional-authority\\records\\operational-sources\\191A-91-20261118\\CHIPS_FY2026_ALLOCATION_CANDIDATE_ADJUDICATION.json",
+      "sha256": "138B5B2B2EAD92DFE17E5CE4655F7345ED6003E8B0A8230A48855F95C4836BB5"
+    },
+    "presidential_memorandum": {
+      "path_at_verification": "C:\\Users\\18177\\Downloads\\2022-17672.pdf",
+      "sha256": "036B9584C2AA7B43AC363355DD37A3EACA1FA456EB93547292E6820C91E58835"
+    },
+    "nist_budget": {
+      "path_at_verification": "C:\\Users\\18177\\Downloads\\NIST-NTIS-FY2026-Congressional-Budget-Submission.pdf",
+      "sha256": "7201E3DDC648CFF754645767BF5C4D340E7642B0748F5DEA22C2899F35B47965"
+    }
+  },
+  "presidential_memorandum": {
+    "document_number": "2022-17672",
+    "federal_register_citation": "87 FR 50233",
+    "memorandum_date": "2022-08-09",
+    "publication_date": "2022-08-15",
+    "issuing_authority": "PRESIDENT_OF_THE_UNITED_STATES",
+    "recipient": "SECRETARY_OF_COMMERCE",
+    "express_subject": "COST_ESTIMATE_SUBMISSION_TO_CONGRESS",
+    "referenced_provisions": [
+      "CHIPS_ACT_102(a)(4)(A)(i)",
+      "CHIPS_ACT_106(c)(1)(A)"
+    ],
+    "pdf_page": 1,
+    "extracted_page_text_sha256": "7DB1CE1333FA4A354E384AB42D7AE26971936112DEB8011D3110F9859DEE1CBE",
+    "source_anchors": [
+      {
+        "label": "MEMORANDUM_DATE",
+        "matched_text": "August 9, 2022",
+        "context": "Presidential Documents 50233 Federal Register Vol. 87, No. 156 Monday, August 15, 2022 Title 3\u2014 The President Memorandum of August 9, 2022 Delegation of Authority Under Sections 102 and 106 of the CHIPS Act of 2022 Memorandum for the Secretary of State[,] the Secretary of Defense[,] the Secretary of Commerce[, and] the Director of the National Science Foun- dation By the authority vested in me as President by the Constitution and the "
+      },
+      {
+        "label": "DELEGATION_STATUTORY_BASIS",
+        "matched_text": "section 301 of title 3",
+        "context": "tor of the National Science Foun- dation By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 301 of title 3, United States Code, I hereby order as follows: Section 1. (a) I hereby delegate to the Secretary of Commerce the authority to submit to the Congress the cost estimates required by sections 102(a)(4)(A)(i) and 106(c)(1)(A) of the CHIPS Act of 2022 (division A of H.R. 4346) (the \u2018\u2018Act\u2019\u2019). (b) I here"
+      },
+      {
+        "label": "COMMERCE_COST_ESTIMATE_DELEGATION",
+        "matched_text": "delegate to the Secretary of Commerce the authority to submit to the Congress",
+        "context": "titution and the laws of the United States of America, including section 301 of title 3, United States Code, I hereby order as follows: Section 1. (a) I hereby delegate to the Secretary of Commerce the authority to submit to the Congress the cost estimates required by sections 102(a)(4)(A)(i) and 106(c)(1)(A) of the CHIPS Act of 2022 (division A of H.R. 4346) (the \u2018\u2018Act\u2019\u2019). (b) I hereby delegate to the Secretary of Defense the authority to submit to the Congress the cost estimate required by section 102(b)(3)(A)(i) of the Act. (c) "
+      },
+      {
+        "label": "MEMORANDUM_SUBSECTION_I",
+        "matched_text": "102(a)(4)(A)(i)",
+        "context": "order as follows: Section 1. (a) I hereby delegate to the Secretary of Commerce the authority to submit to the Congress the cost estimates required by sections 102(a)(4)(A)(i) and 106(c)(1)(A) of the CHIPS Act of 2022 (division A of H.R. 4346) (the \u2018\u2018Act\u2019\u2019). (b) I hereby delegate to the Secretary of Defense the authority to submit to the Congress the cost estimate required by section 102(b)(3)(A)(i) of the Act. (c) I hereby delegate to the Secretary of State the authorit"
+      },
+      {
+        "label": "MEMORANDUM_SECTION_106",
+        "matched_text": "106(c)(1)(A)",
+        "context": "ction 1. (a) I hereby delegate to the Secretary of Commerce the authority to submit to the Congress the cost estimates required by sections 102(a)(4)(A)(i) and 106(c)(1)(A) of the CHIPS Act of 2022 (division A of H.R. 4346) (the \u2018\u2018Act\u2019\u2019). (b) I hereby delegate to the Secretary of Defense the authority to submit to the Congress the cost estimate required by section 102(b)(3)(A)(i) of the Act. (c) I hereby delegate to the Secretary of State the authority to submit to th"
+      }
+    ],
+    "source_verification": "PASS",
+    "allocation_or_disbursement_authority_from_this_instrument": "NOT_EXPRESSLY_ESTABLISHED"
+  },
+  "nist_budget_comparison": {
+    "pdf_page": 56,
+    "extracted_page_text_sha256": "4CF714FAD5F7407F3D5648BE0BF811484EA05E1185C58AB31898677A54D01412",
+    "source_anchors": [
+      {
+        "label": "BUDGET_SUBSECTION_II",
+        "matched_text": "102 (a)(4)(A)(ii)",
+        "context": "ommerce through the Creating Helpful Incentives to Produce Semiconductors (CHIPS) for America Fund to implement the semiconductor programs. Requirement Section 102 (a)(4)(A)(ii) of the Act requires submission to Congress of detailed account, program, and project allocations of the full amount made available for the CHIPS for America Fund for fiscal year (FY) 2026, as part of the annual budget submission of the President under section 1105(a) of title 31, United States code"
+      },
+      {
+        "label": "BUDGET_MEMORANDUM_REFERENCE",
+        "matched_text": "August 9, 2022",
+        "context": "ates code. The President delegated to the Secretary of Commerce the authority to submit this cost estimate to the Congress by Presidential Memorandum signed on August 9, 2022. This cost estimate fulfills this requirement. Allocation of Amounts Appropriated for FY 2026 The Act appropriated $6.6 billion for FY 2026 to carry out sections 9902 and 9906 of P.L. 116-283, as amended. The Secretary of Commerce has delegated authority to perform the functions and duties necessar"
+      },
+      {
+        "label": "BUDGET_ALLOCATION_PLAN",
+        "matched_text": "allocation plan",
+        "context": "on 9902 and 9906 to the Under Secretary of Commerce for Standards and Technology and Director of the National Institute of Standards and Technology (NIST). The allocation plan includes programmatic expenditures as well as the administrative costs of the programs funded via the Act. Allocations for the funds appropriated for FY 2026 by account, program, and project are detailed below:"
+      }
+    ],
+    "referenced_provision": "CHIPS_ACT_102(a)(4)(A)(ii)",
+    "reference_difference": "SOURCE_VERIFIED",
+    "legal_effect": "UNADJUDICATED"
+  },
+  "outstanding_questions": [
+    {
+      "id": "DEL-001",
+      "question": "Statutory meaning and relationship of subsections (i) and (ii)",
+      "status": "OPEN"
+    },
+    {
+      "id": "DEL-002",
+      "question": "Other applicable Commerce statutory or delegated authorities",
+      "status": "OPEN"
+    },
+    {
+      "id": "DEL-003",
+      "question": "Original Commerce-to-NIST delegation instrument",
+      "status": "OPEN"
+    },
+    {
+      "id": "DEL-004",
+      "question": "Dated FY2026 Commerce allocation instrument",
+      "status": "OPEN"
+    },
+    {
+      "id": "DEL-005",
+      "question": "Congressional notification and quarterly balance reports",
+      "status": "OPEN"
+    }
+  ],
+  "findings": {
+    "original_memorandum": "SOURCE_VERIFIED",
+    "express_cost_estimate_delegation": "SOURCE_VERIFIED",
+    "subsection_difference": "SOURCE_VERIFIED",
+    "legal_effect": "UNADJUDICATED",
+    "other_authority_absence_proven": false,
+    "historical_allocation_instrument": "UNVERIFIED",
+    "execution_permission": false
+  },
+  "earlier_evidence_modified": false
+}

@@ -1,0 +1,125 @@
+{
+  "step": "191A-40",
+  "case_id": "US-PL-117-167",
+  "amending_law": "Public Law 118-105",
+  "amendment_date": "2024-10-02",
+  "olrc_source_cutoff": "Public Law 119-124 (2026-10-15)",
+  "source_hashes": {
+    "olrc_4652": "A4BE1DECF840131503A84550EFE98F80D3D069ECF06FC8CAD90397D844A37E51",
+    "olrc_4659": "623E3A9D938FD00F7A47ED106A3CE09395443EF1B8B3EB9A87C1F9D9533BAC07",
+    "prior_crosswalk": "4469BE591765566CE7AFEF10A583C1758DBB7357320E8FF06EED61DAF01B26B7"
+  },
+  "verification_checks": [
+    {
+      "section": "4652",
+      "required_phrase": "(h) Authority relating to environmental review",
+      "found": true
+    },
+    {
+      "section": "4652",
+      "required_phrase": "(i) Oversight",
+      "found": true
+    },
+    {
+      "section": "4652",
+      "required_phrase": "(j) Prohibition on use of funds",
+      "found": true
+    },
+    {
+      "section": "4652",
+      "required_phrase": "Inspector General of the Department of Commerce shall audit",
+      "found": true
+    },
+    {
+      "section": "4652",
+      "required_phrase": "Pub. L. 118-105 added subsec. (h)",
+      "found": true
+    },
+    {
+      "section": "4652",
+      "required_phrase": "redesignated former subsecs. (h) and (i) as (i) and (j)",
+      "found": true
+    },
+    {
+      "section": "4659",
+      "required_phrase": "(a) In general",
+      "found": true
+    },
+    {
+      "section": "4659",
+      "required_phrase": "(b) Requirement",
+      "found": true
+    },
+    {
+      "section": "4659",
+      "required_phrase": "(c) Lead Federal agency and cooperating agencies",
+      "found": true
+    },
+    {
+      "section": "4659",
+      "required_phrase": "(d) Categorical exclusions",
+      "found": true
+    },
+    {
+      "section": "4659",
+      "required_phrase": "(e) Incorporation of prior planning decisions",
+      "found": true
+    },
+    {
+      "section": "4659",
+      "required_phrase": "(f) Definitions",
+      "found": true
+    },
+    {
+      "section": "4659",
+      "required_phrase": "Pub. L. 118-105 added subsecs. (c) to (f)",
+      "found": true
+    }
+  ],
+  "corrections": [
+    {
+      "id": "CHIPS-AMEND-001",
+      "affected_provision": "CHIPS-PROV-009",
+      "subject": "Commerce Inspector General audit",
+      "historical_reference": "15 U.S.C. 4652(h) (2022)",
+      "codified_reference_at_source_cutoff": "15 U.S.C. 4652(i)",
+      "change": "Redesignation by Public Law 118-105",
+      "structural_amendment_verified": true
+    },
+    {
+      "id": "CHIPS-AMEND-002",
+      "affected_provision": null,
+      "subject": "Prohibition on use of funds",
+      "historical_reference": "15 U.S.C. 4652(i) (2022)",
+      "codified_reference_at_source_cutoff": "15 U.S.C. 4652(j)",
+      "change": "Redesignation by Public Law 118-105",
+      "structural_amendment_verified": true
+    },
+    {
+      "id": "CHIPS-AMEND-003",
+      "affected_provision": null,
+      "subject": "Environmental-review authority",
+      "historical_reference": null,
+      "codified_reference_at_source_cutoff": "15 U.S.C. 4652(h)",
+      "change": "New subsection added by Public Law 118-105",
+      "structural_amendment_verified": true
+    },
+    {
+      "id": "CHIPS-AMEND-004",
+      "affected_provision": "CHIPS-PROV-010",
+      "subject": "Additional Commerce authorities",
+      "historical_reference": "15 U.S.C. 4659(a)-(b) (2022)",
+      "codified_reference_at_source_cutoff": "15 U.S.C. 4659(a)-(f)",
+      "change": "Subsections (c)-(f) added by Public Law 118-105",
+      "structural_amendment_verified": true
+    }
+  ],
+  "correction_count": 4,
+  "structural_amendment_adjudication": "VERIFIED_FROM_OLRC_TEXT_AND_NOTES",
+  "full_substantive_effect_adjudicated": false,
+  "original_2022_records_modified": false,
+  "post_cutoff_law_verified": false,
+  "individual_delegations_verified": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

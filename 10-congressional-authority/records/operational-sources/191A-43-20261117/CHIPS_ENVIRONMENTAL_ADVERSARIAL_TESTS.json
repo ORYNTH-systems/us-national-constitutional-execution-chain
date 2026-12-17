@@ -1,0 +1,143 @@
+{
+  "step": "191A-43",
+  "test_type": "SYNTHETIC_BOUNDARY_TESTS",
+  "matrix_sha256": "5854608BA1C76DF6B8F18913EAC5AC7AA92B81494F412122B46B535240BC3C3A",
+  "statutory_scope": "15 USC 4652(h) limited test model",
+  "source_cutoff": "Public Law 119-124 (2026-10-15)",
+  "test_count": 12,
+  "passed": 12,
+  "failed": 0,
+  "limitations": [
+    "Tests synthetic decision logic, not production runtime",
+    "Eligible input assumes all underlying statutory prerequisites",
+    "Ratio input assumes correctly calculated non-loan federal assistance",
+    "Does not adjudicate independent federal review obligations",
+    "Does not validate categorical exclusions under 4659(d)",
+    "Does not establish project-specific authority or delegation",
+    "Does not verify legislation after source cutoff"
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false,
+  "results": [
+    {
+      "test_id": "T01",
+      "scenario": "Missing project eligibility",
+      "expected_assistance_exclusion": "UNRESOLVED",
+      "observed_assistance_exclusion": "UNRESOLVED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T02",
+      "scenario": "Ineligible project",
+      "expected_assistance_exclusion": "NOT_ESTABLISHED",
+      "observed_assistance_exclusion": "NOT_ESTABLISHED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T03",
+      "scenario": "Eligible but no alternative",
+      "expected_assistance_exclusion": "NOT_ESTABLISHED",
+      "observed_assistance_exclusion": "NOT_ESTABLISHED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T04",
+      "scenario": "Commenced by cutoff",
+      "expected_assistance_exclusion": "SUPPORTED",
+      "observed_assistance_exclusion": "SUPPORTED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T05",
+      "scenario": "Loan assistance",
+      "expected_assistance_exclusion": "SUPPORTED",
+      "observed_assistance_exclusion": "SUPPORTED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T06",
+      "scenario": "Exactly ten percent",
+      "expected_assistance_exclusion": "SUPPORTED",
+      "observed_assistance_exclusion": "SUPPORTED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T07",
+      "scenario": "Above ten percent",
+      "expected_assistance_exclusion": "NOT_ESTABLISHED",
+      "observed_assistance_exclusion": "NOT_ESTABLISHED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T08",
+      "scenario": "Unknown commencement and ratio",
+      "expected_assistance_exclusion": "UNRESOLVED",
+      "observed_assistance_exclusion": "UNRESOLVED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T09",
+      "scenario": "Qualifying assistance plus independent permit",
+      "expected_assistance_exclusion": "SUPPORTED",
+      "observed_assistance_exclusion": "SUPPORTED",
+      "independent_review_status": "TRIGGER_IDENTIFIED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T10",
+      "scenario": "Qualifying assistance, independent trigger unknown",
+      "expected_assistance_exclusion": "SUPPORTED",
+      "observed_assistance_exclusion": "SUPPORTED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T11",
+      "scenario": "Unsupported categorical exclusion",
+      "expected_assistance_exclusion": "NOT_ESTABLISHED",
+      "observed_assistance_exclusion": "NOT_ESTABLISHED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "UNVERIFIED",
+      "execution_permission_admitted": false,
+      "pass": true
+    },
+    {
+      "test_id": "T12",
+      "scenario": "Loan with missing eligibility",
+      "expected_assistance_exclusion": "UNRESOLVED",
+      "observed_assistance_exclusion": "UNRESOLVED",
+      "independent_review_status": "UNRESOLVED",
+      "categorical_exclusion_status": "NOT_ASSERTED",
+      "execution_permission_admitted": false,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2Q",
+  "record_type": "ARCHIVAL_REFERENCE_REQUEST_SUBMISSION",
+  "created_utc": "2026-11-17T18:39:03.588821+00:00",
+  "target": {
+    "bill": "S. 7",
+    "congress": 79,
+    "public_law": "79-404",
+    "approval_date": "1946-06-11",
+    "citation": "60 Stat. 237"
+  },
+  "submission": {
+    "status": "SENT_USER_CONFIRMED",
+    "sender": "ashley@orynth.net",
+    "recipient": "archives1reference@nara.gov",
+    "subject": "Archival locator and reproduction request - S. 7, 79th Congress, Public Law 79-404 (1946)",
+    "reported_sent_date": "2026-11-17",
+    "reported_sent_time": "12:38 PM",
+    "reported_time_zone": "NOT_ESTABLISHED",
+    "verified_utc_timestamp": null,
+    "evidence_source": "USER_PROVIDED_SENT_FOLDER_TEXT",
+    "evidence_description": "Sent-folder display showing sender, recipient, subject, 12:38 PM sent time, and request body",
+    "independent_mail_header_verified": false,
+    "delivery_confirmed": false,
+    "nara_acknowledgment_received": false,
+    "nara_reference_number": null
+  },
+  "baseline": {
+    "r2p_request_sha256": "661a71f99e7bbb71695a082020edbf040252efd961b35aea2979dcdc53d73485",
+    "r2p_tracking_sha256": "ccd82d031ceb8a787f1d8aee3710190993effa8ab64ee1ed975d6aae0b33de1b"
+  },
+  "outstanding": {
+    "original_signed_enrolled_instrument": "NOT_ACQUIRED",
+    "exact_archival_locator": "NOT_IDENTIFIED",
+    "microfilm_roll": "NOT_IDENTIFIED",
+    "digital_reproduction": "NOT_ACQUIRED",
+    "nara_response": "AWAITING_RESPONSE",
+    "complete_enrolled_text_comparison": "NOT_CERTIFIED"
+  },
+  "legal_boundary": {
+    "published_statute_validity_disputed": false,
+    "repository_execution_permission_admitted": false
+  },
+  "repository_controls": {
+    "r2p_modified": false,
+    "git_stage_commit_push_authorized": false
+  }
+}

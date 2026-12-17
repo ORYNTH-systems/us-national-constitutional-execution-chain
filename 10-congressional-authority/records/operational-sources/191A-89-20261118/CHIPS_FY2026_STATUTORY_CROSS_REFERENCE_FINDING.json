@@ -1,0 +1,97 @@
+{
+  "step": "191A-89",
+  "classification": "STATUTORY_CROSS_REFERENCE_DISCREPANCY",
+  "source_evidence": [
+    {
+      "source_id": "PL118-42",
+      "sha256": "EDDB25E8906BCD98FE5E33B81F1CDF1981139283E2B6FB7182B5841DF3A8DC50",
+      "pdf_pages": [
+        154,
+        155,
+        156
+      ],
+      "page_text_sha256": {
+        "154": "01B9A0275B9950B745F8E2A660EAA3621E52532AD0A31C11D3BA6738D1E9F3E6",
+        "155": "095955912C0D163D347398B41A7E12D5A89A7B9E3AE8790F8689FB7154E034B2",
+        "156": "916E67E0D1FC95D83DD75D00022C276CFF396DB53E1BC5761E8ACBB563147C2E"
+      }
+    },
+    {
+      "source_id": "PL119-74",
+      "sha256": "932D086758ADB86542FE62F0BA7EB936D580907CFBB69E2A4F47D50A11501684",
+      "pdf_pages": [
+        56,
+        57
+      ],
+      "page_text_sha256": {
+        "56": "09BF999D977CE2B5F13E8988A9D697DA8B2D038A06D4C155B5B9DFD40E875600",
+        "57": "3487909D3249918D56F5032F871A09C4BFD6D010C5ED761204A33AE0D5286BF2"
+      }
+    },
+    {
+      "source_id": "CREC-2024-03-05",
+      "sha256": "5F46243E2976B003C79C7A36E4713B90F49A1016E6FA846C7592A6767FC0E8D2",
+      "pdf_pages": [
+        193
+      ],
+      "page_text_sha256": {
+        "193": "78DB79DE573A32C75F675C1A864C649B1021DA857FB44477A299F13E49353F80"
+      }
+    },
+    {
+      "source_id": "CREC-2026-01-08",
+      "sha256": "50C3005FF1039BF1456AAE92AA125787756281BCD110EC4144BACA92AA3A9B19",
+      "pdf_pages": [
+        3
+      ],
+      "page_text_sha256": {
+        "3": "C6B0DABAABE310DA30228F5E048CF13BDC5FD55E9FE95976CB719D0565AB806C"
+      }
+    }
+  ],
+  "finding": {
+    "earlier_statute": "PL118-42_SECTION_546_A_1",
+    "fy2025_reference": "546(a)(1)(B)",
+    "fy2025_deadline": "2024-10-15",
+    "fy2026_reference": "546(a)(1)(C)",
+    "fy2026_deadline": "2025-10-15",
+    "later_statute": "PL119-74_SECTION_541_A_1",
+    "later_enactment_date": "2026-01-23",
+    "literal_later_reference": "546(a)(1)(B)",
+    "later_allocation_deadline": "WITHIN_45_DAYS_OF_ENACTMENT",
+    "discrepancy_status": "SOURCE_VERIFIED",
+    "legal_effect": "UNADJUDICATED"
+  },
+  "interpretations": [
+    {
+      "id": "INT-001",
+      "description": "Literal subsection B reference operates as written",
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "INT-002",
+      "description": "Subsection C was intended but not enacted in the later cross-reference",
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "INT-003",
+      "description": "Earlier and later allocation instructions operate together without textual substitution",
+      "status": "UNRESOLVED"
+    }
+  ],
+  "evidence_required": [
+    "Dated FY2025 Commerce allocation actions",
+    "Dated FY2026 Commerce allocation actions before January 23 2026",
+    "Commerce allocation actions following January 23 2026",
+    "Congressional appropriations notifications",
+    "Quarterly CHIPS fund balance reports",
+    "Relevant amendments or authoritative legal interpretations",
+    "Classified annex treatment where lawfully available"
+  ],
+  "interpretation_selected": null,
+  "historical_allocation_verified": false,
+  "fund_balance_verified": false,
+  "execution_permission_admitted": false,
+  "canonical_promotion": false,
+  "modifies_prior_evidence": false
+}

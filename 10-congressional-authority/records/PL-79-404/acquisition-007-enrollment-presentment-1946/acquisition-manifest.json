@@ -1,0 +1,53 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2K",
+  "created_utc": "2026-11-17T18:24:12.945191+00:00",
+  "bill": "S. 7",
+  "public_law": "79-404",
+  "sources": [
+    {
+      "event": "ENROLLMENT_SIGNATURE_REPORT",
+      "event_date": "1946-05-29",
+      "source_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1946-pt5/pdf/GPO-CRECB-1946-pt5-6.pdf",
+      "repository_file": "10-congressional-authority/records/PL-79-404/acquisition-007-enrollment-presentment-1946/CONGRESSIONAL_RECORD_1946-05-29_ENROLLED_S7.pdf",
+      "sha256": "1712cf4032161314e31d8348a7fe3e737cbfc53312feced8f7242787f01d0a31",
+      "printed_page": 5881,
+      "pdf_page": 2,
+      "page_count": 78,
+      "bill_number_status": "TEXT_VERIFIED",
+      "evidence_type": "CONTEMPORANEOUS_CONGRESSIONAL_REPORT",
+      "original_signed_instrument": false
+    },
+    {
+      "event": "PRESENTMENT_REPORT",
+      "event_date": "1946-05-31",
+      "source_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1946-pt5/pdf/GPO-CRECB-1946-pt5-8.pdf",
+      "repository_file": "10-congressional-authority/records/PL-79-404/acquisition-007-enrollment-presentment-1946/CONGRESSIONAL_RECORD_1946-06-01_PRESENTMENT_S7.pdf",
+      "sha256": "385c45eb78d0df5ab370f6535cae3d95a1050e3afacacfc8da79de63656b181c",
+      "printed_page": 6073,
+      "pdf_page": 1,
+      "page_count": 39,
+      "bill_number_status": "OCR_AMBIGUOUS_REQUIRES_VISUAL_CONFIRMATION",
+      "evidence_type": "CONTEMPORANEOUS_CONGRESSIONAL_REPORT",
+      "original_signed_instrument": false
+    }
+  ],
+  "adjudication": {
+    "enrollment_signature_report": "TEXT_VERIFIED",
+    "presentment_report": "TEXT_VERIFIED_WITH_OCR_QUALIFICATION",
+    "presentment_date_reported": "1946-05-31",
+    "presentment_bill_number": "VISUAL_CONFIRMATION_PENDING",
+    "original_enrolled_bill": "NOT_ACQUIRED",
+    "complete_enrolled_text_identity": "NOT_CERTIFIED",
+    "independent_presidential_approval": "NOT_VERIFIED"
+  },
+  "ocr_exception": {
+    "source_printed_page": 6073,
+    "extracted_bill_number": "<S. 'j)",
+    "expected_bill_number": "S. 7",
+    "resolution": "PENDING_VISUAL_ADJUDICATION",
+    "automatic_normalization_permitted": false
+  },
+  "legal_boundary": {
+    "execution_permission_admitted": false
+  }
+}

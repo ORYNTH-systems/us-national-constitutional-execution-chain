@@ -1,2 +1,10 @@
 00-constitutional-source/declaration-of-independence/evidence/national-archives-amendments-11-27-transcript.html -whitespace
 00-constitutional-source/records/acquisition-events/** -text
+
+
+# NCEC checkpoint 2026-12-17 byte preservation
+00-constitutional-source/** -text -filter -ident -working-tree-encoding
+02-legislative-origin/** -text -filter -ident -working-tree-encoding
+09-evidence-and-record-integrity/** -text -filter -ident -working-tree-encoding
+10-congressional-authority/** -text -filter -ident -working-tree-encoding
+20-conformance-and-proof/** -text -filter -ident -working-tree-encoding

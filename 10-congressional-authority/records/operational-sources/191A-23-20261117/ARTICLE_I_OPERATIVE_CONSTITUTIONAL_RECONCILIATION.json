@@ -1,0 +1,264 @@
+{
+  "step": "191A-23",
+  "classification": "OPERATIVE_CONSTITUTIONAL_RECONCILIATION",
+  "source_findings_sha256": "AD26155B151EC24C1A725E5712210901C8B91BC0E25BC406F1D99553D5944C9F",
+  "source_correction_sha256": "D6CCE5857074E378C218DA79EEE20E6C9F51016F84D117121F80D4D79FC91A92",
+  "record_count": 11,
+  "records": [
+    {
+      "review_id": "ARTI-ADJ-A01",
+      "determination": "TEXTUALLY_SUPPORTED",
+      "operative_rule": "Congress consists of the House and Senate and holds the legislative powers granted by the Constitution.",
+      "amendments": [],
+      "boundary": "Neither chamber alone ordinarily enacts federal statutes.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A02",
+      "determination": "SUPPORTED_WITH_AMENDMENT_RECONCILIATION",
+      "operative_rule": "House members are elected every two years. Article I Section 2 governs baseline qualifications and vacancies; apportionment and voting rights must be read with subsequent amendments.",
+      "amendments": [
+        [
+          "XIV",
+          "DIRECT_APPORTIONMENT_CHANGE"
+        ],
+        [
+          "XV",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ],
+        [
+          "XIX",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ],
+        [
+          "XX",
+          "TERM_COMMENCEMENT_CHANGE"
+        ],
+        [
+          "XXIV",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ],
+        [
+          "XXVI",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ]
+      ],
+      "boundary": "Voting eligibility is not the same as constitutional eligibility to serve in the House.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A03",
+      "determination": "TEXTUALLY_SUPPORTED",
+      "operative_rule": "The House chooses its Speaker and other officers.",
+      "amendments": [],
+      "boundary": "Speaker selection does not independently establish every procedural power claimed by the Speaker.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A04",
+      "determination": "SUPPORTED_WITH_AMENDMENT_RECONCILIATION",
+      "operative_rule": "Each state has two popularly elected Senators serving six-year terms. The Vice President presides over the Senate and votes when equally divided; the Senate chooses its President pro tempore.",
+      "amendments": [
+        [
+          "XVII",
+          "DIRECT_SENATE_SELECTION_AND_VACANCY_CHANGE"
+        ],
+        [
+          "XX",
+          "TERM_COMMENCEMENT_CHANGE"
+        ],
+        [
+          "XII",
+          "INDIRECT_VICE_PRESIDENT_SELECTION"
+        ],
+        [
+          "XXV",
+          "INDIRECT_VICE_PRESIDENT_VACANCY"
+        ]
+      ],
+      "boundary": "Senate party leadership is distinct from constitutionally specified presiding offices.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A05",
+      "determination": "SUPPORTED_WITH_AMENDMENT_RECONCILIATION",
+      "operative_rule": "Article I Section 4 Clause 1 allocates congressional election regulation between states and Congress. The Seventeenth Amendment changes Senate election and vacancy arrangements. The Twentieth Amendment Section 2 changes the annual congressional assembly rule.",
+      "amendments": [
+        [
+          "XVII",
+          "DIRECT_SENATE_ELECTION_CHANGE"
+        ],
+        [
+          "XX",
+          "DIRECT_ANNUAL_ASSEMBLY_CHANGE_SECTION_2"
+        ],
+        [
+          "XV",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ],
+        [
+          "XIX",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ],
+        [
+          "XXIV",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ],
+        [
+          "XXVI",
+          "VOTING_RIGHTS_CONSTRAINT"
+        ]
+      ],
+      "boundary": "Election regulation, voting-rights restrictions, and annual assembly scheduling are distinct legal functions.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A06",
+      "determination": "SUPPORTED_WITH_CONSTRAINTS_PENDING",
+      "operative_rule": "Each chamber judges the elections, returns, and qualifications of its members.",
+      "amendments": [
+        [
+          "XIV",
+          "SECTION_3_DISQUALIFICATION_REVIEW"
+        ],
+        [
+          "XVII",
+          "SENATE_ELECTION_AND_VACANCY_CONTEXT"
+        ]
+      ],
+      "boundary": "The judgment power does not authorize adding qualifications contrary to the Constitution; judicial review boundaries require case-law analysis.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A07",
+      "determination": "TEXTUALLY_SUPPORTED",
+      "operative_rule": "A majority constitutes a quorum to do business; a smaller number may adjourn day to day and may be authorized to compel attendance.",
+      "amendments": [],
+      "boundary": "Quorum rules must be distinguished from voting thresholds for particular constitutional actions.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A08",
+      "determination": "TEXTUALLY_SUPPORTED",
+      "operative_rule": "Each chamber determines its rules of proceedings.",
+      "amendments": [],
+      "boundary": "Procedural rulemaking is constrained by the Constitution.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A09",
+      "determination": "TEXTUALLY_SUPPORTED",
+      "operative_rule": "Each chamber may punish members for disorderly behavior; expulsion requires concurrence of two-thirds.",
+      "amendments": [],
+      "boundary": "Expulsion, censure, and party disciplinary action must not be conflated.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A10",
+      "determination": "TEXTUALLY_SUPPORTED",
+      "operative_rule": "Each chamber keeps a journal, publishes it subject to the constitutional secrecy exception, and enters yeas and nays when one-fifth of those present desire it.",
+      "amendments": [],
+      "boundary": "Not every vote is constitutionally required to be recorded by yeas and nays.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A11",
+      "determination": "TEXTUALLY_SUPPORTED",
+      "operative_rule": "During a congressional session, neither chamber may adjourn more than three days or to another place without the other's consent.",
+      "amendments": [],
+      "boundary": "The adjournment rule is distinct from presidential veto and pocket-veto analysis.",
+      "constitutional_text_context_reviewed": true,
+      "amendment_attribution_checked": true,
+      "legal_analysis_status": "SUBSTANTIVE_REVIEW_RECORDED",
+      "case_law_review_complete": false,
+      "current_chamber_rules_verified": false,
+      "specific_exercise_of_authority_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "next_review_layers": [
+    "Article I Sections 6-10",
+    "Current House and Senate procedural rules",
+    "Applicable federal election and legislative statutes",
+    "Relevant Supreme Court decisions",
+    "Actor-specific authority and execution evidence"
+  ],
+  "limitations": [
+    "Conclusions are legal analysis requiring independent legal review before authoritative adoption.",
+    "No determination establishes the legality of a specific governmental action.",
+    "The repository does not create, extinguish, or restrict constitutional authority or private rights."
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

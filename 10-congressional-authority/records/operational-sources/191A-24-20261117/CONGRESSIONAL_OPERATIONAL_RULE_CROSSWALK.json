@@ -1,0 +1,907 @@
+{
+  "step": "191A-24",
+  "classification": "CONGRESSIONAL_OPERATIONAL_RULE_EVIDENCE_CROSSWALK",
+  "constitutional_baseline_sha256": "79CA3474D33DE8047146873BF2FBBFB0A1E711A959345BC1C91E4AD6C7EB1F26",
+  "legislative_gates_sha256": "5895E64F41FD0DD3D7E1E7C87E39C9F6DE2895618DBA149F2D5ED13B0E2DC7B2",
+  "house_pdf_sha256": "2B13BE7C56689C1A5C225B6ECFE7C5C646227E4F68DD2F66247B3BE38BEA90D6",
+  "senate_pdf_sha256": "EDA1311B19F515DB973FA73044B9C868CF6E41C962C076B6AB6102861891212E",
+  "house_pdf_pages": 50,
+  "senate_pdf_pages": 109,
+  "records": [
+    {
+      "gate_id": "ARTI-GATE-001",
+      "operational_stage": "Introduction",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "bill",
+          "excerpt": " 31 XVIII.— The Committee of the Whole House on the state of the Union 32 XIX.— Motions Following the Amendment Stage XX.— Voting and Quorum Calls 34 XXI.— Restrictions on Certain Bills 36 XXII.— House and Senate Relations 38 XXIII.— Code of Official Conduct 40 XXIV.— Limitations on Use of Official Funds 42 XXV.— Limitations on Outside Earned Income and Acceptance of Gifts 43 XXVI.— Financial Disclosure 47 XXVII.— Disclosure by Members and Staff of Employment Negotiations 47 XXVIII.— [Reserved] 48 XXIX.— General Provisions 48 34"
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "bill",
+          "excerpt": "eaker shall sign all acts and joint resolutions passed by the two Houses and all writs, warrants, and subpoenas of, or issued by order of, the House. The Speaker may sign enrolled bills and joint resolutions whether or not the House is in session. Questions of order 5. The Speaker shall decide all ques- tions of order, subject to appeal by a Member, Delegate, or Resident Com- missioner. On such an appeal a Mem- ber, Delegate, or Resident Commis- sioner may not speak more than once without permission of the House. Form of a quest"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "bill",
+          "excerpt": "tate offi- cials. (d)(1) The Clerk shall attest and affix the seal of the House to all writs, war- rants, and subpoenas issued by order of the House and certify the passage of all bills and joint resolutions. (2) The Clerk shall examine all bills, amendments, and joint resolutions after passage by the House and, in co- operation with the Senate, examine all bills and joint resolutions that have passed both Houses to see that they are correctly enrolled and forthwith present those bills and joint resolu- tions that originated in "
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 5,
+          "search_term": "bills and joint resolutions",
+          "excerpt": "President pro tempore shall have the right to name in open Senate or, if absent, in writing, a Senator to perform the du- ties of the Chair, including the signing of duly enrolled bills and joint resolutions but such substitution shall not extend beyond an adjournment, except by unanimous consent; and the Senator so named shall have the right to name in open session, or, if absent, in writing, a Senator to perform the duties of the Chair, but not to extend beyond an adjournment, except by unanimous consent. RULE II PRESENTATION OF CREDENTIALS AND QUES"
+        },
+        {
+          "pdf_page": 9,
+          "search_term": "introduction of bills",
+          "excerpt": " undisposed of. The Presiding Officer on demand of any Senator shall then call for, in the following order: The presentation of petitions and memorials. Reports of committees. The introduction of bills and joint resolutions. The submission of other resolutions. All of which shall be received and disposed of in such order, unless unanimous consent shall be otherwise given, with newly offered resolutions being called for before resolutions coming over from a previous legislative day are laid before the Senate. 2. Until the morning business shall h"
+        },
+        {
+          "pdf_page": 11,
+          "search_term": "bills and joint resolutions",
+          "excerpt": "oncurrence of the House of Representa- tives shall be necessary for an order to print the same. 6. Every bill and joint resolution introduced or reported from a committee, and all bills and joint resolutions received from the House of Representatives, and all reports of committees, shall be printed, unless, for the dispatch of the business of the Senate, such printing may be dispensed with. "
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-002",
+      "operational_stage": "Referral",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "referral",
+          "excerpt": "he House 5 VIII.— Response to Subpoenas 6 IX.— Questions of Privilege 6 X.— Organization of Committees 6 XI.— Procedures of Committees and Unfinished Business 17 XII.— Receipt and Referral of Measures and Matters 25 XIII.— Calendars and Committee Reports 26 XIV.— Order and Priority of Business 29 XV.— Business in Order on Special Days 29 XVI.— Motions and Amendments 31 XVII.— Decorum and Debate 31 XVIII.— The Committee of the Whole House on the state of the Union 32 XIX.— Motions Following the Amendment Stage XX.— Voting and Quorum "
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "committee",
+          "excerpt": "djourned. Ex- penses for such travel may be paid from applicable accounts of the House described in clause 1(k)(1) of rule X on vouchers approved and signed solely by the Speaker. Committee appointment 11. The Speaker shall appoint all se- lect, joint, and conference committees ordered by the House. At any time after an original appointment, the Speaker may remove Members, Dele- gates, or the Resident Commissioner from, or appoint additional Members, Delegates, or the Resident Commis- sioner to, a select or conference com- mittee. In"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "committee",
+          "excerpt": "ate the office until a successor is elected. (j) In addition to any other reports required by the Speaker or the Com- mittee on House Administration, the Clerk shall report to the Committee on House Administration not later than 45 days following the close of each semi- annual period ending on June 30 or on December 31 on the financial and oper- ational status of each function under the jurisdiction of the Clerk. Each re- port shall include financial statements and a description or explanation of cur- rent operations, the implementat"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "reference to committees",
+          "excerpt": "....................... 10 XVI. Appropriations and amendments to general appropria- tions bills .......................................................................... 11 XVII. Reference to committees; motions to discharge; reports of committees; and hearings available ........................... 12 XVIII. Business continued from session to session ...................... 13 XIX. Debate .................................................................................. 14 XX. Questions of order ...................................................."
+        },
+        {
+          "pdf_page": 10,
+          "search_term": "referred to",
+          "excerpt": "ding Officer, they shall be entered on the Journal with the names of the Senators presenting them and in the absence of objection shall be considered as having been read twice and referred to the appropriate commit- tees, and a transcript of such entries shall be furnished to the offi- cial reporter of debates for publication in the Congressional Record, under the direction of the Secretary of the Senate. RULE VIII ORDER OF BUSINESS 1. At the conclusion of the morning business at the beginning of a new legislative day, unless upon moti"
+        },
+        {
+          "pdf_page": 11,
+          "search_term": "referred to",
+          "excerpt": "s, resolutions submitted by a Senator, communications from the legislatures or conventions, lawfully called, of the respective States, shall, unless the Senate otherwise order, be referred to the Committee on Rules and Administration. When a motion is made to commit with in- structions, it shall be in order to add thereto a motion to print. 5. Motions or resolutions to print additional numbers shall also be referred to the Committee on Rules and Administration; and when the committee shall report favorably, the report shall be ac- comp"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-003",
+      "operational_stage": "Committee consideration",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "committee",
+          "excerpt": "asting the House 5 VI.— Official Reporters and News Media Galleries 5 VII.— Records of the House 5 VIII.— Response to Subpoenas 6 IX.— Questions of Privilege 6 X.— Organization of Committees 6 XI.— Procedures of Committees and Unfinished Business 17 XII.— Receipt and Referral of Measures and Matters 25 XIII.— Calendars and Committee Reports 26 XIV.— Order and Priority of Business 29 XV.— Business in Order on Special Days 29 XVI.— Motions and Amendments 31 XVII.— Decorum and Debate 31 XVIII.— The Committee of the Whole House on the st"
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "committee",
+          "excerpt": "djourned. Ex- penses for such travel may be paid from applicable accounts of the House described in clause 1(k)(1) of rule X on vouchers approved and signed solely by the Speaker. Committee appointment 11. The Speaker shall appoint all se- lect, joint, and conference committees ordered by the House. At any time after an original appointment, the Speaker may remove Members, Dele- gates, or the Resident Commissioner from, or appoint additional Members, Delegates, or the Resident Commis- sioner to, a select or conference com- mittee. In"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "committee",
+          "excerpt": "ate the office until a successor is elected. (j) In addition to any other reports required by the Speaker or the Com- mittee on House Administration, the Clerk shall report to the Committee on House Administration not later than 45 days following the close of each semi- annual period ending on June 30 or on December 31 on the financial and oper- ational status of each function under the jurisdiction of the Clerk. Each re- port shall include financial statements and a description or explanation of cur- rent operations, the implementat"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "committee",
+          "excerpt": "COMMITTEE ON RULES AND ADMINISTRATION AMY KLOBUCHAR, Minnesota, Chairwoman DIANNE FEINSTEIN, California CHARLES E. SCHUMER, New York MARK R. WARNER, Virginia PATRICK J. LEAHY, Vermont ANGUS S. KING, JR., Maine JEFF MERKLEY, Oregon ALEX PADILLA, California JON OSSOFF, Georgia ROY BLUNT, Missouri MITCH MCCONNELL, Kentucky RICHARD C. SHELBY, Alabama TED CRUZ, "
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "committee",
+          "excerpt": ".......... 10 XVI. Appropriations and amendments to general appropria- tions bills .......................................................................... 11 XVII. Reference to committees; motions to discharge; reports of committees; and hearings available ........................... 12 XVIII. Business continued from session to session ...................... 13 XIX. Debate .................................................................................. 14 XX. Questions of order ..................................................."
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "committee",
+          "excerpt": ".......................... 26 Small Business and Entrepreneurship .......................... 27 Veterans’ Affairs .............................................................. 27 Committee Membership .................................................. 28 XXVI. Committee procedure .......................................................... 31 XXVII. Committee staff ................................................................... 39 XXVIII. Conference committees; reports; open meetings ............... 39 XXIX. Executive sessions ...."
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-004",
+      "operational_stage": "Discharge or bypass",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "discharge",
+          "excerpt": "peaker pro tempore under subdivision (A). (C) For purposes of subdivision (A), a vacancy in the Office of Speaker may exist by reason of the physical inabil- ity of the Speaker to discharge the du- ties of the office. Other responsibilities 9. The Speaker, in consultation with the Minority Leader, shall develop through an appropriate entity of the House a system for drug testing in the House. The system may provide for the testing of a Member, Delegate, Resi- dent Commissioner, officer, or em- ployee of the House, and otherwise shall"
+        },
+        {
+          "pdf_page": 5,
+          "search_term": "discharge",
+          "excerpt": "ions by a Member, Delegate, Resident Commissioner, officer, or employee of the House of any rule of the House or of any law applicable to the performance of official duties or the discharge of official responsibil- ities that may require referral to the appropriate Federal or State authori- ties under clause 3(a)(3) of rule XI. Office of the Historian 7. There is established an Office of the Historian of the House of Rep- resentatives. The Speaker shall ap- point and set the annual rate of pay for employees of the Office of the Histo"
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "privileged",
+          "excerpt": "as a question of the privileges of the House, or offered from the floor by the Major- ity Leader or the Minority Leader as a question of the privileges of the House, or offered as privileged under clause 1, section 7, article I of the Constitution, shall have precedence of all other ques- tions except motions to adjourn. A res- olution offered from the floor by a Member, Delegate, or Resident Com- missioner other than the Majority Leader or the Minority Leader as a question of the privileges of the House shall have precedence of all o"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "discharge",
+          "excerpt": "opriations and amendments to general appropria- tions bills .......................................................................... 11 XVII. Reference to committees; motions to discharge; reports of committees; and hearings available ........................... 12 XVIII. Business continued from session to session ...................... 13 XIX. Debate .................................................................................. 14 XX. Questions of order ............................................................... 15 XXI. Se"
+        },
+        {
+          "pdf_page": 7,
+          "search_term": "discharge",
+          "excerpt": " I will bear true faith and alle- giance to the same; that I take this obligation freely, without any mental reservation or purpose of evasion; and that I will well and faithfully discharge the duties of the office on which I am about to enter: So help me God.’’ (5 U.S.C. 3331.) RULE IV COMMENCEMENT OF DAILY SESSIONS 1. (a) 2 The Presiding Officer having taken the chair, following the prayer by the Chaplain, and after the Presiding Officer, or a Senator designated by the Presiding Officer, leads the Senate from the dais in reciting t"
+        },
+        {
+          "pdf_page": 16,
+          "search_term": "discharge",
+          "excerpt": "at this provision shall not apply to appro- priations in continuation of appropriations for public works on which work has commenced. RULE XVII REFERENCE TO COMMITTEES; MOTIONS TO DISCHARGE; REPORTS OF COMMITTEES; AND HEARINGS AVAILABLE 1. Except as provided in paragraph 3, in any case in which a con- troversy arises as to the jurisdiction of any committee with respect to any proposed legislation, the question of jurisdiction shall be de- cided by the presiding officer, without debate, in favor of the com- mittee which has jurisdicti"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-005",
+      "operational_stage": "Floor consideration",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "debate",
+          "excerpt": "s 25 XIII.— Calendars and Committee Reports 26 XIV.— Order and Priority of Business 29 XV.— Business in Order on Special Days 29 XVI.— Motions and Amendments 31 XVII.— Decorum and Debate 31 XVIII.— The Committee of the Whole House on the state of the Union 32 XIX.— Motions Following the Amendment Stage XX.— Voting and Quorum Calls 34 XXI.— Restrictions on Certain Bills 36 XXII.— House and Senate Relations 38 XXIII.— Code of Official Conduct 40 XXIV.— Limitations on Use of Official Funds 42 XXV.— Limitations on Outside Earned Incom"
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "debate",
+          "excerpt": "t shall not be subject to a motion to reconsider. If such a vote is decided in the negative, then one motion that the Journal be read shall be privileged, shall be decided without debate, and shall not be subject to a motion to re- consider. Preservation of order 2. The Speaker shall preserve order and decorum and, in case of disturb- ance or disorderly conduct in the gal- leries or in the lobby, may cause the same to be cleared. Control of Capitol facilities 3. Except as otherwise provided by rule or law, the Speaker shall have g"
+        },
+        {
+          "pdf_page": 6,
+          "search_term": "consideration",
+          "excerpt": "lected officers and minority employees nominated as elected offi- cers of the House. (6) The Parliamentarian. (7) Staff of committees when busi- ness from their committee is under consideration, and staff of the respec- tive party leaderships when so as- signed with the approval of the Speaker. (8) Not more than one person from the staff of a Member, Delegate, or Resident Commissioner when that Member, Delegate, or Resident Com- missioner has an amendment under consideration (subject to clause 5). (9) The Architect of the Capitol. (10) T"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "consideration",
+          "excerpt": ".................. 7 XI. Papers—withdrawal, printing, reading of, and reference 7 XII. Voting procedure ................................................................. 8 XIII. Reconsideration ................................................................... 8 XIV. Bills, joint resolutions, resolutions, and preambles there- to ....................................................................................... 9 XV. Amendments and motions .................................................. 10 XVI. Appropriations and amendments to ge"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "consideration",
+          "excerpt": ".......... 72 Public disclosure of notice of intent to object to a meas- ure or matter. 72 Permitting the waiving of the reading of an amendment 74 To provide for expedited Senate consideration of certain nominations subject to advice and consent. 74 Select Committee on Ethics ................................................ 78 Select Committee on Ethics—additional responsibility ... 84 Select Committee on Intelligence ....................................... 84 Homeland Security and intelligence oversight ................. 95 Reorganizat"
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "debate",
+          "excerpt": "r as to the presence of a quorum, the Presiding Officer shall forthwith direct the Secretary to call the roll and shall announce the result, and these proceedings shall be without debate. 4. Whenever upon such roll call it shall be ascertained that a quorum is not present, a majority of the Senators present may di- rect the Sergeant at Arms to request, and, when necessary, to com- pel the attendance of the absent Senators, which order shall be de- termined without debate; and pending its execution, and until a quorum shall be pres"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-006",
+      "operational_stage": "Bicameral passage",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "senate",
+          "excerpt": "of the Whole House on the state of the Union 32 XIX.— Motions Following the Amendment Stage XX.— Voting and Quorum Calls 34 XXI.— Restrictions on Certain Bills 36 XXII.— House and Senate Relations 38 XXIII.— Code of Official Conduct 40 XXIV.— Limitations on Use of Official Funds 42 XXV.— Limitations on Outside Earned Income and Acceptance of Gifts 43 XXVI.— Financial Disclosure 47 XXVII.— Disclosure by Members and Staff of Employment Negotiations 47 XXVIII.— [Reserved] 48 XXIX.— General Provisions 48 34 "
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "senate",
+          "excerpt": " the passage of all bills and joint resolutions. (2) The Clerk shall examine all bills, amendments, and joint resolutions after passage by the House and, in co- operation with the Senate, examine all bills and joint resolutions that have passed both Houses to see that they are correctly enrolled and forthwith present those bills and joint resolu- tions that originated in the House to the President in person after their sig- nature by the Speaker and the Presi- dent of the Senate, and report to the House the fact and date of their "
+        },
+        {
+          "pdf_page": 6,
+          "search_term": "senate",
+          "excerpt": "ct to clause 5). (9) The Architect of the Capitol. (10) The Librarian of Congress and the assistant in charge of the Law Li- brary. (11) The Secretary and Sergeant-at- Arms of the Senate. (12) Heads of departments. (13) Foreign ministers. (14) Governors of States. (15) Former Members, Delegates, and Resident Commissioners; former Parliamentarians of the House; and former elected officers and minority employees nominated as elected offi- cers of the House (subject to clause 4). (16) One attorney to accompany a Member, Delegate, or "
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "amendments",
+          "excerpt": "............... 8 XIV. Bills, joint resolutions, resolutions, and preambles there- to ....................................................................................... 9 XV. Amendments and motions .................................................. 10 XVI. Appropriations and amendments to general appropria- tions bills .......................................................................... 11 XVII. Reference to committees; motions to discharge; reports of committees; and hearings available ........................... 12 XVIII."
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "amendments",
+          "excerpt": "Senate shall be briefly and accurately stated on the Journal. Messages of the President in full; titles of bills and resolutions, and such parts as shall be affected by pro- posed amendments; every vote, and a brief statement of the con- tents of each petition, memorial, or paper presented to the Senate, shall be entered. (d) The legislative, the executive, the confidential legislative pro- ceedings, and the proceedings when sitting as a Court of Impeach- ment, shall each be recorded in a separate book. 2. During a session of the Sena"
+        },
+        {
+          "pdf_page": 9,
+          "search_term": "house of representatives",
+          "excerpt": "esident, reports and communications from the heads of Departments, and other communications addressed to the Senate, and such bills, joint resolutions, and other messages from the House of Representatives as may remain upon his table from any previous day’s session undisposed of. The Presiding Officer on demand of any Senator shall then call for, in the following order: The presentation of petitions and memorials. Reports of committees. The introduction of bills and joint resolutions. The submission of other resolutions. All of which shall be recei"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-007",
+      "operational_stage": "Conference",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "conference",
+          "excerpt": "the House described in clause 1(k)(1) of rule X on vouchers approved and signed solely by the Speaker. Committee appointment 11. The Speaker shall appoint all se- lect, joint, and conference committees ordered by the House. At any time after an original appointment, the Speaker may remove Members, Dele- gates, or the Resident Commissioner from, or appoint additional Members, Delegates, or the Resident Commis- sioner to, a select or conference com- mittee. In appointing Members, Dele- gates, or the Resident Commissioner to conference c"
+        },
+        {
+          "pdf_page": 6,
+          "search_term": "conference",
+          "excerpt": "the same powers and privileges as the other members of the committee. (b) The Delegates and the Resident Commissioner may be appointed to any select committee, joint committee, or conference committee. RULE IV THE HALL OF THE HOUSE Use and admittance 1. The Hall of the House shall be used only for the legislative business of the House and for caucus and conference meetings of its Members, except when the House agrees to take part in any ceremonies to be observed therein. 2. (a) Only the following persons shall be admitted to the Hall "
+        },
+        {
+          "pdf_page": 9,
+          "search_term": "conference",
+          "excerpt": "l commodity agreements (other than those in- volving sugar), including all agree- ments for cooperation in the export of nuclear technology and nuclear hardware. (7) International conferences and congresses. (8) International education. (9) Intervention abroad and dec- larations of war. (10) Diplomatic service. (11) Measures to foster commer- cial intercourse with foreign na- tions and to safeguard American business interests abroad. VerDate dec 05 2003 15:16 Jan 06, 2025 Jkt 000000 PO 00000 Frm 00007 Fmt 7511 Sfmt 7511 F:\\JSMITH\\PUBL"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 4,
+          "search_term": "conference",
+          "excerpt": "ittee procedure .......................................................... 31 XXVII. Committee staff ................................................................... 39 XXVIII. Conference committees; reports; open meetings ............... 39 XXIX. Executive sessions ............................................................... 42 XXX. Executive session—proceedings on treaties ...................... 43 XXXI. Executive session—proceedings on nominations .............. 43 XXXII. The President furnished with copies of records of exec"
+        },
+        {
+          "pdf_page": 27,
+          "search_term": "conference",
+          "excerpt": "f the American National Red Cross and the International Committee of the Red Cross. 7. International aspects of nuclear energy, including nuclear transfer policy. 8. International conferences and congresses. 9. International law as it relates to foreign policy. 10. International Monetary Fund and other international or- ganizations established primarily for international monetary purposes (except that, at the request of the Committee on Banking, Housing, and Urban Affairs, any proposed legislation relating to such subjects reported by"
+        },
+        {
+          "pdf_page": 38,
+          "search_term": "conference",
+          "excerpt": "fective Dec. 13, 2007. (e)(1) 31 Each committee shall prepare and keep a complete tran- script or electronic recording adequate to fully record the pro- ceeding of each meeting or conference whether or not such meeting or any part thereof is closed under this paragraph, unless a major- ity of its members vote to forgo such a record. (2)(A) 32 Except with respect to meetings closed in accordance with this rule, each committee and subcommittee shall make pub- licly available through the Internet a video recording, audio record- ing, or "
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-008",
+      "operational_stage": "Enrollment and presentment",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "enrolled",
+          "excerpt": "4. The Speaker shall sign all acts and joint resolutions passed by the two Houses and all writs, warrants, and subpoenas of, or issued by order of, the House. The Speaker may sign enrolled bills and joint resolutions whether or not the House is in session. Questions of order 5. The Speaker shall decide all ques- tions of order, subject to appeal by a Member, Delegate, or Resident Com- missioner. On such an appeal a Mem- ber, Delegate, or Resident Commis- sioner may not speak more than once without permission of the House. Form of a "
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "enrolled",
+          "excerpt": "t resolutions after passage by the House and, in co- operation with the Senate, examine all bills and joint resolutions that have passed both Houses to see that they are correctly enrolled and forthwith present those bills and joint resolu- tions that originated in the House to the President in person after their sig- nature by the Speaker and the Presi- dent of the Senate, and report to the House the fact and date of their pre- sentment. (e) The Clerk shall cause the cal- endars of the House to be distributed each legislative day. "
+        },
+        {
+          "pdf_page": 6,
+          "search_term": "president",
+          "excerpt": "egates, Delegates-elect, the Resident Commissioner, and the Resident Commissioner-elect. (2) Contestants in election cases during the pendency of their cases on the floor. (3) The President and Vice Presi- dent of the United States and their private secretaries. (4) Justices of the Supreme Court. (5) Elected officers and minority employees nominated as elected offi- cers of the House. (6) The Parliamentarian. (7) Staff of committees when busi- ness from their committee is under consideration, and staff of the respec- tive party leade"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 4,
+          "search_term": "president",
+          "excerpt": "....................... 42 XXX. Executive session—proceedings on treaties ...................... 43 XXXI. Executive session—proceedings on nominations .............. 43 XXXII. The President furnished with copies of records of execu- tive sessions ...................................................................... 45 XXXIII. Senate Chamber—Senate wing of the Capitol .................. 45 XXXIV. Public financial disclosure .................................................. 45 XXXV. Gifts ............................................."
+        },
+        {
+          "pdf_page": 5,
+          "search_term": "enrolled",
+          "excerpt": ". 3. The President pro tempore shall have the right to name in open Senate or, if absent, in writing, a Senator to perform the du- ties of the Chair, including the signing of duly enrolled bills and joint resolutions but such substitution shall not extend beyond an adjournment, except by unanimous consent; and the Senator so named shall have the right to name in open session, or, if absent, in writing, a Senator to perform the duties of the Chair, but not to extend beyond an adjournment, except by unanimous consent. RULE II PRESENTA"
+        },
+        {
+          "pdf_page": 6,
+          "search_term": "president",
+          "excerpt": " forms if they see fit. THE RECOMMENDED FORMS FOR CERTIFICATES OF ELEC- TION AND CERTIFICATE OF APPOINTMENT ARE AS FOL- LOWS:1 ‘‘CERTIFICATE OF ELECTION FOR SIX-YEAR TERM ‘‘To the President of the Senate of the United States: ‘‘This is to certify that on the day of —, 20—, A—— B—— was duly chosen by the qualified electors of the State of —— a Senator from said State to represent said State in the Senate of the United States for the term of six years, beginning on the 3d day of Janu- ary, 20—. ‘‘Witness: His excellency our governor ——"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-009",
+      "operational_stage": "Signature",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "signature",
+          "excerpt": "he Hall of the House, the corridors and passages in the part of the Capitol assigned to the use of the House, and the disposal of unappropriated rooms in that part of the Capitol. Signature of documents 4. The Speaker shall sign all acts and joint resolutions passed by the two Houses and all writs, warrants, and subpoenas of, or issued by order of, the House. The Speaker may sign enrolled bills and joint resolutions whether or not the House is in session. Questions of order 5. The Speaker shall decide all ques- tions of order, subjec"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "signature",
+          "excerpt": "The Clerk shall provide for the temporary absence or disability of the Clerk by designating an official in the Office of the Clerk to sign all papers that may require the official signature of the Clerk and to perform all other official acts that the Clerk may be re- quired to perform under the rules and practices of the House, except such of- ficial acts as are provided for by stat- ute. Official acts performed by the des- ignated official shall be under the name of the Clerk. The designation shall be in writing and shall be laid be"
+        },
+        {
+          "pdf_page": 30,
+          "search_term": "enrolled",
+          "excerpt": "dget, on the matters required to be re- ported by such committee under ti- tles III and IV of the Congressional Budget Act of 1974. (3) The Committee on House Ad- ministration, on enrolled bills, on contested elections, on matters re- ferred to it concerning printing for the use of the House or the two Houses, on expenditure of the appli- cable accounts of the House described in clause 1(k)(1) of rule X, and on matters relating to preservation and availability of noncurrent records of the House under rule VII. (4) The Committee on R"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 5,
+          "search_term": "enrolled",
+          "excerpt": ". 3. The President pro tempore shall have the right to name in open Senate or, if absent, in writing, a Senator to perform the du- ties of the Chair, including the signing of duly enrolled bills and joint resolutions but such substitution shall not extend beyond an adjournment, except by unanimous consent; and the Senator so named shall have the right to name in open session, or, if absent, in writing, a Senator to perform the duties of the Chair, but not to extend beyond an adjournment, except by unanimous consent. RULE II PRESENTA"
+        },
+        {
+          "pdf_page": 13,
+          "search_term": "enrolled",
+          "excerpt": "nd all bills and joint resolu- tions which shall have passed both Houses shall be examined under the supervision of the Secretary of the Senate, to see that the same are correctly enrolled, and, when signed by the Speaker of the House and the President of the Senate, the Secretary of the Senate shall forthwith present the same, when they shall have originated in the Senate, to the President of the United States and report the fact and date of such presentation to the Senate. 6. All other resolutions shall lie over one day for consid"
+        },
+        {
+          "pdf_page": 91,
+          "search_term": "signature",
+          "excerpt": "r agency. (b) The chairman of the select committee or any member thereof may administer oaths to witnesses. (c) Subpoenas authorized by the select committee may be issued over the signature of the chairman, the vice chairman or any mem- ber of the select committee designated by the chairman, and may be served by any person designated by the chairman or any mem- ber signing the subpoenas. SEC. 6. No employee of the select committee or any person en- gaged by contract or otherwise to perform services for or at the re- "
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-010",
+      "operational_stage": "Veto",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 18,
+          "search_term": "objections",
+          "excerpt": "sed by the disclosure is of such grav- ity that it outweighs any public inter- est in the disclosure. (C) If the President, personally in writing, notifies the select committee of objections to the disclosure of infor- mation as provided in subdivision (B), the select committee may, by majority vote, refer the question of the disclo- sure of such information, with a rec- ommendation thereon, to the House. The select committee may not publicly disclose such information without leave of the House. (D) Whenever the select committee votes"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 93,
+          "search_term": "objections",
+          "excerpt": "89 (3) If the President, personally, in writing, notifies the Majority Leader and Minority Leader of the Senate and the select Com- mittee of his objections to the disclosure of such information as pro- vided in paragraph (2), the Majority Leader and Minority Leader jointly or the select Committee, by majority vote, may refer the question of the disclosure of such information to the Senate for con- sideration. (4) Whenever the select committee votes to refer the question of disclosure of any informati"
+        },
+        {
+          "pdf_page": 104,
+          "search_term": "objections",
+          "excerpt": " paragraph (3) to read as follows: ‘‘(3) If the President, personally, in writing, notifies the Majority Leader and Minority Leader of the Senate and the se- lect Committee of his objections to the disclosure of such infor- mation as provided in paragraph (2), the Majority Leader and Minority Leader jointly or the select Committee, by majority vote, may refer the question of the disclosure of such informa- tion to the Senatefor consideration.’’. TITLE III—COMMITTEE STATUS SEC. 301. Committee Status. (a) HOMELAND SECURITY.—The Committe"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-011",
+      "operational_stage": "Veto override",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 22,
+          "search_term": "two-thirds",
+          "excerpt": "ppropriate in the circumstances. (3) The committee may report to the appropriate Federal or State au- thorities, either with the approval of the House or by an affirmative vote of two-thirds of the members of the committee, any substantial evidence of a violation by a Member, Delegate, Resident Commissioner, officer, or employee of the House, of a law ap- plicable to the performance of the duties or the discharge of the respon- sibilities of such individual that may have been disclosed in a committee investigation. (4) The committee m"
+        },
+        {
+          "pdf_page": 30,
+          "search_term": "two-thirds",
+          "excerpt": "s on a rule, joint rule, or the order of business may not be called up for consideration on the same day it is pre- sented to the House except— (1) when so determined by a vote of two-thirds of the Members voting, a quorum being present; (2) in the case of a resolution pro- posing only to waive a requirement of clause 4 or of clause 8 of rule XXII concerning the availability of re- ports; (3) when the proposed text of such a report has been made available to Members, Delegates, and the Resi- dent Commissioner prior to the con- vening "
+        },
+        {
+          "pdf_page": 31,
+          "search_term": "two-thirds",
+          "excerpt": "ri- ority of business shall be decided by a majority without debate. RULE XV BUSINESS IN ORDER ON SPECIAL DAYS Suspensions 1. (a) A rule may not be suspended ex- cept by a vote of two-thirds of the Members voting, a quorum being present. The Speaker may not enter- tain a motion that the House suspend the rules except on Mondays, Tuesdays, and Wednesdays. (b) Pending a motion that the House suspend the rules, the Speaker may en- tertain one motion that the House ad- journ but may not entertain any other motion until the vote is taken o"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 11,
+          "search_term": "two-thirds",
+          "excerpt": "to the President of the United States all resolutions and other com- munications which may be directed to him by the Senate. RULE X SPECIAL ORDERS 1. Any subject may, by a vote of two-thirds of the Senators present, be made a special order of business for consideration and when the time so fixed for its consideration arrives the Presiding Officer shall lay it before the Senate, unless there be unfinished business in which case it takes its place on the Calendar of Special Orders in the order of time at which it was made special, to be"
+        },
+        {
+          "pdf_page": 20,
+          "search_term": "two-thirds",
+          "excerpt": "he affirmative by three-fifths of the Senators duly chosen and sworn—except on a measure or motion to amend the Senate rules, in which case the necessary affirmative vote shall be two-thirds of the Senators present and voting—then said measure, motion, or other matter pending before the Senate, or the unfinished business, shall be the unfinished business to the exclusion of all other business until dis- posed of. Thereafter no Senator shall be entitled to speak in all more than one hour on the measure, motion, or other matter pending "
+        },
+        {
+          "pdf_page": 47,
+          "search_term": "two-thirds",
+          "excerpt": " form of reservations, declara- tions, statements, or understandings. (d) On the final question to advise and consent to the ratification in the form agreed to, the concurrence of two-thirds of the Senators present shall be necessary to determine it in the affirmative; but all other motions and questions upon a treaty shall be decided by a majority vote, except a motion to postpone indefinitely, which shall be decided by a vote of two-thirds. 2. Treaties transmitted by the President to the Senate for ratifi- cation shall be resumed at"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-012",
+      "operational_stage": "Presidential inaction",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "adjournment",
+          "excerpt": " notified of an imminent threat to its safety, the chair of the Committee of the Whole may declare an emergency recess sub- ject to the call of the Chair. (c) During any recess or adjournment of not more than three days, if the Speaker is notified by the Sergeant-at- Arms of an imminent impairment of the place of reconvening at the time previously appointed, then the Speaker may, in consultation with the Minority Leader— VerDate dec 05 2003 15:16 Jan 06, 2025 Jkt 000000 PO 00000 Frm 00001 Fmt 7511 Sfmt 7511 F:\\JSMITH\\PUBLICATIONS\\PAMPH"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "adjournment",
+          "excerpt": "the House in a place at the seat of govern- ment other than the Hall of the House if, in the opinion of the Speaker, the public interest shall warrant it. (e) During any recess or adjournment of not more than three days, if in the opinion of the Speaker the public in- terest so warrants, then the Speaker, after consultation with the Minority Leader, may reconvene the House at a time other than that previously ap- pointed, within the limits of clause 4, section 5, article I of the Constitution, and notify Members, Delegates, and the Res"
+        },
+        {
+          "pdf_page": 19,
+          "search_term": "adjournment",
+          "excerpt": "re than one committee may be filed jointly, provided that each of the committees complies independently with all re- quirements for approval and filing of the report. (4) After an adjournment sine die of the last regular session of a Congress, an investigative or oversight report may be filed with the Clerk at any time, provided that a member who gives timely notice of intention to file supplemental, minority, additional, or dissenting views shall be entitled to not less than seven calendar days in which to submit such views for inclu-"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 4,
+          "search_term": "adjournment",
+          "excerpt": "ly directed spending and related items ...... 67 SELECT STANDING ORDERS Senate procedure for the 117th Congress ......................... 71 Emergency authority relating to Senate adjournments and recesses. 72 Votes shall be cast from assigned desk ............................. 72 Reading of conference reports ............................................ 72 Public disclosure of notice of intent to object to a meas- ure or matter. 72 Permitting the waiving of the reading of an amendment 74 To provide for expedited Senate consideration o"
+        },
+        {
+          "pdf_page": 5,
+          "search_term": "adjournment",
+          "excerpt": "nt, in writing, a Senator to perform the du- ties of the Chair, including the signing of duly enrolled bills and joint resolutions but such substitution shall not extend beyond an adjournment, except by unanimous consent; and the Senator so named shall have the right to name in open session, or, if absent, in writing, a Senator to perform the duties of the Chair, but not to extend beyond an adjournment, except by unanimous consent. RULE II PRESENTATION OF CREDENTIALS AND QUESTIONS OF PRIVILEGE 1. The presentation of the credentials of "
+        },
+        {
+          "pdf_page": 19,
+          "search_term": "adjournment",
+          "excerpt": "ble. To postpone indefinitely. To postpone to a day certain. To commit. To amend. Which several motions shall have precedence as they stand ar- ranged; and the motions relating to adjournment, to take a recess, to proceed to the consideration of executive business, to lay on the table, shall be decided without debate. 2.5 Notwithstanding the provisions of rule II or rule IV or any other rule of the Senate, at any time a motion signed by sixteen Senators, to bring to a close the debate upon any measure, motion, other matter pending befo"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-013",
+      "operational_stage": "Appropriations",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 5,
+          "search_term": "appropriation",
+          "excerpt": "sponsibilities under this clause; (4) simultaneously submit to the Speaker, the Majority Leader, the Minority Leader, and the chair and ranking minority member of the Committee on Appropriations and the Committee on House Administra- tion a report of each audit conducted under this clause; and (5) report to the Committee on Eth- ics information involving possible violations by a Member, Delegate, Resident Commissioner, officer, or employee of the House of any rule of the House or of any law applicable to the performance of official dutie"
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "appropriation",
+          "excerpt": " ag- ricultural engineering. (18) Rural electrification. (19) Rural development. (20) Water conservation related to activities of the Department of Ag- riculture. (b) Committee on Appropriations. (1) Appropriation of the revenue for the support of the Government. (2) Rescissions of appropriations contained in appropriation Acts. (3) Transfers of unexpended bal- ances. VerDate dec 05 2003 15:16 Jan 06, 2025 Jkt 000000 PO 00000 Frm 00006 Fmt 7511 Sfmt 7511 F:\\JSMITH\\PUBLICATIONS\\PAMPHLET\\119TH\\20250106PAMPHLET_V1 JASON 6 "
+        },
+        {
+          "pdf_page": 9,
+          "search_term": "budget",
+          "excerpt": " X, clause 1 Rule X, clause 1 (4) Bills and joint resolutions re- ported by other committees that provide new entitlement authority as defined in section 3(9) of the Congressional Budget Act of 1974 and referred to the committee under clause 4(a)(2). (5) Bills and joint resolutions that provide new budget authority, limitation on the use of funds, or other authority relating to new di- rect loan obligations and new loan guarantee commitments ref- erencing section 504(b) of the Con- gressional Budget Act of 1974. (c) Committee on A"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "appropriation",
+          "excerpt": " to ....................................................................................... 9 XV. Amendments and motions .................................................. 10 XVI. Appropriations and amendments to general appropria- tions bills .......................................................................... 11 XVII. Reference to committees; motions to discharge; reports of committees; and hearings available ........................... 12 XVIII. Business continued from session to session ...................... 13 XIX. Debate ..."
+        },
+        {
+          "pdf_page": 15,
+          "search_term": "appropriation",
+          "excerpt": "ther than a technical, clerical, or conforming amend- ment) which contains any significant matter not within the juris- diction of the committee proposing such amendment. RULE XVI APPROPRIATIONS AND AMENDMENTS TO GENERAL APPROPRIATIONS BILLS 1. On a point of order made by any Senator, no amendments shall be received to any general appropriation bill the effect of which will be to increase an appropriation already contained in the bill, or to add a new item of appropriation, unless it be made to carry out the provisions of some existing l"
+        },
+        {
+          "pdf_page": 16,
+          "search_term": "appropriation",
+          "excerpt": "eaty stipulation, which shall be cited on the face of the amendment. 6. When a point of order is made against any restriction on the expenditure of funds appropriated in a general appropriation bill on the ground that the restriction violates this rule, the rule shall be construed strictly and, in case of doubt, in favor of the point of order. 7. Every report on general appropriation bills filed by the Com- mittee on Appropriations shall identify with particularity each rec- ommended amendment which proposes an item of appropriation whic"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-014",
+      "operational_stage": "Implementation",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "executive",
+          "excerpt": "the testing of a Member, Delegate, Resi- dent Commissioner, officer, or em- ployee of the House, and otherwise shall be comparable in scope to the sys- tem for drug testing in the executive branch pursuant to Executive Order 12564 (Sept. 15, 1986). The expenses of the system may be paid from applica- ble accounts of the House for official expenses. Designation of travel 10. The Speaker may designate a Member, Delegate, Resident Commis- sioner, officer, or employee of the House to travel on the business of the House within or without "
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "executive",
+          "excerpt": "Delegates, and the Resident Commissioner, together with an accurate and complete index, as soon as possible after the close of a session; and (4) send a copy of the Journal to the executive of and to each branch of the legislature of every State as may be requested by such State offi- cials. (d)(1) The Clerk shall attest and affix the seal of the House to all writs, war- rants, and subpoenas issued by order of the House and certify the passage of all bills and joint resolutions. (2) The Clerk shall examine all bills, amendments, and "
+        },
+        {
+          "pdf_page": 5,
+          "search_term": "law",
+          "excerpt": " Committee on Eth- ics information involving possible violations by a Member, Delegate, Resident Commissioner, officer, or employee of the House of any rule of the House or of any law applicable to the performance of official duties or the discharge of official responsibil- ities that may require referral to the appropriate Federal or State authori- ties under clause 3(a)(3) of rule XI. Office of the Historian 7. There is established an Office of the Historian of the House of Rep- resentatives. The Speaker shall ap- point and s"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 4,
+          "search_term": "executive",
+          "excerpt": "... 31 XXVII. Committee staff ................................................................... 39 XXVIII. Conference committees; reports; open meetings ............... 39 XXIX. Executive sessions ............................................................... 42 XXX. Executive session—proceedings on treaties ...................... 43 XXXI. Executive session—proceedings on nominations .............. 43 XXXII. The President furnished with copies of records of execu- tive sessions ....................................................."
+        },
+        {
+          "pdf_page": 7,
+          "search_term": "law",
+          "excerpt": "F APPOINTMENT ‘‘To the President of the Senate of the United States: ‘‘This is to certify that, pursuant to the power vested in me by the Constitution of the United States and the laws of the State of ——, I, A—— B——, the governor of said State, do hereby appoint C—— D—— a Senator from said State to represent said State in the Senate of the United States until the vacancy therein caused by the —— of E—— F——, is filled by election as provided by law. ‘‘Witness: His excellency our governor ——, and our seal hereto affixed at —— thi"
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "executive",
+          "excerpt": "pro- posed amendments; every vote, and a brief statement of the con- tents of each petition, memorial, or paper presented to the Senate, shall be entered. (d) The legislative, the executive, the confidential legislative pro- ceedings, and the proceedings when sitting as a Court of Impeach- ment, shall each be recorded in a separate book. 2. During a session of the Senate when that body is in contin- uous session, the Presiding Officer shall temporarily suspend the business of the Senate at noon each day for the purpose of having the "
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-015",
+      "operational_stage": "Oversight",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 5,
+          "search_term": "oversight",
+          "excerpt": "- cer shall have operational and finan- cial responsibility for functions as as- signed by the Committee on House Ad- ministration and shall be subject to the policy direction and oversight of the Committee on House Administra- tion. (b) In addition to any other reports required by the Committee on House Administration, the Chief Administra- tive Officer shall report to the Com- mittee on House Administration not later than 45 days following the close of each semiannual period ending on June 30 or December 31 on the financial and ope"
+        },
+        {
+          "pdf_page": 6,
+          "search_term": "oversight",
+          "excerpt": " an Office of the Whistleblower Ombuds. The Speak- er, in consultation with the chairs and ranking minority members of the Com- mittee on House Administration and the Committee on Oversight and Gov- ernment Reform, shall appoint a Direc- tor of the Office. (b) Subject to the policy direction and oversight of the Committee on House Administration, and in consulta- tion with any other committee (at the request of the chair or ranking minor- ity member of such other committee), the Office of the Whistleblower Ombuds shall— (1) promulgat"
+        },
+        {
+          "pdf_page": 7,
+          "search_term": "oversight",
+          "excerpt": "ent Commissioner as described in paragraph (b)), including— (1) with respect to a committee, an official, permanent record of the committee (including any record of a legislative, oversight, or other activ- ity of such committee or a sub- committee thereof); and (2) with respect to an officer of the House elected under rule II, an offi- cial, permanent record made or ac- VerDate dec 05 2003 15:16 Jan 06, 2025 Jkt 000000 PO 00000 Frm 00005 Fmt 7511 Sfmt 7511 F:\\JSMITH\\PUBLICATIONS\\PAMPHLET\\119TH\\20250106PAMPHLET_V1 JASON 5 "
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 4,
+          "search_term": "oversight",
+          "excerpt": "..... 78 Select Committee on Ethics—additional responsibility ... 84 Select Committee on Intelligence ....................................... 84 Homeland Security and intelligence oversight ................. 95 Reorganization of the committee system ........................... 101 Special Committee on Aging ........................................... 101 Committee on Indian Affairs .......................................... 102 Committee assignments; chairmanships ....................... 103 Scheduling of committee meetings ........."
+        },
+        {
+          "pdf_page": 31,
+          "search_term": "oversight",
+          "excerpt": "17 develop, implement, and update as necessary a strat- egy planning process and a strategic plan for the functional and technical infrastructure support of the Senate and provide oversight over plans developed by Senate officers and others in accordance with the strategic planning process. (o)(1) 18 Committee on Small Business and Entrepreneur- ship, to which committee shall be referred all proposed legislation, messages, petitions, memorials, and other matters relating to the Small Business Administration. (2) Any proposed legislat"
+        },
+        {
+          "pdf_page": 35,
+          "search_term": "investigation",
+          "excerpt": "ents, to take such testimony and to make such expenditures out of the contingent fund of the Senate as may be authorized by resolutions of the Senate. Each such committee may make investigations into any matter within its jurisdiction, may report such hearings as may be had by it, and may employ stenographic assistance at a cost not exceeding the amount prescribed by the Committee on Rules and Administra- tion.28 The expenses of the committee shall be paid from the con- tingent fund of the Senate upon vouchers approved by the chair- man."
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-016",
+      "operational_stage": "Judicial review",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 6,
+          "search_term": "court",
+          "excerpt": "ction cases during the pendency of their cases on the floor. (3) The President and Vice Presi- dent of the United States and their private secretaries. (4) Justices of the Supreme Court. (5) Elected officers and minority employees nominated as elected offi- cers of the House. (6) The Parliamentarian. (7) Staff of committees when busi- ness from their committee is under consideration, and staff of the respec- tive party leaderships when so as- signed with the approval of the Speaker. (8) Not more than one person from the staff of "
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "judicial",
+          "excerpt": "ing proper receipt therefor. RULE VIII RESPONSE TO SUBPOENAS 1. (a) When a Member, Delegate, Resi- dent Commissioner, officer, or em- ployee of the House is properly served with a judicial subpoena or order, such Member, Delegate, Resident Commis- sioner, officer, or employee shall com- ply, consistently with the privileges and rights of the House, with the judi- cial subpoena or order as hereinafter provided, unless otherwise determined under this rule. (b) For purposes of this rule, ‘‘judi- cial subpoena or order’’ means a judi- c"
+        },
+        {
+          "pdf_page": 10,
+          "search_term": "judicial",
+          "excerpt": ", retirement, and other benefits of the Members, Delegates, the Resident Commis- sioner, officers, and employees of Congress. (l) Committee on the Judiciary. (1) The judiciary and judicial pro- ceedings, civil and criminal. (2) Administrative practice and procedure. (3) Apportionment of Representa- tives. (4) Bankruptcy, mutiny, espio- nage, and counterfeiting. (5) Civil liberties. (6) Constitutional amendments. (7) Criminal law enforcement and criminalization. (8) Federal courts and judges, and local courts in the Territories and p"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 8,
+          "search_term": "court",
+          "excerpt": "memorial, or paper presented to the Senate, shall be entered. (d) The legislative, the executive, the confidential legislative pro- ceedings, and the proceedings when sitting as a Court of Impeach- ment, shall each be recorded in a separate book. 2. During a session of the Senate when that body is in contin- uous session, the Presiding Officer shall temporarily suspend the business of the Senate at noon each day for the purpose of having the customary daily prayer by the Chaplain. RULE V SUSPENSION AND AMENDMENT OF THE RULES 1. N"
+        },
+        {
+          "pdf_page": 14,
+          "search_term": "court",
+          "excerpt": "a private bill, except a bill for a pension, is under consideration, it shall be in order to move the adoption of a resolu- tion to refer the bill to the Chief Commissioner of the Court of Claims for a report in conformity with section 2509 of Title 28, United States Code. 10. No private bill or resolution (including so-called omnibus claims or pension bills), and no amendment to any bill or resolu- tion, authorizing or directing (1) the payment of money for property damages, personal injuries, or death, for which a claim may be "
+        },
+        {
+          "pdf_page": 21,
+          "search_term": "court",
+          "excerpt": "ates and his private secretary. The President elect and Vice President elect of the United States. Ex-Presidents and ex-Vice Presidents of the United States. Judges of the Supreme Court. Ex-Senators and Senators elect, except as provided in para- graph 2.8 The officers and employees of the Senate in the discharge of their official duties. Ex-Secretaries and ex-Sergeants at Arms of the Senate, ex- cept as provided in paragraph 2.9 Members of the House of Representatives and Members elect. Ex-Speakers of the House of Representative"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-017",
+      "operational_stage": "Nonstatutory action",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "resolution",
+          "excerpt": "Capitol assigned to the use of the House, and the disposal of unappropriated rooms in that part of the Capitol. Signature of documents 4. The Speaker shall sign all acts and joint resolutions passed by the two Houses and all writs, warrants, and subpoenas of, or issued by order of, the House. The Speaker may sign enrolled bills and joint resolutions whether or not the House is in session. Questions of order 5. The Speaker shall decide all ques- tions of order, subject to appeal by a Member, Delegate, or Resident Com- missioner. On suc"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "resolution",
+          "excerpt": "to be delivered to each Member, Delegate, and the Resi- dent Commissioner a list of the reports that any officer or Department is re- quired to make to Congress, citing the law or resolution in which the require- ment may be contained and placing under the name of each officer the list of reports required to be made by such officer. (c) The Clerk shall— (1) note all questions of order, with the decisions thereon, the record of which shall be appended to the Jour- nal of each session; (2) enter on the Journal the hour at which the Hous"
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "resolution",
+          "excerpt": "cond, those affecting the rights, reputation, and conduct of Members, Delegates, or the Resident Commis- sioner, individually, in their represent- ative capacity only. 2. (a)(1) A resolution reported as a question of the privileges of the House, or offered from the floor by the Major- ity Leader or the Minority Leader as a question of the privileges of the House, or offered as privileged under clause 1, section 7, article I of the Constitution, shall have precedence of all other ques- tions except motions to adjourn. A res- olution of"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "resolution",
+          "excerpt": " a revised edi- tion of the Standing Rules of the Senate as a Senate document. IN THE SENATE OF THE UNITED STATES Ms. Klobuchar (for herself and Mr. Blunt) submitted the following resolution; which was considered and agreed to June 14, 2022 RESOLUTION Authorizing the Committee on Rules and Administration to prepare a revised edition of the Standing Rules of the Senate as a Senate document. Resolved, SECTION 1. PRINTING THE STANDING RULES OF THE SENATE. (a) AUTHORIZATIONS.—The Committee on Rules and Administration shall prepare a revis"
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "resolution",
+          "excerpt": "e ................................................................. 8 XIII. Reconsideration ................................................................... 8 XIV. Bills, joint resolutions, resolutions, and preambles there- to ....................................................................................... 9 XV. Amendments and motions .................................................. 10 XVI. Appropriations and amendments to general appropria- tions bills ......................................................................"
+        },
+        {
+          "pdf_page": 5,
+          "search_term": "resolution",
+          "excerpt": "(1) STANDING RULES OF THE SENATE [The 1979 general revision of the rules was accomplished by the adoption of S. Res. 274 on Nov. 14, 1979, a resolution submitted by Mr. Robert C. Byrd for himself and Mr. Baker; the preparation of the proposed revision was pursuant to the adoption of S. Res. 156 on May 10, 1976, a resolution by Mr. Robert C. Byrd; the gen- eral revision of the rules set forth in S. Res. 274 was somewhat al- tered in form by the adoption of S. Res. 389 on Mar. 25, 1980, to consolid"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-018",
+      "operational_stage": "Article V proposal",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "amendment",
+          "excerpt": "d Referral of Measures and Matters 25 XIII.— Calendars and Committee Reports 26 XIV.— Order and Priority of Business 29 XV.— Business in Order on Special Days 29 XVI.— Motions and Amendments 31 XVII.— Decorum and Debate 31 XVIII.— The Committee of the Whole House on the state of the Union 32 XIX.— Motions Following the Amendment Stage XX.— Voting and Quorum Calls 34 XXI.— Restrictions on Certain Bills 36 XXII.— House and Senate Relations 38 XXIII.— Code of Official Conduct 40 XXIV.— Limitations on Use of Official Funds 42 XXV.— Limit"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "amendment",
+          "excerpt": "f the House to all writs, war- rants, and subpoenas issued by order of the House and certify the passage of all bills and joint resolutions. (2) The Clerk shall examine all bills, amendments, and joint resolutions after passage by the House and, in co- operation with the Senate, examine all bills and joint resolutions that have passed both Houses to see that they are correctly enrolled and forthwith present those bills and joint resolu- tions that originated in the House to the President in person after their sig- nature by the Speak"
+        },
+        {
+          "pdf_page": 6,
+          "search_term": "amendment",
+          "excerpt": " approval of the Speaker. (8) Not more than one person from the staff of a Member, Delegate, or Resident Commissioner when that Member, Delegate, or Resident Com- missioner has an amendment under consideration (subject to clause 5). (9) The Architect of the Capitol. (10) The Librarian of Congress and the assistant in charge of the Law Li- brary. (11) The Secretary and Sergeant-at- Arms of the Senate. (12) Heads of departments. (13) Foreign ministers. (14) Governors of States. (15) Former Members, Delegates, and Resident Commissioners"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 3,
+          "search_term": "amendment",
+          "excerpt": ".................................................................................. 3 IV. Commencement of daily sessions ....................................... 3 V. Suspension and amendment of the rules .......................... 4 VI. Quorum—absent Senators may be sent for ...................... 4 VII. Morning business ................................................................ 5 VIII. Order of business ................................................................. 6 IX. Messages ............................................."
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "amendment",
+          "excerpt": "ce reports ............................................ 72 Public disclosure of notice of intent to object to a meas- ure or matter. 72 Permitting the waiving of the reading of an amendment 74 To provide for expedited Senate consideration of certain nominations subject to advice and consent. 74 Select Committee on Ethics ................................................ 78 Select Committee on Ethics—additional responsibility ... 84 Select Committee on Intelligence ....................................... 84 Homeland Security and intell"
+        },
+        {
+          "pdf_page": 7,
+          "search_term": "constitution",
+          "excerpt": "113, 106–1, June 23, 1999. ‘‘CERTIFICATE OF APPOINTMENT ‘‘To the President of the Senate of the United States: ‘‘This is to certify that, pursuant to the power vested in me by the Constitution of the United States and the laws of the State of ——, I, A—— B——, the governor of said State, do hereby appoint C—— D—— a Senator from said State to represent said State in the Senate of the United States until the vacancy therein caused by the —— of E—— F——, is filled by election as provided by law. ‘‘Witness: His excellency our governor ——, and "
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-019",
+      "operational_stage": "Delegation",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 2,
+          "search_term": "committee",
+          "excerpt": "asting the House 5 VI.— Official Reporters and News Media Galleries 5 VII.— Records of the House 5 VIII.— Response to Subpoenas 6 IX.— Questions of Privilege 6 X.— Organization of Committees 6 XI.— Procedures of Committees and Unfinished Business 17 XII.— Receipt and Referral of Measures and Matters 25 XIII.— Calendars and Committee Reports 26 XIV.— Order and Priority of Business 29 XV.— Business in Order on Special Days 29 XVI.— Motions and Amendments 31 XVII.— Decorum and Debate 31 XVIII.— The Committee of the Whole House on the st"
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "committee",
+          "excerpt": "djourned. Ex- penses for such travel may be paid from applicable accounts of the House described in clause 1(k)(1) of rule X on vouchers approved and signed solely by the Speaker. Committee appointment 11. The Speaker shall appoint all se- lect, joint, and conference committees ordered by the House. At any time after an original appointment, the Speaker may remove Members, Dele- gates, or the Resident Commissioner from, or appoint additional Members, Delegates, or the Resident Commis- sioner to, a select or conference com- mittee. In"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "authority",
+          "excerpt": "nal district be- cause of the incapacity of the person representing such district or other rea- son. When acting as a supervisory au- thority over such staff, the Clerk shall have authority to terminate employees and, with the approval of the Com- mittee on House Administration, may appoint such staff as is required to op- erate the office until a successor is elected. (j) In addition to any other reports required by the Speaker or the Com- mittee on House Administration, the Clerk shall report to the Committee on House Administratio"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 1,
+          "search_term": "authority",
+          "excerpt": "U.S. GOVERNMENT PUBLISHING OFFICE WASHINGTON : 1 47–305 ★(Star Print) SENATE \" ! 117th Congress 2d Session Document 117–9 2022 STANDING RULES OF THE SENATE PRINTED UNDER THE AUTHORITY OF S. RES 673, 117TH CONGRESS June 14, 2022.—Ordered to be printed Available on http://www.govinfo.gov "
+        },
+        {
+          "pdf_page": 2,
+          "search_term": "committee",
+          "excerpt": "COMMITTEE ON RULES AND ADMINISTRATION AMY KLOBUCHAR, Minnesota, Chairwoman DIANNE FEINSTEIN, California CHARLES E. SCHUMER, New York MARK R. WARNER, Virginia PATRICK J. LEAHY, Vermont ANGUS S. KING, JR., Maine JEFF MERKLEY, Oregon ALEX PADILLA, California JON OSSOFF, Georgia ROY BLUNT, Missouri MITCH MCCONNELL, Kentucky RICHARD C. SHELBY, Alabama TED CRUZ, "
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "committee",
+          "excerpt": ".......... 10 XVI. Appropriations and amendments to general appropria- tions bills .......................................................................... 11 XVII. Reference to committees; motions to discharge; reports of committees; and hearings available ........................... 12 XVIII. Business continued from session to session ...................... 13 XIX. Debate .................................................................................. 14 XX. Questions of order ..................................................."
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-020",
+      "operational_stage": "Publication and effect",
+      "house_evidence_candidates": [
+        {
+          "pdf_page": 1,
+          "search_term": "publication",
+          "excerpt": "F. McCumber Clerk of the House of Representatives JANUARY 16, 2025 (Rev. 1–16–25) VerDate dec 05 2003 15:17 Jan 06, 2025 Jkt 000000 PO 00000 Frm 00001 Fmt 0204 Sfmt 0204 F:\\JSMITH\\PUBLICATIONS\\PAMPHLET\\119TH\\20250106COVER_V1 JASON "
+        },
+        {
+          "pdf_page": 3,
+          "search_term": "journal",
+          "excerpt": "1 RULES OF THE HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS RULE I THE SPEAKER Approval of the Journal 1. The Speaker shall take the Chair on every legislative day precisely at the hour to which the House last ad- journed and immediately call the House to order. Having examined and approved the Journal of the last day’s proceedings, the Speaker shall an- nounce to the House approval thereof. The Speaker’s approval of the Journal shall be deemed agr"
+        },
+        {
+          "pdf_page": 4,
+          "search_term": "journal",
+          "excerpt": " purposes of paragraphs (c), (d), and (e). District work periods 13. (a) On any legislative day occur- ring during a ‘‘district work period’’ as designated by the Speaker— (1) the Journal of the proceedings of the previous day shall be consid- ered as approved; and (2) the Chair may at any time de- clare the House adjourned to meet at a date and time, within the limits of clause 4, section 5, article I of the Constitution, to be announced by the Chair in declaring the adjournment. (b) The Speaker may appoint Mem- bers to perform th"
+        }
+      ],
+      "senate_evidence_candidates": [
+        {
+          "pdf_page": 5,
+          "search_term": "journal",
+          "excerpt": "entation of the credentials of Senators elect or of Sen- ators designate and other questions of privilege shall always be in order, except during the reading and correction of the Journal, while a question of order or a motion to adjourn is pending, or "
+        },
+        {
+          "pdf_page": 7,
+          "search_term": "journal",
+          "excerpt": " Senator designated by the Presiding Officer, leads the Senate from the dais in reciting the Pledge of Allegiance to the Flag of the United States, and a Quorum being present, the Journal of the pre- ceding day shall be read unless by nondebatable motion the read- ing shall be waived, the question being, ‘‘Shall the Journal stand approved to date?’’, and any mistake made in the entries corrected. Except as provided in subparagraph (b) the reading of the Journal shall not be suspended unless by unanimous consent; and when any motion"
+        },
+        {
+          "pdf_page": 8,
+          "search_term": "journal",
+          "excerpt": "4 (b) Whenever the Senate is proceeding under paragraph 2 of rule XXII, the reading of the Journal shall be dispensed with and shall be considered approved to date. (c) The proceedings of the Senate shall be briefly and accurately stated on the Journal. Messages of the President in full; titles of bills and resolutions, and such parts as shall be affected by pro- posed amendments; every vote, and a brief statement of the con- tents of each peti"
+        }
+      ],
+      "house_rule_text_currentness": "119TH_SOURCE_DATE_2025_NOT_RECHECKED",
+      "senate_rule_text_currentness": "117TH_SOURCE_DATE_2022_NOT_RECHECKED",
+      "evidence_status": "CANDIDATE_PASSAGES_NOT_ADJUDICATED",
+      "constitutional_or_statutory_source_required": true,
+      "procedure_legally_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "limitations": [
+    "Keyword passages are candidate evidence only; rule numbering and operative text must be adjudicated.",
+    "The 117th Congress Senate compilation is not verified as the current amended rules.",
+    "House and Senate procedures differ and committee consideration is not invariably mandatory.",
+    "Constitutional presentment, veto, appropriations and judicial review cannot be proved from chamber rules alone.",
+    "A particular law requires bill history, enrolled text, presentment and enactment evidence.",
+    "No actor-specific authority or legal effect is admitted."
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

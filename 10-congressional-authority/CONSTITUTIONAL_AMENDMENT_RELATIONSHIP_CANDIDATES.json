@@ -1,0 +1,424 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "constitutional_amendment_relationship_candidates",
+  "amendment_source_register": "CONSTITUTIONAL_AMENDMENT_TEXT_REGISTER.json",
+  "article_i_clause_crosswalk": "ARTICLE_I_CLAUSE_CROSSWALK.json",
+  "candidate_relationship_count": 11,
+  "amendments_in_screening_scope": 27,
+  "candidate_list_exhaustive": false,
+  "relationship_classification_complete": false,
+  "amendment_effects_admitted": false,
+  "historical_source_digest_discrepancy": "unresolved",
+  "canonical_promotion": false,
+  "relationships": [
+    {
+      "relationship_id": "NCEC-AMREL-0001",
+      "source_amendment_id": "NCEC-AMENDMENT-14",
+      "source_amendment_number": 14,
+      "source_transcription_sha256": "6a620266b77976aa0871840133890a0acdd03b94e7654bcc88a4d76f33f4a613",
+      "source_anchor": "Representatives shall be apportioned",
+      "source_anchor_start_character": 490,
+      "target_type": "original_constitution",
+      "target_designator": "Article I, Section 2",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0002",
+      "source_amendment_id": "NCEC-AMENDMENT-16",
+      "source_amendment_number": 16,
+      "source_transcription_sha256": "536020d2d48694249f1792d4c989aa8d5581e323192d0267489b5e518878fc44",
+      "source_anchor": "without apportionment among the several States",
+      "source_anchor_start_character": 97,
+      "target_type": "original_constitution",
+      "target_designator": "Article I, Section 9",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0003",
+      "source_amendment_id": "NCEC-AMENDMENT-17",
+      "source_amendment_number": 17,
+      "source_transcription_sha256": "63b2ba3897d901976873f16e841b65eb15aababbabd81190ceb5a6864219a981",
+      "source_anchor": "elected by the people thereof",
+      "source_anchor_start_character": 83,
+      "target_type": "original_constitution",
+      "target_designator": "Article I, Section 3",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0004",
+      "source_amendment_id": "NCEC-AMENDMENT-20",
+      "source_amendment_number": 20,
+      "source_transcription_sha256": "f822c410e12b02598d5b2bba3de775b2fc19b4d6e856c7288dc69e6a2eb14480",
+      "source_anchor": "The Congress shall assemble at least once",
+      "source_anchor_start_character": 335,
+      "target_type": "original_constitution",
+      "target_designator": "Article I, Section 4",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0005",
+      "source_amendment_id": "NCEC-AMENDMENT-20",
+      "source_amendment_number": 20,
+      "source_transcription_sha256": "f822c410e12b02598d5b2bba3de775b2fc19b4d6e856c7288dc69e6a2eb14480",
+      "source_anchor": "the terms of Senators and Representatives",
+      "source_anchor_start_character": 107,
+      "target_type": "original_constitution",
+      "target_designator": "Article I, Section 3",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0006",
+      "source_amendment_id": "NCEC-AMENDMENT-27",
+      "source_amendment_number": 27,
+      "source_transcription_sha256": "b8afbbac971fad6f50676ac964baac977a9f4aa5d3fb615691a20fad66dd4e9f",
+      "source_anchor": "No law, varying the compensation",
+      "source_anchor_start_character": 0,
+      "target_type": "original_constitution",
+      "target_designator": "Article I, Section 6",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0007",
+      "source_amendment_id": "NCEC-AMENDMENT-12",
+      "source_amendment_number": 12,
+      "source_transcription_sha256": "6f0eef994642bd534c749d9b42d37c10b8ab1af115710335e9fc00c8a48983e0",
+      "source_anchor": "vote by ballot for President and Vice-President",
+      "source_anchor_start_character": 55,
+      "target_type": "original_constitution",
+      "target_designator": "Article II, Section 1",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0008",
+      "source_amendment_id": "NCEC-AMENDMENT-13",
+      "source_amendment_number": 13,
+      "source_transcription_sha256": "f789bf22efd8224e09fc8678063dfb2b479809a82a33827585e8e19cecc32106",
+      "source_anchor": "Neither slavery nor involuntary servitude",
+      "source_anchor_start_character": 11,
+      "target_type": "original_constitution",
+      "target_designator": "Article IV, Section 2",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0009",
+      "source_amendment_id": "NCEC-AMENDMENT-21",
+      "source_amendment_number": 21,
+      "source_transcription_sha256": "fcb4f5353422d8c2eeb5c36fc0e34873c599a00bbc222d7890fd039e54d06e32",
+      "source_anchor": "The eighteenth article of amendment",
+      "source_anchor_start_character": 11,
+      "target_type": "amendment",
+      "target_designator": "Amendment XVIII",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0010",
+      "source_amendment_id": "NCEC-AMENDMENT-20",
+      "source_amendment_number": 20,
+      "source_transcription_sha256": "f822c410e12b02598d5b2bba3de775b2fc19b4d6e856c7288dc69e6a2eb14480",
+      "source_anchor": "If, at the time fixed for the beginning",
+      "source_anchor_start_character": 516,
+      "target_type": "amendment",
+      "target_designator": "Amendment XII",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    },
+    {
+      "relationship_id": "NCEC-AMREL-0011",
+      "source_amendment_id": "NCEC-AMENDMENT-26",
+      "source_amendment_number": 26,
+      "source_transcription_sha256": "76d71b135fb82a89c0af539f510f3e79b9428dec7f30078adc294cd225ba8844",
+      "source_anchor": "who are eighteen years of age or older",
+      "source_anchor_start_character": 55,
+      "target_type": "amendment",
+      "target_designator": "Amendment XIV",
+      "target_specific_provision": "pending",
+      "candidate_basis": "source_text_anchor",
+      "relationship_type": "pending_legal_review",
+      "direct_textual_change_verified": false,
+      "current_legal_effect": "not_determined",
+      "judicial_interpretation_review": "pending",
+      "authority_admitted": false,
+      "canonical_promotion": false
+    }
+  ],
+  "amendment_coverage": [
+    {
+      "amendment_number": 1,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 2,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 3,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 4,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 5,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 6,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 7,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 8,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 9,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 10,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 11,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 12,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0007"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 13,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0008"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 14,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0001"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 15,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 16,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0002"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 17,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0003"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 18,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 19,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 20,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0004",
+        "NCEC-AMREL-0005",
+        "NCEC-AMREL-0010"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 21,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0009"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 22,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 23,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 24,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 25,
+      "candidate_relationship_ids": [],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 26,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0011"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    },
+    {
+      "amendment_number": 27,
+      "candidate_relationship_ids": [
+        "NCEC-AMREL-0006"
+      ],
+      "screening_status": "incomplete",
+      "no_relationship_found": false,
+      "legal_effect_review": "pending"
+    }
+  ]
+}

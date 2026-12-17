@@ -1,0 +1,19 @@
+{
+  "audit_version": "0.1.0",
+  "created_at_utc": "2026-11-17T14:14:16.499154+00:00",
+  "source_hash_verified": true,
+  "crosswalk_record_count": 10,
+  "classification_record_count": 10,
+  "unique_section_coverage": true,
+  "existing_registers_modified": false,
+  "canonical_promotion_allowed": false,
+  "outstanding_gates": [
+    "clause_level_text_extraction",
+    "amendment_effect_crosswalk",
+    "historical_source_digest_reconciliation",
+    "judicial_interpretation_review",
+    "current_legal_effect_review",
+    "independent_reproduction"
+  ],
+  "status": "PRELIMINARY_NOT_ADMITTED"
+}

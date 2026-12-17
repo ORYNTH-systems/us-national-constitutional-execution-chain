@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "record_id": "NCEC-PL-79-404-IDENTITY-001",
+  "case_id": "NCEC-PL-79-404",
+  "created_utc": "2026-11-17T16:53:39.547825+00:00",
+  "historical_law": {
+    "title": "Administrative Procedure Act",
+    "congress": 79,
+    "public_law_number": "79-404",
+    "bill": "S. 7",
+    "chapter": 324,
+    "approval_date_printed": "1946-06-11",
+    "statutes_at_large_volume": 60,
+    "statutes_at_large_start_page": 237,
+    "statutes_at_large_end_page": 244,
+    "pdf_page_count": 8,
+    "act_begins_after_prior_law_on_first_page": true,
+    "act_ends_on_final_page": true
+  },
+  "evidence": {
+    "source_system": "GOVINFO",
+    "source_url": "https://www.govinfo.gov/content/pkg/STATUTE-60/pdf/STATUTE-60-Pg237.pdf",
+    "pdf_path": "10-congressional-authority/records/PL-79-404/acquisition-001/STATUTE-60-Pg237.pdf",
+    "pdf_sha256": "9071e0eadd822d2fb742b4db5565d6ffb64e6f944a00cc004b5f88da596b99ff",
+    "pdf_bytes": 2071491,
+    "manifest_path": "10-congressional-authority/records/PL-79-404/acquisition-001/acquisition-manifest.json",
+    "manifest_sha256": "ee5d15105ee9532c2f0b544f306ebcb6062200925da43d14de1020805ae9bf48",
+    "acquisition_framework_sha256": "ca7c168d1379651f1e0680e3687ce574272cd6cf1baced63ed37394838d65164",
+    "identity_markers_verified_from_extracted_text": [
+      "agency_compliance_authority",
+      "approval_statement",
+      "bill",
+      "chapter",
+      "constitutional_rights",
+      "enactment_formula",
+      "one_year_examiner_selection",
+      "prior_law_ending",
+      "public_law",
+      "section_12",
+      "short_title",
+      "six_month_sections_7_8",
+      "three_month_general_effect"
+    ],
+    "historical_page_headers_verified": [
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244
+    ],
+    "visual_page_review_completed": false
+  },
+  "historical_section_12": {
+    "constitutional_rights_preservation_detected": true,
+    "agency_compliance_authority_detected": true,
+    "general_effective_period": "three_months_after_approval",
+    "sections_7_and_8_effective_period": "six_months_after_approval",
+    "section_11_examiner_selection_period": "one_year_after_approval",
+    "current_law_inferred": false
+  },
+  "verification": {
+    "historical_document_identity": "TEXT_VERIFIED",
+    "document_visual_authentication": "PENDING",
+    "house_passage": "NOT_VERIFIED",
+    "senate_passage": "NOT_VERIFIED",
+    "identical_passed_text": "NOT_VERIFIED",
+    "presentment": "NOT_VERIFIED",
+    "presidential_signature_evidence": "NOT_VERIFIED",
+    "printed_approval_statement": "OBSERVED",
+    "enactment_pathway": "NOT_ADJUDICATED",
+    "current_statutory_effect": "NOT_VERIFIED",
+    "delegated_execution": "NOT_VERIFIED",
+    "constitutional_rights_compliance": "NOT_ADJUDICATED"
+  },
+  "legal_boundary": {
+    "historical_identity_is_not_enactment_procedure_proof": true,
+    "printed_approval_is_not_independent_signature_proof": true,
+    "current_title_5_reconciliation_required": true,
+    "substantive_agency_power_not_inferred": true,
+    "execution_permission_admitted": false,
+    "canonical_promotion": false
+  },
+  "status": "HISTORICAL_IDENTITY_TEXT_VERIFIED_LEGISLATIVE_CHAIN_PENDING"
+}

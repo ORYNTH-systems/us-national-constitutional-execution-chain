@@ -1,0 +1,318 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P43A",
+    "record_class":  "PRELIMINARY_INSTITUTIONAL_SOURCE_REVIEW",
+    "created_utc":  "2026-11-24T01:06:17.8142552Z",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "predecessor_record":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/consolidated-historical-dependency-reconciliation.json",
+    "predecessor_sha256":  "0D4BB8ADE5EB2DADA740231EB9D44CEE119C771F57FF2C0B4F19565FCFFB0A62",
+    "review_origin":  "EXTERNAL_ASSISTANT_SOURCE_EXAMINATION",
+    "source_archive_sha256":  "CA4AD9567F1A817E407932FBDBEE5320919779F3BEBF897BCE35590AD2496A10",
+    "source_binding":  [
+                           {
+                               "id":  "P42B-S01",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-business-2025-bankruptcy-judgeships.html",
+                               "sha256":  "2F54DA409528545915BE18A7B677034D9EB0E294D0B04C2EDD00ED60E938A087",
+                               "bytes":  228177,
+                               "requested_url":  "https://www.uscourts.gov/data-news/reports/statistical-reports/judicial-business-united-states-courts/judicial-business-2025/status-bankruptcy-judgeships-judicial-business-2025",
+                               "scope":  "NATIONAL_JUDGESHIP_STATUS_2025"
+                           },
+                           {
+                               "id":  "P42B-S02",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-business-2024-bankruptcy-judgeships.html",
+                               "sha256":  "472D2DF1E5E418F2B57A071CEF8C9C6F438D196E86060A2F47A9813ABCAAFD91",
+                               "bytes":  228415,
+                               "requested_url":  "https://www.uscourts.gov/data-news/reports/statistical-reports/judicial-business-united-states-courts/judicial-business-2024/status-bankruptcy-judgeships-judicial-business-2024",
+                               "scope":  "HISTORICAL_STATUS_AND_REPORTED_LAPSES"
+                           },
+                           {
+                               "id":  "P42B-S03",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/directors-annual-report-2025-federal-bench.html",
+                               "sha256":  "C4E184E4BAE6ACE6DED8A536435F36D6F34092260FBFE32B9D0EB40EA66DEB62",
+                               "bytes":  237406,
+                               "requested_url":  "https://www.uscourts.gov/data-news/reports/annual-reports/directors-annual-report/annual-report-2025/federal-bench-annual-report-2025",
+                               "scope":  "TEMPORARY_JUDGESHIPS_AND_CONFERENCE_RECOMMENDATIONS"
+                           },
+                           {
+                               "id":  "P42B-S04",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-facts-and-figures-2025-table-1-1.pdf",
+                               "sha256":  "22739B508FB681EBF645E2FE7B7C93A1BA1DF07E90FCD415E67167834144F7D5",
+                               "bytes":  107512,
+                               "requested_url":  "https://www.uscourts.gov/sites/default/files/document/jff_1.1_0930.2025.pdf",
+                               "scope":  "LONGITUDINAL_NATIONAL_JUDICIAL_OFFICER_COUNTS"
+                           },
+                           {
+                               "id":  "P42B-S05",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/institutional-baseline-p43a/judicial-facts-and-figures-2025-table-1-1-index.html",
+                               "sha256":  "474A6A82F4D6825B249C7526904D2B8ECFDE4B9C510DAAB3B14398489A35BD52",
+                               "bytes":  227222,
+                               "requested_url":  "https://www.uscourts.gov/data-news/data-tables/2025/09/30/judicial-facts-and-figures/11",
+                               "scope":  "OFFICIAL_TABLE_PUBLICATION_METADATA"
+                           }
+                       ],
+    "acquisition_manifest_sha256":  "1114EC254B94BF1504E599DA537F041048E9EDA95D6F344FBC35CC5C2BC6F372",
+    "national_accounting":  {
+                                "reporting_date":  "2025-09-30",
+                                "authorized_and_funded":  345,
+                                "filled":  282,
+                                "vacant":  63,
+                                "recalled_retired":  30,
+                                "recalled_are_additional_authorized_seats":  false,
+                                "vacancy_rate_percent":  18.26087,
+                                "source_ids":  [
+                                                   "P42B-S01",
+                                                   "P42B-S04"
+                                               ],
+                                "cross_source_consistency":  "REPORTED_MATCH"
+                            },
+    "annual_observations":  [
+                                {
+                                    "year":  2020,
+                                    "authorized":  345,
+                                    "filled":  307,
+                                    "vacant":  38,
+                                    "recalled":  27
+                                },
+                                {
+                                    "year":  2021,
+                                    "authorized":  345,
+                                    "filled":  310,
+                                    "vacant":  35,
+                                    "recalled":  24
+                                },
+                                {
+                                    "year":  2022,
+                                    "authorized":  345,
+                                    "filled":  310,
+                                    "vacant":  35,
+                                    "recalled":  27
+                                },
+                                {
+                                    "year":  2023,
+                                    "authorized":  345,
+                                    "filled":  298,
+                                    "vacant":  47,
+                                    "recalled":  26
+                                },
+                                {
+                                    "year":  2024,
+                                    "authorized":  345,
+                                    "filled":  289,
+                                    "vacant":  56,
+                                    "recalled":  28
+                                },
+                                {
+                                    "year":  2025,
+                                    "authorized":  345,
+                                    "filled":  282,
+                                    "vacant":  63,
+                                    "recalled":  30
+                                }
+                            ],
+    "annual_observation_sources":  [
+                                       "P42B-S01",
+                                       "P42B-S02"
+                                   ],
+    "annual_filled_counts_derived_where_not_explicit":  true,
+    "longitudinal_pdf_observations":  [
+                                          {
+                                              "year":  1990,
+                                              "authorized":  291,
+                                              "active":  289,
+                                              "recalled":  13,
+                                              "authorized_minus_active":  2
+                                          },
+                                          {
+                                              "year":  1995,
+                                              "authorized":  326,
+                                              "active":  315,
+                                              "recalled":  23,
+                                              "authorized_minus_active":  11
+                                          },
+                                          {
+                                              "year":  2005,
+                                              "authorized":  324,
+                                              "active":  315,
+                                              "recalled":  32,
+                                              "authorized_minus_active":  9
+                                          },
+                                          {
+                                              "year":  2010,
+                                              "authorized":  352,
+                                              "active":  338,
+                                              "recalled":  29,
+                                              "authorized_minus_active":  14
+                                          },
+                                          {
+                                              "year":  2015,
+                                              "authorized":  349,
+                                              "active":  330,
+                                              "recalled":  44,
+                                              "authorized_minus_active":  19
+                                          },
+                                          {
+                                              "year":  2020,
+                                              "authorized":  345,
+                                              "active":  307,
+                                              "recalled":  27,
+                                              "authorized_minus_active":  38
+                                          },
+                                          {
+                                              "year":  2025,
+                                              "authorized":  345,
+                                              "active":  282,
+                                              "recalled":  30,
+                                              "authorized_minus_active":  63
+                                          }
+                                      ],
+    "longitudinal_source":  "P42B-S04",
+    "longitudinal_reporting_note":  "1990 June 30; later displayed years September 30",
+    "temporary_classification":  {
+                                     "source":  "P42B-S03",
+                                     "reported_total":  345,
+                                     "reported_temporary":  29,
+                                     "derived_non_temporary":  316,
+                                     "individual_office_classification_verified":  false
+                                 },
+    "conference_recommendations":  {
+                                       "recommendation_month":  "2025-09",
+                                       "source":  "P42B-S03",
+                                       "permanent_conversion_positions":  7,
+                                       "extension_positions":  11,
+                                       "total_positions":  18,
+                                       "district_count":  10,
+                                       "rows":  [
+                                                    {
+                                                        "district":  "DE",
+                                                        "positions":  7,
+                                                        "action":  "PERMANENT_CONVERSION",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "MI-E",
+                                                        "positions":  2,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "FL-S",
+                                                        "positions":  2,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "FL-M",
+                                                        "positions":  1,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "MD",
+                                                        "positions":  1,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "NV",
+                                                        "positions":  1,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "NJ",
+                                                        "positions":  1,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "NC-E",
+                                                        "positions":  1,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "PR",
+                                                        "positions":  1,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    },
+                                                    {
+                                                        "district":  "SC",
+                                                        "positions":  1,
+                                                        "action":  "EXTEND_FIVE_YEARS",
+                                                        "legal_effect_certified":  false
+                                                    }
+                                                ],
+                                       "recommendation_is_enacted_law":  false
+                                   },
+    "reported_historical_lapses":  [
+                                       {
+                                           "event_id":  "P43A-LAPSE-001",
+                                           "district":  "TN-W",
+                                           "year":  2020,
+                                           "reported_event":  "TEMPORARY_JUDGESHIP_LAPSED",
+                                           "exact_event_date":  null,
+                                           "vacancy_cause_verified":  false,
+                                           "statutory_lineage_certified":  false
+                                       },
+                                       {
+                                           "event_id":  "P43A-LAPSE-002",
+                                           "district":  "CA-C",
+                                           "year":  2020,
+                                           "reported_event":  "TEMPORARY_JUDGESHIP_LAPSED",
+                                           "exact_event_date":  null,
+                                           "vacancy_cause_verified":  false,
+                                           "statutory_lineage_certified":  false
+                                       }
+                                   ],
+    "lapse_source":  "P42B-S02",
+    "source_metadata_exception":  {
+                                      "exception_id":  "NCEC-D47-P42C-TABLE11-METADATA-001",
+                                      "classification":  "PUBLICATION_METADATA_SCOPE_MISMATCH",
+                                      "index_years":  [
+                                                          1990,
+                                                          1995,
+                                                          2000,
+                                                          2005,
+                                                          2021,
+                                                          2022,
+                                                          2023,
+                                                          2024,
+                                                          2025
+                                                      ],
+                                      "pdf_years":  [
+                                                        1990,
+                                                        1995,
+                                                        2005,
+                                                        2010,
+                                                        2015,
+                                                        2020,
+                                                        2025
+                                                    ],
+                                      "status":  "OBSERVED_UNRESOLVED",
+                                      "original_representations_preserved":  true,
+                                      "pdf_observations_separately_attributed":  true,
+                                      "official_correction_verified":  false
+                                  },
+    "limitations":  {
+                        "external_text_review_reported":  true,
+                        "local_pdf_extraction_performed":  false,
+                        "human_legal_review":  false,
+                        "national_accounting_is_dated_snapshot":  true,
+                        "temporary_population_equivalence_verified":  false,
+                        "statutory_predicates_are_seat_counts":  false,
+                        "district_appointment_events_verified":  0,
+                        "district_vacancy_events_verified":  0,
+                        "district_seat_authority_certified":  0,
+                        "historical_dependency_closure":  "PENDING",
+                        "delaware_xref":  "OBSERVED_UNRESOLVED",
+                        "reauthorization_compliance":  "NOT_VERIFIED",
+                        "enactment_date_conflict":  "OPEN_BLOCKED",
+                        "nara_provenance_exception":  "OPEN_BLOCKED",
+                        "amendment_chain_certified":  false,
+                        "r137_formal_gate":  "NOT_VERIFIED",
+                        "legal_admission":  false,
+                        "execution_permission":  false
+                    }
+}

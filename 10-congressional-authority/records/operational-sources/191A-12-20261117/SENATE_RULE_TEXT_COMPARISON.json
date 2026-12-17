@@ -1,0 +1,626 @@
+{
+  "step": "191A-12",
+  "record_type": "senate_standing_rules_text_comparison",
+  "committee_source": {
+    "filename": "senate-standing-rules-117-committee.pdf",
+    "file_sha256": "C60C4CE565C8C9B6569FE6F99BAC8B862BC80F3D55F6C126F42FA4A03354E885",
+    "page_count": 109,
+    "extracted_characters": 313940,
+    "normalized_characters": 311537,
+    "normalized_text_sha256": "C2F19358ABB758EDDEE0ED7A5EDD2DD8182769B87CA5EE7A6DC9A8F7C2610D52"
+  },
+  "govinfo_source": {
+    "filename": "senate-standing-rules-117-govinfo.pdf",
+    "file_sha256": "EDA1311B19F515DB973FA73044B9C868CF6E41C962C076B6AB6102861891212E",
+    "page_count": 109,
+    "extracted_characters": 313940,
+    "normalized_characters": 311537,
+    "normalized_text_sha256": "C2F19358ABB758EDDEE0ED7A5EDD2DD8182769B87CA5EE7A6DC9A8F7C2610D52"
+  },
+  "normalized_text_identical": true,
+  "quick_similarity_upper_bound": 1.0,
+  "quick_similarity_is_exact_score": false,
+  "committee_topic_evidence": {
+    "PRESIDENT_OF_SENATE": {
+      "match_count": 7,
+      "sample_matches": [
+        {
+          "pdf_page": 6,
+          "excerpt": "ES OF ELEC-\nTION AND CERTIFICATE OF APPOINTMENT ARE AS FOL-\nLOWS:1\n‘‘CERTIFICATE OF ELECTION FOR SIX-YEAR TERM\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that on the day of —, 20—, A—— B—— was\nduly chosen by the qualified electors of the State of —— a Senator\nfrom said State to represent said State in the Senate of the United\nSt"
+        },
+        {
+          "pdf_page": 6,
+          "excerpt": "vernor:\n‘‘C—— D——,\n‘‘Governor.\n‘‘E—— F——,\n‘‘Secretary of State.’’\n‘‘CERTIFICATE OF ELECTION FOR UNEXPIRED TERM\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that on the — day of ——, 20—, A—— B——\nwas duly chosen by the qualified electors of the State of ——\na Senator for the unexpired term ending at noon on the 3d day of\nJanuary, 20—"
+        },
+        {
+          "pdf_page": 7,
+          "excerpt": "As amended by S. Res. 28, 99–2, Feb. 27, 1986; S. Res. 113, 106–1, June 23, 1999.\n‘‘CERTIFICATE OF APPOINTMENT\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that, pursuant to the power vested in me by\nthe Constitution of the United States and the laws of the State of\n——, I, A—— B——, the governor of said State, do hereby appoint\nC——"
+        },
+        {
+          "pdf_page": 13,
+          "excerpt": "retary of the Senate, to see that\nthe same are correctly enrolled, and, when signed by the Speaker\nof the House and the President of the Senate, the Secretary of the\nSenate shall forthwith present the same, when they shall have\noriginated in the Senate, to the President of the United States and\nreport the fact and date of such presentation to the Senate.\n6. All"
+        },
+        {
+          "pdf_page": 83,
+          "excerpt": "ndations of the Select Committee with respect\nthereto. Notice of such disqualification shall be given in writing to\nthe President of the Senate.\n(3) Whenever any member of the Select Committee is ineligible\nunder paragraph (1) to participate in any initial review or inves-\ntigation or disqualifies himself under paragraph (2) from partici-\npating in any initial"
+        },
+        {
+          "pdf_page": 106,
+          "excerpt": "ction referred to as the ‘‘select com-\nmittee’’) which shall consist of seven 11 members, four to be ap-\npointed by the President of the Senate, upon the recommendation\nof the majority leader, from among members of the majority party\nand three to be appointed by the President of the Senate, upon the\nrecommendation of the minority leader, from among the members"
+        },
+        {
+          "pdf_page": 106,
+          "excerpt": "on the recommendation\nof the majority leader, from among members of the majority party\nand three to be appointed by the President of the Senate, upon the\nrecommendation of the minority leader, from among the members\nof the minority party. The select committee shall select a chairman\nfrom among its members.\n(2) A majority of the members of the committee shall co"
+        }
+      ]
+    },
+    "PRESIDENT_PRO_TEMPORE": {
+      "match_count": 4,
+      "sample_matches": [
+        {
+          "pdf_page": 5,
+          "excerpt": "1992.]\nRULE I\nAPPOINTMENT OF A SENATOR TO THE CHAIR\n1. In the absence of the Vice President, the Senate shall choose\na President pro tempore, who shall hold the office and execute the\nduties thereof during the pleasure of the Senate and until another\nis elected or his term of office as a Senator expires.\n2. In the absence of the Vice President, and pending t"
+        },
+        {
+          "pdf_page": 5,
+          "excerpt": "cted or his term of office as a Senator expires.\n2. In the absence of the Vice President, and pending the election\nof a President pro tempore, the Acting President pro tempore or\nthe Secretary of the Senate, or in his absence the Assistant Sec-\nretary, shall perform the duties of the Chair.\n3. The President pro tempore shall have the right to name in\nopen Sen"
+        },
+        {
+          "pdf_page": 5,
+          "excerpt": "nator expires.\n2. In the absence of the Vice President, and pending the election\nof a President pro tempore, the Acting President pro tempore or\nthe Secretary of the Senate, or in his absence the Assistant Sec-\nretary, shall perform the duties of the Chair.\n3. The President pro tempore shall have the right to name in\nopen Senate or, if absent, in writing, a S"
+        },
+        {
+          "pdf_page": 64,
+          "excerpt": "at minority staff members shall be under\nthe supervision of the ranking minority Senator on the sub-\ncommittee;\n(d) the President pro tempore is the supervisor of the Sec-\nretary of the Senate, Sergeant at Arms and Doorkeeper, the"
+        }
+      ]
+    },
+    "COMMITTEE_JURISDICTION": {
+      "match_count": 53,
+      "sample_matches": [
+        {
+          "pdf_page": 15,
+          "excerpt": "the same be moved by direction of the Committee\non Appropriations or of a committee of the Senate having legisla-\ntive jurisdiction of the subject matter, or proposed in pursuance of\nan estimate submitted in accordance with law.\n2. The Committee on Appropriations shall not report an appro-\npriation bill containing amendments to such bill proposing n"
+        },
+        {
+          "pdf_page": 15,
+          "excerpt": "Appropriations.\n3. All amendments to general appropriation bills moved by direc-\ntion of a committee having legislative jurisdiction of the subject\nmatter proposing to increase an appropriation already contained in\nthe bill, or to add new items of appropriation, shall, at least one\nday before they are considered, be referred to the Committee on\nAppro"
+        },
+        {
+          "pdf_page": 16,
+          "excerpt": "EES; AND HEARINGS AVAILABLE\n1. Except as provided in paragraph 3, in any case in which a con-\ntroversy arises as to the jurisdiction of any committee with respect\nto any proposed legislation, the question of jurisdiction shall be de-\ncided by the presiding officer, without debate, in favor of the com-\nmittee which has jurisdiction over the subject ma"
+        },
+        {
+          "pdf_page": 16,
+          "excerpt": "con-\ntroversy arises as to the jurisdiction of any committee with respect\nto any proposed legislation, the question of jurisdiction shall be de-\ncided by the presiding officer, without debate, in favor of the com-\nmittee which has jurisdiction over the subject matter which pre-\ndominates in such proposed legislation; but such decision shall be\nsubje"
+        },
+        {
+          "pdf_page": 16,
+          "excerpt": "tion of jurisdiction shall be de-\ncided by the presiding officer, without debate, in favor of the com-\nmittee which has jurisdiction over the subject matter which pre-\ndominates in such proposed legislation; but such decision shall be\nsubject to an appeal.\n2. A motion simply to refer shall not be open to amendment, ex-\ncept to add instructions.\n3. (a"
+        },
+        {
+          "pdf_page": 25,
+          "excerpt": "21\n12 The jurisdiction for the Committee on the Budget was modified by S. Res. 445, 108–2, Oct.\n9, 2004; however, the Standing Rules of the Senate were not amended.\n13. Renegotiation of Government contracts.\n14. Urban development and urban ma"
+        },
+        {
+          "pdf_page": 28,
+          "excerpt": "f the Standing Rules of the Senate for purposes of the Standing Rules\nof the Senate.’’ The resolution also modified the jurisdiction of the Committee. However, the\nStanding Rules were not amended.\nRelations shall be referred to the Committee on Banking,\nHousing, and Urban Affairs).\n11. Intervention abroad and declarations of war.\n12. Measures to fost"
+        },
+        {
+          "pdf_page": 30,
+          "excerpt": "the Sen-\nate or creating a charge upon the same (except that any resolu-\ntion relating to substantive matter within the jurisdiction of\nany other standing committee of the Senate shall be first re-\nferred to such committee).\n9. Presidential succession.\n10. Purchase of books and manuscripts and erection of\nmonuments to the memory of individuals.\n11. S"
+        }
+      ]
+    },
+    "COMMITTEE_PROCEDURE": {
+      "match_count": 241,
+      "sample_matches": [
+        {
+          "pdf_page": 2,
+          "excerpt": "COMMITTEE ON RULES AND ADMINISTRATION\nAMY KLOBUCHAR, Minnesota, Chairwoman\nDIANNE FEINSTEIN, California\nCHARLES E. SCHUMER, New York\nMARK R. WARNER, Virginia\nPATRICK J. LEAHY, Vermont\nANGUS S. KING, JR., Maine\nJEFF MERKLEY, Orego"
+        },
+        {
+          "pdf_page": 2,
+          "excerpt": ". SHAPANKA, Chief Counsel\nJACKIE BARBER, Republican Deputy Staff Director and Chief Counsel\nS. RES. 673\nAuthorizing the Committee on Rules and Administration to prepare a revised edi-\ntion of the Standing Rules of the Senate as a Senate document.\nIN THE SENATE OF THE UNITED STATES\nMs. Klobuchar (for herself and Mr. Blunt) submitted the following r"
+        },
+        {
+          "pdf_page": 2,
+          "excerpt": "Blunt) submitted the following resolution; which\nwas considered and agreed to\nJune 14, 2022\nRESOLUTION\nAuthorizing the Committee on Rules and Administration to prepare a revised\nedition of the Standing Rules of the Senate as a Senate document.\nResolved,\nSECTION 1. PRINTING THE STANDING RULES OF THE SENATE.\n(a) AUTHORIZATIONS.—The Committee on Rul"
+        },
+        {
+          "pdf_page": 3,
+          "excerpt": "appropria-\ntions bills ..........................................................................\n11\nXVII.\nReference to committees; motions to discharge; reports\nof committees; and hearings available ...........................\n12\nXVIII.\nBusiness continued from session to session ......................\n13\nXIX.\nDebate .............................."
+        },
+        {
+          "pdf_page": 3,
+          "excerpt": "....................................................\n11\nXVII.\nReference to committees; motions to discharge; reports\nof committees; and hearings available ...........................\n12\nXVIII.\nBusiness continued from session to session ......................\n13\nXIX.\nDebate ..........................................................................."
+        },
+        {
+          "pdf_page": 3,
+          "excerpt": ".\n15\nXXIII.\nPrivilege of the floor ............................................................\n17\nXXIV.\nAppointment of committees ................................................\n18\nXXV.\nStanding committees ...........................................................\n19\nAgriculture, Nutrition, and Forestry ..............................\n19\nAppropr"
+        },
+        {
+          "pdf_page": 4,
+          "excerpt": "rship ..........................\n27\nVeterans’ Affairs ..............................................................\n27\nCommittee Membership ..................................................\n28\nXXVI.\nCommittee procedure ..........................................................\n31\nXXVII.\nCommittee staff ..........................................."
+        },
+        {
+          "pdf_page": 4,
+          "excerpt": "...................................\n27\nCommittee Membership ..................................................\n28\nXXVI.\nCommittee procedure ..........................................................\n31\nXXVII.\nCommittee staff ...................................................................\n39\nXXVIII.\nConference committees; reports; open meetings"
+        }
+      ]
+    },
+    "QUORUM": {
+      "match_count": 27,
+      "sample_matches": [
+        {
+          "pdf_page": 3,
+          "excerpt": "ons .......................................\n3\nV.\nSuspension and amendment of the rules ..........................\n4\nVI.\nQuorum—absent Senators may be sent for ......................\n4\nVII.\nMorning business ................................................................\n5\nVIII.\nOrder of business ................................................."
+        },
+        {
+          "pdf_page": 6,
+          "excerpt": "nged from 19— to 20— by S. Res. 299, 106–2, Apr.\n27, 2000.\nwhile the Senate is voting or ascertaining the presence of a\nquorum; and all questions and motions arising or made upon the\npresentation of such credentials shall be proceeded with until dis-\nposed of.\n2. The Secretary shall keep a record of the certificates of election\nand certificates"
+        },
+        {
+          "pdf_page": 7,
+          "excerpt": "ng Officer, leads the Senate from\nthe dais in reciting the Pledge of Allegiance to the Flag of the\nUnited States, and a Quorum being present, the Journal of the pre-\nceding day shall be read unless by nondebatable motion the read-\ning shall be waived, the question being, ‘‘Shall the Journal stand\napproved to date?’’, and any mistake made in the"
+        },
+        {
+          "pdf_page": 8,
+          "excerpt": "enate shall continue from one Congress to\nthe next Congress unless they are changed as provided in these\nrules.\nRULE VI\nQUORUM—ABSENT SENATORS MAY BE SENT FOR\n1. A quorum shall consist of a majority of the Senators duly cho-\nsen and sworn.\n2. No Senator shall absent himself from the service of the Senate\nwithout leave.\n3. If, at any time during"
+        },
+        {
+          "pdf_page": 8,
+          "excerpt": "e next Congress unless they are changed as provided in these\nrules.\nRULE VI\nQUORUM—ABSENT SENATORS MAY BE SENT FOR\n1. A quorum shall consist of a majority of the Senators duly cho-\nsen and sworn.\n2. No Senator shall absent himself from the service of the Senate\nwithout leave.\n3. If, at any time during the daily sessions of the Senate, a ques-\nt"
+        },
+        {
+          "pdf_page": 8,
+          "excerpt": "t any time during the daily sessions of the Senate, a ques-\ntion shall be raised by any Senator as to the presence of a quorum,\nthe Presiding Officer shall forthwith direct the Secretary to call the\nroll and shall announce the result, and these proceedings shall be\nwithout debate.\n4. Whenever upon such roll call it shall be ascertained that a\nq"
+        },
+        {
+          "pdf_page": 10,
+          "excerpt": "ives may be received at any stage of pro-\nceedings, except while the Senate is voting or ascertaining the\npresence of a quorum, or while the Journal is being read, or while\na question of order or a motion to adjourn is pending.\n2. Messages shall be sent to the House of Representatives by the\nSecretary, who shall previously certify the determina"
+        },
+        {
+          "pdf_page": 12,
+          "excerpt": "ate upon the passage of a bill or joint\nresolution shall be submitted to the Senate for agreement thereto\nuntil after a quorum call ordered for the purpose by the Presiding\nOfficer, it shall be disclosed that a quorum of the Senate is present;\nand when a unanimous consent is thus given the same shall oper-\nate as the order of the Senate, but an"
+        }
+      ]
+    },
+    "CLOTURE": {
+      "match_count": 11,
+      "sample_matches": [
+        {
+          "pdf_page": 20,
+          "excerpt": "unless it had been submitted\nin writing to the Journal Clerk by 1 o’clock p.m. on the day fol-\nlowing the filing of the cloture motion if an amendment in the first\ndegree, and unless it had been so submitted at least one hour prior\nto the beginning of the cloture vote if an amendment in the second\ndegree. No dilatory motion, or dilatory amendmen"
+        },
+        {
+          "pdf_page": 20,
+          "excerpt": "f an amendment in the first\ndegree, and unless it had been so submitted at least one hour prior\nto the beginning of the cloture vote if an amendment in the second\ndegree. No dilatory motion, or dilatory amendment, or amendment\nnot germane shall be in order. Points of order, including questions\nof relevancy, and appeals from the decision of the P"
+        },
+        {
+          "pdf_page": 20,
+          "excerpt": "cided without debate.\nAfter no more than thirty hours of consideration of the measure,\nmotion, or other matter on which cloture has been invoked, the\nSenate shall proceed, without any further debate on any question,\nto vote on the final disposition thereof to the exclusion of all\namendments not then actually pending before the Senate at that\ntim"
+        },
+        {
+          "pdf_page": 21,
+          "excerpt": "ielded at least ten minutes, is, if he seeks\nrecognition, guaranteed up to ten minutes, inclusive, to speak only.\nAfter cloture is invoked, the reading of any amendment, includ-\ning House amendments, shall be dispensed with when the proposed\namendment has been identified and has been available in printed\nform at the desk of the Members for not l"
+        },
+        {
+          "pdf_page": 21,
+          "excerpt": "ntified and has been available in printed\nform at the desk of the Members for not less than twenty-four\nhours.\n3.6 If a cloture motion on a motion to proceed to a measure or\nmatter is presented in accordance with this rule and is signed by\n16 Senators, including the Majority Leader, the Minority Leader,\n7 additional Senators not affiliated with"
+        },
+        {
+          "pdf_page": 21,
+          "excerpt": "e Presiding Officer,\nor the clerk at the direction of the Presiding Officer, shall lay the\nmotion before the Senate. If cloture is then invoked on the motion\nto proceed, the question shall be on the motion to proceed, without\nfurther debate.\nRULE XXIII\nPRIVILEGE OF THE FLOOR\n1.7 Other than the Vice President and Senators, no person shall\nbe admi"
+        },
+        {
+          "pdf_page": 37,
+          "excerpt": "33\nof such meeting. The right to make such announcement of consent\nshall have the same priority as the filing of a cloture motion.\n(b) Each meeting of a committee, or any subcommittee thereof,\nincluding meetings to conduct hearings, shall be open to the public,\nexcept that a meeting or series of meetings by a committee or a\nsubcommittee the"
+        },
+        {
+          "pdf_page": 44,
+          "excerpt": "; and\n(3) a motion to authorize the Presiding Officer to appoint\nconferees (or a motion to appoint conferees).\n(b) If a cloture motion is presented on a motion made pursuant\nto subparagraph (a), the motion shall be debatable for no more\nthan 2 hours, equally divided in the usual form, after which the\nPresiding Officer, or the clerk at the direct"
+        }
+      ]
+    },
+    "RULE_XXII": {
+      "match_count": 4,
+      "sample_matches": [
+        {
+          "pdf_page": 8,
+          "excerpt": "4\n(b) Whenever the Senate is proceeding under paragraph 2 of rule\nXXII, the reading of the Journal shall be dispensed with and shall\nbe considered approved to date.\n(c) The proceedings of the Senate shall be briefly and accurately\nstated on the Journal. Messages of the President in full; t"
+        },
+        {
+          "pdf_page": 19,
+          "excerpt": "luding the confidentiality of infor-\nmation shall apply to any information and to the conduct of any\ndebate transacted.\nRULE XXII\nPRECEDENCE OF MOTIONS\n1. When a question is pending, no motion shall be received but—\nTo adjourn.\nTo adjourn to a day certain, or that when the Senate adjourn\nit shall be to a day certain.\nTo take a recess.\nTo proceed t"
+        },
+        {
+          "pdf_page": 76,
+          "excerpt": "72\n(2) Notwithstanding the provisions of rule XXII of the Stand-\ning Rules of the Senate, to ensure that any cloture motion\nshall be offered for the purpose of bringing to a close debate,\nin no case shall it be in order for any cloture motion to be pre-\nsented on an ame"
+        },
+        {
+          "pdf_page": 76,
+          "excerpt": "e pre-\nsented on an amendable item during its first 12 hours of Sen-\nate debate: Provided, That all other provisions of rule XXII re-\nmain in status quo.\nSEC. 4. It is the sense of the Senate that both Leaders shall seek\nto attain an equal balance of the interests of the two parties when\nscheduling and debating legislative and executive business g"
+        }
+      ]
+    },
+    "RULE_XXV": {
+      "match_count": 14,
+      "sample_matches": [
+        {
+          "pdf_page": 23,
+          "excerpt": "otherwise ordered, shall be only to fill\nup the number of members of the committee, and the election of\na new chairman.\nRULE XXV\nSTANDING COMMITTEES\n1. The following standing committees shall be appointed at the\ncommencement of each Congress, and shall continue and have the\npower to act until their successors are appointed, with leave to re-\nport"
+        },
+        {
+          "pdf_page": 28,
+          "excerpt": "Security and\nGovernmental Affairs shall be treated as the Committee on Governmental Affairs listed under\nparagraph 2 of rule XXV of the Standing Rules of the Senate for purposes of the Standing Rules\nof the Senate.’’ The resolution also modified the jurisdiction of the Committee. However, the\nStanding Rules were not amended.\nRelations shall be re"
+        },
+        {
+          "pdf_page": 33,
+          "excerpt": ", 108–2, Oct. 9, 2004, the Select Committee on Intelligence shall\nbe treated as a committee listed under paragraph 2 of rule XXV of the Standing Rules of the\nSenate for purposes of the Standing Rules of the Senate. However, the resolution did not amend\nthe Standing Rules of the Senate.\n24 As amended by S. Res. 448, 96–2, Dec. 11, 1980; S. Res. 88"
+        },
+        {
+          "pdf_page": 35,
+          "excerpt": "Jan. 4, 1995, and S. Res. 27 and 29, Jan. 5, 1995. In\nsubsequent Congresses, committee assignments made notwithstanding Rule XXV.\n27 As amended by S. Res. 281, 96–2, Mar. 11, 1980, effective Feb. 28, 1981.\n28 Pursuant to 2 U.S.C. 4331, the Committee on Rules and Administration issues ‘‘Regulations\nGoverning Rates Payable to Commercial Reporting F"
+        },
+        {
+          "pdf_page": 75,
+          "excerpt": "71\nSELECT STANDING ORDERS\nSENATE PROCEDURE FOR THE 117TH CONGRESS\nSECTION 1. Notwithstanding the provisions of rule XXV of the\nStanding Rules of the Senate, or any other provision of the Stand-\ning Rules or Standing Orders of the Senate—\n(1) the committees of the Senate, including joint committees\nand special committees, for the 117th Co"
+        },
+        {
+          "pdf_page": 82,
+          "excerpt": "Select Committee shall select\na chairman or a vice chairman from among its members. For pur-\nposes of paragraph 4 2 of rule XXV of the Standing Rules of the\nSenate, service of a Senator as a member or chairman of the Select\nCommittee shall not be taken into account.\n(b) Vacancies in the membership of the Select Committee shall\nnot affect the aut"
+        },
+        {
+          "pdf_page": 89,
+          "excerpt": "the same time serve as\nchairman or ranking minority member of any other committee re-\nferred to in paragraph 4(e)(1) of rule XXV of the Standing Rules\nof the Senate.\n(c) The select Committee may be organized into subcommittees.\nEach subcommittee shall have a chairman and a vice chairman\nwho are selected by the Chairman and Vice Chairman of the se"
+        },
+        {
+          "pdf_page": 104,
+          "excerpt": "curity and Governmental Affairs shall be treated as the Com-\nmittee on Governmental Affairs listed under paragraph 2 of\nrule XXV of the Standing Rules of the Senate for purposes of\nthe Standing Rules of the Senate.\n(b) INTELLIGENCE.—The Select Committee on Intelligence\nshall be treated as a committee listed under paragraph 2 of\nrule XXV of the St"
+        }
+      ]
+    },
+    "RULE_XXVI": {
+      "match_count": 8,
+      "sample_matches": [
+        {
+          "pdf_page": 17,
+          "excerpt": "ee on Appro-\npriations) has reported any measure, by action taken in conformity\nwith the requirements of paragraph 7 of rule XXVI, no point of\norder shall lie with respect to that measure on the ground that\nhearings upon that measure by the committee were not conducted\nin accordance with the provisions of paragraph 4 of rule XXVI.\n5.4 Any measure"
+        },
+        {
+          "pdf_page": 17,
+          "excerpt": "that\nhearings upon that measure by the committee were not conducted\nin accordance with the provisions of paragraph 4 of rule XXVI.\n5.4 Any measure or matter reported by any standing committee\nshall not be considered in the Senate unless the report of that com-\nmittee upon that measure or matter has been available to Members\nfor at least two calend"
+        },
+        {
+          "pdf_page": 35,
+          "excerpt": "ees unless otherwise specified.\nbers of the Committee on Governmental Affairs is initially com-\npleted.26\n*\n*\n*\n*\n*\n*\n*\nRULE XXVI\nCOMMITTEE PROCEDURE\n1.27 Each standing committee, including any subcommittee of\nany such committee, is authorized to hold such hearings, to sit and\nact at such times and places during the sessions, recesses, and ad-\njou"
+        },
+        {
+          "pdf_page": 43,
+          "excerpt": "ppointed to assist minority members of com-\nmittees pursuant to authority of a resolution described in para-\ngraph 9 of rule XXVI or other Senate resolution shall be accorded\nequitable treatment with respect to the fixing of salary rates, the\nassignment of facilities, and the accessibility of committee records.\n2. The minority shall receive fair c"
+        },
+        {
+          "pdf_page": 43,
+          "excerpt": "nsideration in the appoint-\nment of staff personnel pursuant to authority of a resolution de-\nscribed in paragraph 9 of rule XXVI.\n3. The staffs of committees (including personnel appointed pursu-\nant to authority of a resolution described in paragraph 9 of rule\nXXVI or other Senate resolution) should reflect the relative number\nof majority and mi"
+        },
+        {
+          "pdf_page": 43,
+          "excerpt": "staffs of committees (including personnel appointed pursu-\nant to authority of a resolution described in paragraph 9 of rule\nXXVI or other Senate resolution) should reflect the relative number\nof majority and minority members of committees. A majority of the\nminority members of any committee may, by resolution, request\nthat at least one-third of a"
+        },
+        {
+          "pdf_page": 105,
+          "excerpt": "ee consists\nof nine Senators.\n(2) 8 For purposes of paragraph 1 of rule XXV; paragraphs 1,\n7(a)(1)–(2), 9, and 10(a) of rule XXVI; and paragraphs 1(a)–(d), and\n2 (a) and (d) of rule XXVII of the Standing Rules of the Senate; and\nfor purposes of section 202 (i) and (j) of the Legislative Reorganiza-\ntion Act of 1946, the special committee shall be"
+        },
+        {
+          "pdf_page": 108,
+          "excerpt": "each\nmeeting\nof\nsuch\ncommittee\nor\nsub-\ncommittee, including the time period or periods (as prescribed in\nparagraph 6 of rule XXVI 13 of the Standing Rules of the Senate),\nthe place, and the purpose of such meeting. The Senate members\nof any joint committee of the Congress or of a subcommittee thereof\nshall cause notice to be given to the office de"
+        }
+      ]
+    }
+  },
+  "govinfo_topic_evidence": {
+    "PRESIDENT_OF_SENATE": {
+      "match_count": 7,
+      "sample_matches": [
+        {
+          "pdf_page": 6,
+          "excerpt": "ES OF ELEC-\nTION AND CERTIFICATE OF APPOINTMENT ARE AS FOL-\nLOWS:1\n‘‘CERTIFICATE OF ELECTION FOR SIX-YEAR TERM\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that on the day of —, 20—, A—— B—— was\nduly chosen by the qualified electors of the State of —— a Senator\nfrom said State to represent said State in the Senate of the United\nSt"
+        },
+        {
+          "pdf_page": 6,
+          "excerpt": "vernor:\n‘‘C—— D——,\n‘‘Governor.\n‘‘E—— F——,\n‘‘Secretary of State.’’\n‘‘CERTIFICATE OF ELECTION FOR UNEXPIRED TERM\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that on the — day of ——, 20—, A—— B——\nwas duly chosen by the qualified electors of the State of ——\na Senator for the unexpired term ending at noon on the 3d day of\nJanuary, 20—"
+        },
+        {
+          "pdf_page": 7,
+          "excerpt": "As amended by S. Res. 28, 99–2, Feb. 27, 1986; S. Res. 113, 106–1, June 23, 1999.\n‘‘CERTIFICATE OF APPOINTMENT\n‘‘To the President of the Senate of the United States:\n‘‘This is to certify that, pursuant to the power vested in me by\nthe Constitution of the United States and the laws of the State of\n——, I, A—— B——, the governor of said State, do hereby appoint\nC——"
+        },
+        {
+          "pdf_page": 13,
+          "excerpt": "retary of the Senate, to see that\nthe same are correctly enrolled, and, when signed by the Speaker\nof the House and the President of the Senate, the Secretary of the\nSenate shall forthwith present the same, when they shall have\noriginated in the Senate, to the President of the United States and\nreport the fact and date of such presentation to the Senate.\n6. All"
+        },
+        {
+          "pdf_page": 83,
+          "excerpt": "ndations of the Select Committee with respect\nthereto. Notice of such disqualification shall be given in writing to\nthe President of the Senate.\n(3) Whenever any member of the Select Committee is ineligible\nunder paragraph (1) to participate in any initial review or inves-\ntigation or disqualifies himself under paragraph (2) from partici-\npating in any initial"
+        },
+        {
+          "pdf_page": 106,
+          "excerpt": "ction referred to as the ‘‘select com-\nmittee’’) which shall consist of seven 11 members, four to be ap-\npointed by the President of the Senate, upon the recommendation\nof the majority leader, from among members of the majority party\nand three to be appointed by the President of the Senate, upon the\nrecommendation of the minority leader, from among the members"
+        },
+        {
+          "pdf_page": 106,
+          "excerpt": "on the recommendation\nof the majority leader, from among members of the majority party\nand three to be appointed by the President of the Senate, upon the\nrecommendation of the minority leader, from among the members\nof the minority party. The select committee shall select a chairman\nfrom among its members.\n(2) A majority of the members of the committee shall co"
+        }
+      ]
+    },
+    "PRESIDENT_PRO_TEMPORE": {
+      "match_count": 4,
+      "sample_matches": [
+        {
+          "pdf_page": 5,
+          "excerpt": "1992.]\nRULE I\nAPPOINTMENT OF A SENATOR TO THE CHAIR\n1. In the absence of the Vice President, the Senate shall choose\na President pro tempore, who shall hold the office and execute the\nduties thereof during the pleasure of the Senate and until another\nis elected or his term of office as a Senator expires.\n2. In the absence of the Vice President, and pending t"
+        },
+        {
+          "pdf_page": 5,
+          "excerpt": "cted or his term of office as a Senator expires.\n2. In the absence of the Vice President, and pending the election\nof a President pro tempore, the Acting President pro tempore or\nthe Secretary of the Senate, or in his absence the Assistant Sec-\nretary, shall perform the duties of the Chair.\n3. The President pro tempore shall have the right to name in\nopen Sen"
+        },
+        {
+          "pdf_page": 5,
+          "excerpt": "nator expires.\n2. In the absence of the Vice President, and pending the election\nof a President pro tempore, the Acting President pro tempore or\nthe Secretary of the Senate, or in his absence the Assistant Sec-\nretary, shall perform the duties of the Chair.\n3. The President pro tempore shall have the right to name in\nopen Senate or, if absent, in writing, a S"
+        },
+        {
+          "pdf_page": 64,
+          "excerpt": "at minority staff members shall be under\nthe supervision of the ranking minority Senator on the sub-\ncommittee;\n(d) the President pro tempore is the supervisor of the Sec-\nretary of the Senate, Sergeant at Arms and Doorkeeper, the"
+        }
+      ]
+    },
+    "COMMITTEE_JURISDICTION": {
+      "match_count": 53,
+      "sample_matches": [
+        {
+          "pdf_page": 15,
+          "excerpt": "the same be moved by direction of the Committee\non Appropriations or of a committee of the Senate having legisla-\ntive jurisdiction of the subject matter, or proposed in pursuance of\nan estimate submitted in accordance with law.\n2. The Committee on Appropriations shall not report an appro-\npriation bill containing amendments to such bill proposing n"
+        },
+        {
+          "pdf_page": 15,
+          "excerpt": "Appropriations.\n3. All amendments to general appropriation bills moved by direc-\ntion of a committee having legislative jurisdiction of the subject\nmatter proposing to increase an appropriation already contained in\nthe bill, or to add new items of appropriation, shall, at least one\nday before they are considered, be referred to the Committee on\nAppro"
+        },
+        {
+          "pdf_page": 16,
+          "excerpt": "EES; AND HEARINGS AVAILABLE\n1. Except as provided in paragraph 3, in any case in which a con-\ntroversy arises as to the jurisdiction of any committee with respect\nto any proposed legislation, the question of jurisdiction shall be de-\ncided by the presiding officer, without debate, in favor of the com-\nmittee which has jurisdiction over the subject ma"
+        },
+        {
+          "pdf_page": 16,
+          "excerpt": "con-\ntroversy arises as to the jurisdiction of any committee with respect\nto any proposed legislation, the question of jurisdiction shall be de-\ncided by the presiding officer, without debate, in favor of the com-\nmittee which has jurisdiction over the subject matter which pre-\ndominates in such proposed legislation; but such decision shall be\nsubje"
+        },
+        {
+          "pdf_page": 16,
+          "excerpt": "tion of jurisdiction shall be de-\ncided by the presiding officer, without debate, in favor of the com-\nmittee which has jurisdiction over the subject matter which pre-\ndominates in such proposed legislation; but such decision shall be\nsubject to an appeal.\n2. A motion simply to refer shall not be open to amendment, ex-\ncept to add instructions.\n3. (a"
+        },
+        {
+          "pdf_page": 25,
+          "excerpt": "21\n12 The jurisdiction for the Committee on the Budget was modified by S. Res. 445, 108–2, Oct.\n9, 2004; however, the Standing Rules of the Senate were not amended.\n13. Renegotiation of Government contracts.\n14. Urban development and urban ma"
+        },
+        {
+          "pdf_page": 28,
+          "excerpt": "f the Standing Rules of the Senate for purposes of the Standing Rules\nof the Senate.’’ The resolution also modified the jurisdiction of the Committee. However, the\nStanding Rules were not amended.\nRelations shall be referred to the Committee on Banking,\nHousing, and Urban Affairs).\n11. Intervention abroad and declarations of war.\n12. Measures to fost"
+        },
+        {
+          "pdf_page": 30,
+          "excerpt": "the Sen-\nate or creating a charge upon the same (except that any resolu-\ntion relating to substantive matter within the jurisdiction of\nany other standing committee of the Senate shall be first re-\nferred to such committee).\n9. Presidential succession.\n10. Purchase of books and manuscripts and erection of\nmonuments to the memory of individuals.\n11. S"
+        }
+      ]
+    },
+    "COMMITTEE_PROCEDURE": {
+      "match_count": 241,
+      "sample_matches": [
+        {
+          "pdf_page": 2,
+          "excerpt": "COMMITTEE ON RULES AND ADMINISTRATION\nAMY KLOBUCHAR, Minnesota, Chairwoman\nDIANNE FEINSTEIN, California\nCHARLES E. SCHUMER, New York\nMARK R. WARNER, Virginia\nPATRICK J. LEAHY, Vermont\nANGUS S. KING, JR., Maine\nJEFF MERKLEY, Orego"
+        },
+        {
+          "pdf_page": 2,
+          "excerpt": ". SHAPANKA, Chief Counsel\nJACKIE BARBER, Republican Deputy Staff Director and Chief Counsel\nS. RES. 673\nAuthorizing the Committee on Rules and Administration to prepare a revised edi-\ntion of the Standing Rules of the Senate as a Senate document.\nIN THE SENATE OF THE UNITED STATES\nMs. Klobuchar (for herself and Mr. Blunt) submitted the following r"
+        },
+        {
+          "pdf_page": 2,
+          "excerpt": "Blunt) submitted the following resolution; which\nwas considered and agreed to\nJune 14, 2022\nRESOLUTION\nAuthorizing the Committee on Rules and Administration to prepare a revised\nedition of the Standing Rules of the Senate as a Senate document.\nResolved,\nSECTION 1. PRINTING THE STANDING RULES OF THE SENATE.\n(a) AUTHORIZATIONS.—The Committee on Rul"
+        },
+        {
+          "pdf_page": 3,
+          "excerpt": "appropria-\ntions bills ..........................................................................\n11\nXVII.\nReference to committees; motions to discharge; reports\nof committees; and hearings available ...........................\n12\nXVIII.\nBusiness continued from session to session ......................\n13\nXIX.\nDebate .............................."
+        },
+        {
+          "pdf_page": 3,
+          "excerpt": "....................................................\n11\nXVII.\nReference to committees; motions to discharge; reports\nof committees; and hearings available ...........................\n12\nXVIII.\nBusiness continued from session to session ......................\n13\nXIX.\nDebate ..........................................................................."
+        },
+        {
+          "pdf_page": 3,
+          "excerpt": ".\n15\nXXIII.\nPrivilege of the floor ............................................................\n17\nXXIV.\nAppointment of committees ................................................\n18\nXXV.\nStanding committees ...........................................................\n19\nAgriculture, Nutrition, and Forestry ..............................\n19\nAppropr"
+        },
+        {
+          "pdf_page": 4,
+          "excerpt": "rship ..........................\n27\nVeterans’ Affairs ..............................................................\n27\nCommittee Membership ..................................................\n28\nXXVI.\nCommittee procedure ..........................................................\n31\nXXVII.\nCommittee staff ..........................................."
+        },
+        {
+          "pdf_page": 4,
+          "excerpt": "...................................\n27\nCommittee Membership ..................................................\n28\nXXVI.\nCommittee procedure ..........................................................\n31\nXXVII.\nCommittee staff ...................................................................\n39\nXXVIII.\nConference committees; reports; open meetings"
+        }
+      ]
+    },
+    "QUORUM": {
+      "match_count": 27,
+      "sample_matches": [
+        {
+          "pdf_page": 3,
+          "excerpt": "ons .......................................\n3\nV.\nSuspension and amendment of the rules ..........................\n4\nVI.\nQuorum—absent Senators may be sent for ......................\n4\nVII.\nMorning business ................................................................\n5\nVIII.\nOrder of business ................................................."
+        },
+        {
+          "pdf_page": 6,
+          "excerpt": "nged from 19— to 20— by S. Res. 299, 106–2, Apr.\n27, 2000.\nwhile the Senate is voting or ascertaining the presence of a\nquorum; and all questions and motions arising or made upon the\npresentation of such credentials shall be proceeded with until dis-\nposed of.\n2. The Secretary shall keep a record of the certificates of election\nand certificates"
+        },
+        {
+          "pdf_page": 7,
+          "excerpt": "ng Officer, leads the Senate from\nthe dais in reciting the Pledge of Allegiance to the Flag of the\nUnited States, and a Quorum being present, the Journal of the pre-\nceding day shall be read unless by nondebatable motion the read-\ning shall be waived, the question being, ‘‘Shall the Journal stand\napproved to date?’’, and any mistake made in the"
+        },
+        {
+          "pdf_page": 8,
+          "excerpt": "enate shall continue from one Congress to\nthe next Congress unless they are changed as provided in these\nrules.\nRULE VI\nQUORUM—ABSENT SENATORS MAY BE SENT FOR\n1. A quorum shall consist of a majority of the Senators duly cho-\nsen and sworn.\n2. No Senator shall absent himself from the service of the Senate\nwithout leave.\n3. If, at any time during"
+        },
+        {
+          "pdf_page": 8,
+          "excerpt": "e next Congress unless they are changed as provided in these\nrules.\nRULE VI\nQUORUM—ABSENT SENATORS MAY BE SENT FOR\n1. A quorum shall consist of a majority of the Senators duly cho-\nsen and sworn.\n2. No Senator shall absent himself from the service of the Senate\nwithout leave.\n3. If, at any time during the daily sessions of the Senate, a ques-\nt"
+        },
+        {
+          "pdf_page": 8,
+          "excerpt": "t any time during the daily sessions of the Senate, a ques-\ntion shall be raised by any Senator as to the presence of a quorum,\nthe Presiding Officer shall forthwith direct the Secretary to call the\nroll and shall announce the result, and these proceedings shall be\nwithout debate.\n4. Whenever upon such roll call it shall be ascertained that a\nq"
+        },
+        {
+          "pdf_page": 10,
+          "excerpt": "ives may be received at any stage of pro-\nceedings, except while the Senate is voting or ascertaining the\npresence of a quorum, or while the Journal is being read, or while\na question of order or a motion to adjourn is pending.\n2. Messages shall be sent to the House of Representatives by the\nSecretary, who shall previously certify the determina"
+        },
+        {
+          "pdf_page": 12,
+          "excerpt": "ate upon the passage of a bill or joint\nresolution shall be submitted to the Senate for agreement thereto\nuntil after a quorum call ordered for the purpose by the Presiding\nOfficer, it shall be disclosed that a quorum of the Senate is present;\nand when a unanimous consent is thus given the same shall oper-\nate as the order of the Senate, but an"
+        }
+      ]
+    },
+    "CLOTURE": {
+      "match_count": 11,
+      "sample_matches": [
+        {
+          "pdf_page": 20,
+          "excerpt": "unless it had been submitted\nin writing to the Journal Clerk by 1 o’clock p.m. on the day fol-\nlowing the filing of the cloture motion if an amendment in the first\ndegree, and unless it had been so submitted at least one hour prior\nto the beginning of the cloture vote if an amendment in the second\ndegree. No dilatory motion, or dilatory amendmen"
+        },
+        {
+          "pdf_page": 20,
+          "excerpt": "f an amendment in the first\ndegree, and unless it had been so submitted at least one hour prior\nto the beginning of the cloture vote if an amendment in the second\ndegree. No dilatory motion, or dilatory amendment, or amendment\nnot germane shall be in order. Points of order, including questions\nof relevancy, and appeals from the decision of the P"
+        },
+        {
+          "pdf_page": 20,
+          "excerpt": "cided without debate.\nAfter no more than thirty hours of consideration of the measure,\nmotion, or other matter on which cloture has been invoked, the\nSenate shall proceed, without any further debate on any question,\nto vote on the final disposition thereof to the exclusion of all\namendments not then actually pending before the Senate at that\ntim"
+        },
+        {
+          "pdf_page": 21,
+          "excerpt": "ielded at least ten minutes, is, if he seeks\nrecognition, guaranteed up to ten minutes, inclusive, to speak only.\nAfter cloture is invoked, the reading of any amendment, includ-\ning House amendments, shall be dispensed with when the proposed\namendment has been identified and has been available in printed\nform at the desk of the Members for not l"
+        },
+        {
+          "pdf_page": 21,
+          "excerpt": "ntified and has been available in printed\nform at the desk of the Members for not less than twenty-four\nhours.\n3.6 If a cloture motion on a motion to proceed to a measure or\nmatter is presented in accordance with this rule and is signed by\n16 Senators, including the Majority Leader, the Minority Leader,\n7 additional Senators not affiliated with"
+        },
+        {
+          "pdf_page": 21,
+          "excerpt": "e Presiding Officer,\nor the clerk at the direction of the Presiding Officer, shall lay the\nmotion before the Senate. If cloture is then invoked on the motion\nto proceed, the question shall be on the motion to proceed, without\nfurther debate.\nRULE XXIII\nPRIVILEGE OF THE FLOOR\n1.7 Other than the Vice President and Senators, no person shall\nbe admi"
+        },
+        {
+          "pdf_page": 37,
+          "excerpt": "33\nof such meeting. The right to make such announcement of consent\nshall have the same priority as the filing of a cloture motion.\n(b) Each meeting of a committee, or any subcommittee thereof,\nincluding meetings to conduct hearings, shall be open to the public,\nexcept that a meeting or series of meetings by a committee or a\nsubcommittee the"
+        },
+        {
+          "pdf_page": 44,
+          "excerpt": "; and\n(3) a motion to authorize the Presiding Officer to appoint\nconferees (or a motion to appoint conferees).\n(b) If a cloture motion is presented on a motion made pursuant\nto subparagraph (a), the motion shall be debatable for no more\nthan 2 hours, equally divided in the usual form, after which the\nPresiding Officer, or the clerk at the direct"
+        }
+      ]
+    },
+    "RULE_XXII": {
+      "match_count": 4,
+      "sample_matches": [
+        {
+          "pdf_page": 8,
+          "excerpt": "4\n(b) Whenever the Senate is proceeding under paragraph 2 of rule\nXXII, the reading of the Journal shall be dispensed with and shall\nbe considered approved to date.\n(c) The proceedings of the Senate shall be briefly and accurately\nstated on the Journal. Messages of the President in full; t"
+        },
+        {
+          "pdf_page": 19,
+          "excerpt": "luding the confidentiality of infor-\nmation shall apply to any information and to the conduct of any\ndebate transacted.\nRULE XXII\nPRECEDENCE OF MOTIONS\n1. When a question is pending, no motion shall be received but—\nTo adjourn.\nTo adjourn to a day certain, or that when the Senate adjourn\nit shall be to a day certain.\nTo take a recess.\nTo proceed t"
+        },
+        {
+          "pdf_page": 76,
+          "excerpt": "72\n(2) Notwithstanding the provisions of rule XXII of the Stand-\ning Rules of the Senate, to ensure that any cloture motion\nshall be offered for the purpose of bringing to a close debate,\nin no case shall it be in order for any cloture motion to be pre-\nsented on an ame"
+        },
+        {
+          "pdf_page": 76,
+          "excerpt": "e pre-\nsented on an amendable item during its first 12 hours of Sen-\nate debate: Provided, That all other provisions of rule XXII re-\nmain in status quo.\nSEC. 4. It is the sense of the Senate that both Leaders shall seek\nto attain an equal balance of the interests of the two parties when\nscheduling and debating legislative and executive business g"
+        }
+      ]
+    },
+    "RULE_XXV": {
+      "match_count": 14,
+      "sample_matches": [
+        {
+          "pdf_page": 23,
+          "excerpt": "otherwise ordered, shall be only to fill\nup the number of members of the committee, and the election of\na new chairman.\nRULE XXV\nSTANDING COMMITTEES\n1. The following standing committees shall be appointed at the\ncommencement of each Congress, and shall continue and have the\npower to act until their successors are appointed, with leave to re-\nport"
+        },
+        {
+          "pdf_page": 28,
+          "excerpt": "Security and\nGovernmental Affairs shall be treated as the Committee on Governmental Affairs listed under\nparagraph 2 of rule XXV of the Standing Rules of the Senate for purposes of the Standing Rules\nof the Senate.’’ The resolution also modified the jurisdiction of the Committee. However, the\nStanding Rules were not amended.\nRelations shall be re"
+        },
+        {
+          "pdf_page": 33,
+          "excerpt": ", 108–2, Oct. 9, 2004, the Select Committee on Intelligence shall\nbe treated as a committee listed under paragraph 2 of rule XXV of the Standing Rules of the\nSenate for purposes of the Standing Rules of the Senate. However, the resolution did not amend\nthe Standing Rules of the Senate.\n24 As amended by S. Res. 448, 96–2, Dec. 11, 1980; S. Res. 88"
+        },
+        {
+          "pdf_page": 35,
+          "excerpt": "Jan. 4, 1995, and S. Res. 27 and 29, Jan. 5, 1995. In\nsubsequent Congresses, committee assignments made notwithstanding Rule XXV.\n27 As amended by S. Res. 281, 96–2, Mar. 11, 1980, effective Feb. 28, 1981.\n28 Pursuant to 2 U.S.C. 4331, the Committee on Rules and Administration issues ‘‘Regulations\nGoverning Rates Payable to Commercial Reporting F"
+        },
+        {
+          "pdf_page": 75,
+          "excerpt": "71\nSELECT STANDING ORDERS\nSENATE PROCEDURE FOR THE 117TH CONGRESS\nSECTION 1. Notwithstanding the provisions of rule XXV of the\nStanding Rules of the Senate, or any other provision of the Stand-\ning Rules or Standing Orders of the Senate—\n(1) the committees of the Senate, including joint committees\nand special committees, for the 117th Co"
+        },
+        {
+          "pdf_page": 82,
+          "excerpt": "Select Committee shall select\na chairman or a vice chairman from among its members. For pur-\nposes of paragraph 4 2 of rule XXV of the Standing Rules of the\nSenate, service of a Senator as a member or chairman of the Select\nCommittee shall not be taken into account.\n(b) Vacancies in the membership of the Select Committee shall\nnot affect the aut"
+        },
+        {
+          "pdf_page": 89,
+          "excerpt": "the same time serve as\nchairman or ranking minority member of any other committee re-\nferred to in paragraph 4(e)(1) of rule XXV of the Standing Rules\nof the Senate.\n(c) The select Committee may be organized into subcommittees.\nEach subcommittee shall have a chairman and a vice chairman\nwho are selected by the Chairman and Vice Chairman of the se"
+        },
+        {
+          "pdf_page": 104,
+          "excerpt": "curity and Governmental Affairs shall be treated as the Com-\nmittee on Governmental Affairs listed under paragraph 2 of\nrule XXV of the Standing Rules of the Senate for purposes of\nthe Standing Rules of the Senate.\n(b) INTELLIGENCE.—The Select Committee on Intelligence\nshall be treated as a committee listed under paragraph 2 of\nrule XXV of the St"
+        }
+      ]
+    },
+    "RULE_XXVI": {
+      "match_count": 8,
+      "sample_matches": [
+        {
+          "pdf_page": 17,
+          "excerpt": "ee on Appro-\npriations) has reported any measure, by action taken in conformity\nwith the requirements of paragraph 7 of rule XXVI, no point of\norder shall lie with respect to that measure on the ground that\nhearings upon that measure by the committee were not conducted\nin accordance with the provisions of paragraph 4 of rule XXVI.\n5.4 Any measure"
+        },
+        {
+          "pdf_page": 17,
+          "excerpt": "that\nhearings upon that measure by the committee were not conducted\nin accordance with the provisions of paragraph 4 of rule XXVI.\n5.4 Any measure or matter reported by any standing committee\nshall not be considered in the Senate unless the report of that com-\nmittee upon that measure or matter has been available to Members\nfor at least two calend"
+        },
+        {
+          "pdf_page": 35,
+          "excerpt": "ees unless otherwise specified.\nbers of the Committee on Governmental Affairs is initially com-\npleted.26\n*\n*\n*\n*\n*\n*\n*\nRULE XXVI\nCOMMITTEE PROCEDURE\n1.27 Each standing committee, including any subcommittee of\nany such committee, is authorized to hold such hearings, to sit and\nact at such times and places during the sessions, recesses, and ad-\njou"
+        },
+        {
+          "pdf_page": 43,
+          "excerpt": "ppointed to assist minority members of com-\nmittees pursuant to authority of a resolution described in para-\ngraph 9 of rule XXVI or other Senate resolution shall be accorded\nequitable treatment with respect to the fixing of salary rates, the\nassignment of facilities, and the accessibility of committee records.\n2. The minority shall receive fair c"
+        },
+        {
+          "pdf_page": 43,
+          "excerpt": "nsideration in the appoint-\nment of staff personnel pursuant to authority of a resolution de-\nscribed in paragraph 9 of rule XXVI.\n3. The staffs of committees (including personnel appointed pursu-\nant to authority of a resolution described in paragraph 9 of rule\nXXVI or other Senate resolution) should reflect the relative number\nof majority and mi"
+        },
+        {
+          "pdf_page": 43,
+          "excerpt": "staffs of committees (including personnel appointed pursu-\nant to authority of a resolution described in paragraph 9 of rule\nXXVI or other Senate resolution) should reflect the relative number\nof majority and minority members of committees. A majority of the\nminority members of any committee may, by resolution, request\nthat at least one-third of a"
+        },
+        {
+          "pdf_page": 105,
+          "excerpt": "ee consists\nof nine Senators.\n(2) 8 For purposes of paragraph 1 of rule XXV; paragraphs 1,\n7(a)(1)–(2), 9, and 10(a) of rule XXVI; and paragraphs 1(a)–(d), and\n2 (a) and (d) of rule XXVII of the Standing Rules of the Senate; and\nfor purposes of section 202 (i) and (j) of the Legislative Reorganiza-\ntion Act of 1946, the special committee shall be"
+        },
+        {
+          "pdf_page": 108,
+          "excerpt": "each\nmeeting\nof\nsuch\ncommittee\nor\nsub-\ncommittee, including the time period or periods (as prescribed in\nparagraph 6 of rule XXVI 13 of the Standing Rules of the Senate),\nthe place, and the purpose of such meeting. The Senate members\nof any joint committee of the Congress or of a subcommittee thereof\nshall cause notice to be given to the office de"
+        }
+      ]
+    }
+  },
+  "content_equivalence_adjudicated": false,
+  "post_2022_amendments_verified": false,
+  "current_governing_version_verified": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

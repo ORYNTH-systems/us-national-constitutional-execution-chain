@@ -1,0 +1,210 @@
+{
+  "step": "191A-91-C",
+  "classification": "ALLOCATION_CANDIDATE_ADJUDICATION",
+  "source_sha256": {
+    "statutory_finding": "FA56FD1026E19C7907B41C27D4093DD074F1138E3ED5CA7A8E5F507C849AF6D2",
+    "commerce_chronology": "E96971E303AD5CD42368D6F56934E9163B42D1F1CE0AB0C7463F727EB356CFB2",
+    "nist_budget": "7201E3DDC648CFF754645767BF5C4D340E7642B0748F5DEA22C2899F35B47965",
+    "commerce_afr": "6BC704F368EABCC2FD27C6605CF9071B347B2ED9D5C4F1D5D1395FBCAC0E31F6"
+  },
+  "verified_source_anchors": [
+    {
+      "id": "COST_ESTIMATE",
+      "document": "nist_budget",
+      "pdf_page": 56,
+      "page_text_sha256": "4CF714FAD5F7407F3D5648BE0BF811484EA05E1185C58AB31898677A54D01412",
+      "anchor": "102 (a)(4)(A)(ii)",
+      "excerpt": "iated $50 billion to the Department of Commerce through the Creating Helpful Incentives to Produce Semiconductors (CHIPS) for America Fund to implement the semiconductor programs. Requirement Section 102 (a)(4)(A)(ii) of the Act requires submission to Congress of detailed account, program, and project allocations of the full amount made available for the CHIPS for America Fund for fiscal year (FY) 2026, as part of the annual budget submission of the President under section 1105(a) of title 31, United States code. The President delegated to the Secretary of Commerce the authority to submit this cost estimate to the Congress by Presidential Memorandum signed on",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "PRESIDENTIAL_MEMORANDUM",
+      "document": "nist_budget",
+      "pdf_page": 56,
+      "page_text_sha256": "4CF714FAD5F7407F3D5648BE0BF811484EA05E1185C58AB31898677A54D01412",
+      "anchor": "August 9, 2022",
+      "excerpt": "r section 1105(a) of title 31, United States code. The President delegated to the Secretary of Commerce the authority to submit this cost estimate to the Congress by Presidential Memorandum signed on August 9, 2022. This cost estimate fulfills this requirement. Allocation of Amounts Appropriated for FY 2026 The Act appropriated $6.6 billion for FY 2026 to carry out sections 9902 and 9906 of P.L. 116-283, as amended. The Secretary of Commerce has delegated authority to perform the functions and duties necessary to implement section 9902 and 9906 to the Under Secretary of Commerce for Standards and Technology and Director of the National Institute of Standar",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "ALLOCATION_PLAN",
+      "document": "nist_budget",
+      "pdf_page": 56,
+      "page_text_sha256": "4CF714FAD5F7407F3D5648BE0BF811484EA05E1185C58AB31898677A54D01412",
+      "anchor": "allocation plan",
+      "excerpt": " and duties necessary to implement section 9902 and 9906 to the Under Secretary of Commerce for Standards and Technology and Director of the National Institute of Standards and Technology (NIST). The allocation plan includes programmatic expenditures as well as the administrative costs of the programs funded via the Act. Allocations for the funds appropriated for FY 2026 by account, program, and project are detailed below:",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "SECURE_ENCLAVE_324M",
+      "document": "nist_budget",
+      "pdf_page": 57,
+      "page_text_sha256": "27C9FDF194364B260FD32C81EAAD1AD4AFC3BCA2B450CFB5EBD6FAEBFC1DD5DA",
+      "anchor": "324.3 million",
+      "excerpt": "uction capacity for semiconductors to include addressing national security requirements. The Department has determined the amount necessary to fully fund the Secure Enclave award can be covered by a $324.3 million allocation in FY 2026 along with the previous FY 2024 $1.5 billion and FY 2025 $1.5 billion allocations per section 546(a)(1) of Division C of the Consolidated Appropriations Act, 2024 (Public Law 118-42). Consistent with section 102(a)(2)(B)(ii) of the Act, the Department allocates two percent ($100 million) of the amount appropriated for FY 2026 for salaries and expenses, administration, and oversight expenses necessary to carry out section 99",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "SECTION_546",
+      "document": "nist_budget",
+      "pdf_page": 57,
+      "page_text_sha256": "27C9FDF194364B260FD32C81EAAD1AD4AFC3BCA2B450CFB5EBD6FAEBFC1DD5DA",
+      "anchor": "section 546",
+      "excerpt": " amount necessary to fully fund the Secure Enclave award can be covered by a $324.3 million allocation in FY 2026 along with the previous FY 2024 $1.5 billion and FY 2025 $1.5 billion allocations per section 546(a)(1) of Division C of the Consolidated Appropriations Act, 2024 (Public Law 118-42). Consistent with section 102(a)(2)(B)(ii) of the Act, the Department allocates two percent ($100 million) of the amount appropriated for FY 2026 for salaries and expenses, administration, and oversight expenses necessary to carry out section 9902, with $4.0 million to be transferred to the Office of Inspector General for oversight. This funding will support Fede",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "ASSET_CLASSIFICATION",
+      "document": "commerce_afr",
+      "pdf_page": 58,
+      "page_text_sha256": "0F94620D675991F7D251DEC1A2256B8DBF905C986D5F8A0DD7B94E792D014BA3",
+      "anchor": "2.85 billion",
+      "excerpt": "nally, management did not incorporate input from relevant external parties to reach their conclusions. In the Department's draft FY 2025 Consolidated Balance Sheet, Intragovernmental Other Assets of $2.85 billion were misclassified as Intragovernmental Advances and Prepayments. Management corrected the misclassification of Other Assets in its final Consolidated Balance Sheet. \u2022 Although management prepared a documented analysis that supported the fair value determination of warrants received under the Agreement that could result in the acquisition of up to 240 million shares of common stock, they did not incorporate input from a financial specialist or c",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "INTEL_AGREEMENT",
+      "document": "commerce_afr",
+      "pdf_page": 99,
+      "page_text_sha256": "67D256E150B3EB6EEDA9F9B86C6ABC45C1E0031509B999E027EA8736D02CDC82",
+      "anchor": "August 22, 2025",
+      "excerpt": "nvestments asset balance as of the measurement date of September 30, 2025, and is reported in the Department\u2019s Consolidated Statement of Net Cost for FY 2025. (Dollars per share in actual dollars) On August 22, 2025, the Department and the Intel Corporation (Intel) entered into a Warrant and Common Stock Agreement whereby the Intel Corporation requested that the Department make a total of $8.87 billion of disbursements, which includes an acceleration of certain disbursements under an existing Direct Funding Agreement with Intel dated in November 2024 of $5.70 billion and disbursements under the U.S. government\u2019s Secure Enclave program of $3.17 billion. As a",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "SECURE_ENCLAVE_3_17B",
+      "document": "commerce_afr",
+      "pdf_page": 99,
+      "page_text_sha256": "67D256E150B3EB6EEDA9F9B86C6ABC45C1E0031509B999E027EA8736D02CDC82",
+      "anchor": "3.17 billion",
+      "excerpt": "eration of certain disbursements under an existing Direct Funding Agreement with Intel dated in November 2024 of $5.70 billion and disbursements under the U.S. government\u2019s Secure Enclave program of $3.17 billion. As appropriate compensation to the U.S. government and as a condition to the Department\u2019s willingness to permit the disbursements, Intel agreed to issue to the Department in a private placement (a) 433,323,000 shares of common stock, including 158,740,000 shares of common stock initially placed in escrow for the benefit of the Department and to be released as the U.S. government makes disbursements to Intel under the Secure Enclave program at a",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "SEPTEMBER_DISBURSEMENT",
+      "document": "commerce_afr",
+      "pdf_page": 99,
+      "page_text_sha256": "67D256E150B3EB6EEDA9F9B86C6ABC45C1E0031509B999E027EA8736D02CDC82",
+      "anchor": "13.7 million",
+      "excerpt": "er the Direct Funding Agreement, and the Department thereby received 274,583,000 shares of Intel common stock, which equates to a price of $20.74 per share. Further, in September 2025, DOW disbursed $13.7 million to Intel for the Secure Enclave program, and the Department thereby received 684,309 shares of common stock at a price of $20.00 per share. The Department\u2019s investments with Intel and related activity are recorded by NIST under its CHIPS for America Fund. The intragovernmental Other Assets \u2013 Funds Held by a Third Party for Investment balance as of September 30, 2025 of $2.85 billion, included on the Consolidated Balance Sheet, represents NIST fu",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "POST_FY2025_TRANSACTIONS",
+      "document": "commerce_afr",
+      "pdf_page": 100,
+      "page_text_sha256": "4EF76CE88C96815CD1B12C9A1CB5EB100013685AEB923904B364BED9780C91EB",
+      "anchor": "October 27, 2025",
+      "excerpt": " monies to Intel for the Secure Enclave program, and the Department thereby received shares of common stock, at a price of $20.00 per share, as follows. Date Shares Acquired Number of Shares Acquired October 27, 2025 2,436,136 December 8, 2025 188,222 December 30, 2025 1,072,120 Total 3,696,478 Note 9. Other Assets FY 2025 Other than Intragovernmental NTIA-owned Datasets $ 21,317 NIST-owned Greenhouse Gas Data 4,124 General PP&E Permanently Removed but Not Yet Disposed 9 Bibliographic Database, Net 5 Total $ 25,455 Note 10. Non-entity Assets The assets that are not available for use in the Department\u2019s operations, included in the Department\u2019s Consolidated Ba",
+      "status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "POST_FY2025_SHARE_TOTAL",
+      "document": "commerce_afr",
+      "pdf_page": 100,
+      "page_text_sha256": "4EF76CE88C96815CD1B12C9A1CB5EB100013685AEB923904B364BED9780C91EB",
+      "anchor": "3,696,478",
+      "excerpt": "hares of common stock, at a price of $20.00 per share, as follows. Date Shares Acquired Number of Shares Acquired October 27, 2025 2,436,136 December 8, 2025 188,222 December 30, 2025 1,072,120 Total 3,696,478 Note 9. Other Assets FY 2025 Other than Intragovernmental NTIA-owned Datasets $ 21,317 NIST-owned Greenhouse Gas Data 4,124 General PP&E Permanently Removed but Not Yet Disposed 9 Bibliographic Database, Net 5 Total $ 25,455 Note 10. Non-entity Assets The assets that are not available for use in the Department\u2019s operations, included in the Department\u2019s Consolidated Balance Sheet, are summarized below: FY 2025 Intragovernmental Fund Balance with ",
+      "status": "SOURCE_VERIFIED"
+    }
+  ],
+  "candidate_adjudications": [
+    {
+      "id": "ALLOC-001",
+      "claim": "FY2026 CHIPS cost-estimate submission",
+      "status": "SOURCE_VERIFIED_AGENCY_REPRESENTATION",
+      "evidence_ids": [
+        "COST_ESTIMATE",
+        "ALLOCATION_PLAN"
+      ],
+      "legal_effect": "NOT_ADJUDICATED"
+    },
+    {
+      "id": "ALLOC-002",
+      "claim": "August 9, 2022 presidential delegation",
+      "status": "SECONDARY_REFERENCE_ONLY",
+      "evidence_ids": [
+        "PRESIDENTIAL_MEMORANDUM"
+      ],
+      "original_instrument": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "id": "ALLOC-003",
+      "claim": "FY2026 Secure Enclave $324.3 million",
+      "status": "SOURCE_VERIFIED_AGENCY_REPRESENTATION",
+      "evidence_ids": [
+        "SECURE_ENCLAVE_324M",
+        "SECTION_546"
+      ],
+      "effective_allocation_instrument": "UNVERIFIED"
+    },
+    {
+      "id": "ALLOC-004",
+      "claim": "Intel Secure Enclave transaction framework",
+      "status": "SOURCE_VERIFIED_FINANCIAL_REPORT_DISCLOSURE",
+      "evidence_ids": [
+        "INTEL_AGREEMENT",
+        "SECURE_ENCLAVE_3_17B",
+        "SEPTEMBER_DISBURSEMENT",
+        "POST_FY2025_TRANSACTIONS",
+        "POST_FY2025_SHARE_TOTAL"
+      ],
+      "underlying_transaction_documents": "NOT_VERIFIED"
+    },
+    {
+      "id": "ALLOC-005",
+      "claim": "FY2025 asset classification correction",
+      "status": "SOURCE_VERIFIED_AUDIT_DISCLOSURE",
+      "evidence_ids": [
+        "ASSET_CLASSIFICATION"
+      ],
+      "additional_disbursement_inferred": false
+    }
+  ],
+  "unresolved_evidence_requirements": [
+    {
+      "id": "GAP-001",
+      "document": "Original August 9, 2022 presidential memorandum",
+      "status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "id": "GAP-002",
+      "document": "Commerce-to-NIST delegation instrument",
+      "status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "id": "GAP-003",
+      "document": "Dated FY2026 Commerce allocation action",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "GAP-004",
+      "document": "Congressional allocation notification",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "GAP-005",
+      "document": "CHIPS-specific quarterly balance reports",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "GAP-006",
+      "document": "Underlying Intel/DoW transaction and obligation records",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "id": "GAP-007",
+      "document": "Reconciliation of $324.3M and $500M FY2026 figures",
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "GAP-008",
+      "document": "Legal effect of PL119-74 reference to 546(a)(1)(B)",
+      "status": "UNADJUDICATED"
+    }
+  ],
+  "historical_allocation_instrument_verified": false,
+  "statutory_legal_effect_adjudicated": false,
+  "execution_permission_admitted": false,
+  "prior_evidence_modified": false
+}

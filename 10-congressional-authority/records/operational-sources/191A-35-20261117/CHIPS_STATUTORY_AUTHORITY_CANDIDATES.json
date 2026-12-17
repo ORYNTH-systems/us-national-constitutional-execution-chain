@@ -1,0 +1,322 @@
+{
+  "step": "191A-35-R1",
+  "case_id": "US-PL-117-167",
+  "source_pdf_sha256": "D54282D575A016EA573DDFFE5A40177362A3088720582AB750F15A5CD0AE3E65",
+  "enactment_reconstruction_sha256": "5CA80AD711B6A13EE2DB2B8A264D41695954AF830995BBF538C02F1477F4F699",
+  "record_count": 12,
+  "status": "SOURCE_ANCHORED_CANDIDATES_NOT_LEGALLY_ADJUDICATED",
+  "records": [
+    {
+      "provision_id": "CHIPS-PROV-001",
+      "subject": "Commerce semiconductor fund appropriation",
+      "gate_id": "ARTI-GATE-013",
+      "legal_reference_candidate": "Division A, section 102(a)",
+      "actor_candidate": "Department of Commerce",
+      "mechanism": "DIRECT_APPROPRIATION_CANDIDATE",
+      "source_pdf_pages": [
+        8,
+        9
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 8,
+          "matched_phrase": "there is appropriated to the Fund established in subsection (a)(1)",
+          "excerpt": "erce to be used for such purposes, except that amounts transferred to carry out section 9904 of Public Law 116–283 shall remain available until September 30, 2025. (2) APPROPRIATION.— (A) In addition to amounts otherwise available for such purposes, there is appropriated to the Fund established in subsection (a)(1), out of amounts in the Treasury not otherwise appropriated— (i) for fiscal year 2022, $24,000,000,000, to remain available until expended, of which $19,000,000,000 shall be for section 9902 of Public Law 116–283, $2,000,000,000 shall be for subsection (c) of section 9906 of Public Law 116–283, $2,500,000,000 shall be for subsection (d) of section 9906 of Public Law 116– 283, and $500,000,000 shall be for subsections (e) and (f) of section 9906 of Public Law 116–283; (ii) for fiscal year 2023, $7,000,000,000 to remain available until expended, "
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-002",
+      "subject": "Defense semiconductor fund appropriation",
+      "gate_id": "ARTI-GATE-013",
+      "legal_reference_candidate": "Division A, section 102(b)",
+      "actor_candidate": "Department of Defense",
+      "mechanism": "DIRECT_APPROPRIATION_CANDIDATE",
+      "source_pdf_pages": [
+        10
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 10,
+          "matched_phrase": "there is appropriated to the Fund established in subsection (b)(1)",
+          "excerpt": "urposes. Amounts in the Fund or trans- ferred to and merged with accounts within the Department of Defense may not be used for construction of facilities. Time periods. (2) APPROPRIATION.—In addition to amounts otherwise available for such purposes, there is appropriated to the Fund established in subsection (b)(1), out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023, $400,000,000, to remain avail- able until September 30, 2023; (B) for fiscal year 2024, $400,000,000, to remain avail- able until September 30, 2024; (C) for fiscal year 2025, $400,000,000, to remain avail- able until September 30, 2025; (D) for fiscal year 2026, $400,000,000, to remain avail- able until September 30, 2026; and (E) for fiscal year 2027, $400,000,000, to remain avail- able until September 30, 2027. (3) ALLOCATION AUTHORITY.— President. (A) SUB"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-003",
+      "subject": "NSF semiconductor workforce appropriation",
+      "gate_id": "ARTI-GATE-013",
+      "legal_reference_candidate": "Division A, section 102(d)",
+      "actor_candidate": "National Science Foundation",
+      "mechanism": "DIRECT_APPROPRIATION_CANDIDATE",
+      "source_pdf_pages": [
+        13
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 13,
+          "matched_phrase": "there is appropriated to the Fund established in subsection (d)(1)",
+          "excerpt": "es to meet the requirements under section 9906 of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4656). (2) APPROPRIATION.—In addition to amounts otherwise Time period. available for such purposes, there is appropriated to the Fund established in subsection (d)(1), out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023, $25,000,000, to remain avail- able until expended; (B) for fiscal year 2024, $25,000,000, to remain avail- able until expended; (C) for fiscal year 2025, $50,000,000, to remain avail- able until expended; (D) for fiscal year 2026, $50,000,000, to remain avail- able until expended; and (E) for fiscal year 2027, $50,000,000, to remain avail- able until expended. (3) ALLOCATION AUTHORITY.— (A) SUBMISSION OF COST ESTIMATES.—The President President. shall submit t"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-004",
+      "subject": "Semiconductor award restrictions",
+      "gate_id": "ARTI-GATE-014",
+      "legal_reference_candidate": "Amendments to 15 U.S.C. 4652",
+      "actor_candidate": "Secretary of Commerce",
+      "mechanism": "AWARD_CONDITION_CANDIDATE",
+      "source_pdf_pages": [
+        17
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 17,
+          "matched_phrase": "the Secretary may not approve an application",
+          "excerpt": "i) the following: ‘‘(iii) the Secretary shall consider the type of semi- conductor technology produced by the covered entity and whether that semiconductor technology advances the economic and national security interests of the United States; ‘‘(iv) the Secretary may not approve an application, unless the covered entity provides a plan that does not use Federal financial assistance to assist efforts to physically relocate existing facility infrastructure to another jurisdiction within the United States, unless the project is in the interest of the United States; and’’; (E) by redesignating subparagraph (D) as subpara- graph (E); and (F) by inserting after subparagraph (C) the following: ‘‘(D) PRIORITY.—In awarding Federal financial assist- ance to covered entities under this subsection, the Secretary shall— ‘‘(i) give priority to en"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-005",
+      "subject": "Required foreign-expansion agreement",
+      "gate_id": "ARTI-GATE-014",
+      "legal_reference_candidate": "15 U.S.C. 4652(a)(6)(C)",
+      "actor_candidate": "Secretary of Commerce and covered entity",
+      "mechanism": "PRE_AWARD_AGREEMENT_CANDIDATE",
+      "source_pdf_pages": [
+        19
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 19,
+          "matched_phrase": "REQUIRED AGREEMENT",
+          "excerpt": "UG. 9, 2022 136 STAT. 1383 ‘‘(i) has the meaning given the term by the Sec- Consultation. retary, in consultation with the Secretary of Defense and the Director of National Intelligence; and ‘‘(ii) includes front-end semiconductor fabrication. ‘‘(C) REQUIRED AGREEMENT.— ‘‘(i) IN GENERAL.—On or before the date on which Time period. the Secretary awards Federal financial assistance to China. a covered entity under this section, the covered entity shall enter into an agreement with the Secretary speci- fying that, during the 10-year period beginning on the date of the award, subject to clause (ii), the covered entity may not engage in any significant transaction, as defined in the agreement, involving the material expansion of semiconductor manufacturing capacity in the People’s Republic of China or any other "
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-006",
+      "subject": "Violation and recovery process",
+      "gate_id": "ARTI-GATE-014",
+      "legal_reference_candidate": "15 U.S.C. 4652(a)(6)(C)",
+      "actor_candidate": "Secretary of Commerce",
+      "mechanism": "ENFORCEMENT_CANDIDATE",
+      "source_pdf_pages": [
+        20,
+        21
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 20,
+          "matched_phrase": "FAILURE BY THE COVERED ENTITY TO CEASE OR REMEDY",
+          "excerpt": "ed entity tangible proof that the planned significant transaction has ceased or been abandoned; and Time period. ‘‘(II) provide the covered entity 45 days to produce and provide to the Secretary the tangible proof described in subclause (I). ‘‘(iii) FAILURE BY THE COVERED ENTITY TO CEASE OR REMEDY THE ACTIVITY.—Subject to clause (iv), if a covered entity fails to remedy a violation as set forth under clause (ii), the Secretary shall recover the full amount of the Federal financial assistance provided to the covered entity under this section. Consultation. ‘‘(iv) MITIGATION.—If the Secretary, in consultation Determination. with the Secretary of Defense and the Director of National Intelligence, determines that a covered entity planning a significant transaction that would violate the agreement required under subparagraph (C)(i) could tak"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-007",
+      "subject": "Mature-node funding authorization",
+      "gate_id": "ARTI-GATE-013",
+      "legal_reference_candidate": "15 U.S.C. 4652(e)(6)",
+      "actor_candidate": "Secretary of Commerce",
+      "mechanism": "AUTHORIZATION_OF_APPROPRIATIONS_CANDIDATE",
+      "source_pdf_pages": [
+        22
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 22,
+          "matched_phrase": "AUTHORIZATION OF APPROPRIATIONS",
+          "excerpt": "ederal financial assistance to covered entities under this subsection, the Secretary shall give priority to covered entities that support the resiliency of semiconductor supply chains for critical manufacturing industries in the United States. ‘‘(6) AUTHORIZATION OF APPROPRIATIONS.—There are authorized to be appropriated to the Secretary to carry out this subsection $2,000,000,000, which shall remain available until expended. Applicability. ‘‘(f) CONSTRUCTION PROJECTS.—Section 602 of the Public Works and Economic Development Act of 1965 (42 U.S.C. 3212) shall apply to a construction project that receives financial assistance from the Secretary under this section. ‘‘(g) LOANS AND LOAN GUARANTEES.— ‘‘(1) IN GENERAL.—Subject to the requirements of subsection (a) and this subsection, the Secretary may make or guarantee loan"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-008",
+      "subject": "Loan and guarantee advance budget authority",
+      "gate_id": "ARTI-GATE-013",
+      "legal_reference_candidate": "15 U.S.C. 4652(g)(7)",
+      "actor_candidate": "Secretary of Commerce",
+      "mechanism": "LOAN_BUDGET_CONDITION_CANDIDATE",
+      "source_pdf_pages": [
+        23
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 23,
+          "matched_phrase": "ADVANCED BUDGET AUTHORITY",
+          "excerpt": "mination. under this subsection, unless the Secretary determines that— ‘‘(A) the lender is responsible; and ‘‘(B) adequate provision is made for servicing the loan on reasonable terms and protecting the financial interest of the United States. ‘‘(7) ADVANCED BUDGET AUTHORITY.—New loans may not be obligated and new loan guarantees may not be committed to under this subsection, unless appropriations of budget authority to cover the costs of such loans and loan guarantees are made in advance in accordance with section 504(b) of the Federal Credit Reform Act of 1990 (2 U.S.C. 661c(b)). ‘‘(8) CONTINUED OVERSIGHT.—The loan agreement for a loan guaranteed under this subsection shall provide that no provi- sion of the loan agreement may be amended of waived without the consent of the Secretary. ‘‘(h) OVERSIGHT.—Not later "
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-009",
+      "subject": "Inspector General audit",
+      "gate_id": "ARTI-GATE-015",
+      "legal_reference_candidate": "15 U.S.C. 4652(h)",
+      "actor_candidate": "Commerce Inspector General",
+      "mechanism": "OVERSIGHT_DUTY_CANDIDATE",
+      "source_pdf_pages": [
+        23,
+        24
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 23,
+          "matched_phrase": "Inspector Audit. General of the Department of Commerce shall audit",
+          "excerpt": "ection shall provide that no provi- sion of the loan agreement may be amended of waived without the consent of the Secretary. ‘‘(h) OVERSIGHT.—Not later than 4 years after disbursement Deadline. of the first financial award under subsection (a), the Inspector Audit. General of the Department of Commerce shall audit the program Assessments. under this section to assess— ‘‘(1) whether the eligibility requirements for covered entities receiving financial assistance under the program are met; ‘‘(2) whether eligible entities use the financial assistance received under the program in accordance with the require- ments of this section; ‘‘(3) whether the covered entities receiving financial assist- ance under this program have carried out the commitments made to worker and community investment under subsection (a)(2)(B)(ii)(II) by the target date for completion "
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-010",
+      "subject": "Additional Commerce agreement powers",
+      "gate_id": "ARTI-GATE-019",
+      "legal_reference_candidate": "15 U.S.C. 4659",
+      "actor_candidate": "Secretary of Commerce",
+      "mechanism": "STATUTORY_POWER_CANDIDATE",
+      "source_pdf_pages": [
+        25
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 25,
+          "matched_phrase": "SEC. 9909. ADDITIONAL AUTHORITIES",
+          "excerpt": "sistance under this section.’’. (d) ADDITIONAL AUTHORITIES.—Division H of title XCIX of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4651 et seq.) is amended by adding at the end the following: ‘‘SEC. 9909. ADDITIONAL AUTHORITIES. 15 USC 4659. ‘‘(a) IN GENERAL.—In carrying out the responsibilities of the Department of Commerce under this division, the Secretary may— ‘‘(1) enter into agreements, including contracts, grants and Contracts. cooperative agreements, and other transactions as may be nec- Grants. essary and on such terms as the Secretary considers appro- priate; ‘‘(2) make advance payments under agreements and other Payments. transactions authorized under paragraph (1) without regard to section 3324 of title 31, United States Code; ‘‘(3) require a person or ot"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-011",
+      "subject": "APA exclusions for specified Secretary functions",
+      "gate_id": "ARTI-GATE-016",
+      "legal_reference_candidate": "Amendments to 15 U.S.C. 4652",
+      "actor_candidate": "Secretary of Commerce",
+      "mechanism": "PROCEDURAL_EXCLUSION_CANDIDATE",
+      "source_pdf_pages": [
+        18
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 18,
+          "matched_phrase": "FUNCTIONS OF THE SECRETARY",
+          "excerpt": "er public notice and an opportunity for comment and if applicable and nec- essary, shall issue a public notice identifying any addi- tional semiconductor technology included in the meaning of the term ‘legacy semiconductor’ under clause (i). ‘‘(iii) FUNCTIONS OF THE SECRETARY.—The func- tions of the Secretary under this paragraph shall not be subject to sections 551, 553 through 559, and 701 through 706 of title 5, United States Code. ‘‘(iv) CONSULTATION.—In carrying out clause (ii), the Secretary shall consult with the Director of National Intelligence and the Secretary of Defense. ‘‘(v) CONSIDERATIONS.—In carrying out clause (ii), the Secretary shall consider— ‘‘(I) state-of-the-art semiconductor technologies in the United States and internationally, including in foreign countries of concern; and ‘‘(II) consisten"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "provision_id": "CHIPS-PROV-012",
+      "subject": "Congressional notification following violation",
+      "gate_id": "ARTI-GATE-015",
+      "legal_reference_candidate": "15 U.S.C. 4652(a)(6)",
+      "actor_candidate": "Secretary of Commerce",
+      "mechanism": "NOTIFICATION_DUTY_CANDIDATE",
+      "source_pdf_pages": [
+        20,
+        21
+      ],
+      "source_matches": [
+        {
+          "pdf_page": 20,
+          "matched_phrase": "congressional notification",
+          "excerpt": " Secretary: ‘‘(I) Information relevant to any administrative or judicial action or proceeding. ‘‘(II) Information that a covered entity has con- sented to be disclosed to third parties. ‘‘(III) Information necessary to fulfill the requirement of the congressional notification under subparagraph (H). Deadline. ‘‘(H) CONGRESSIONAL NOTIFICATION.—Not later than 60 days after the date on which the Secretary finds a violationPUBLAWS with LAP5T8D0R2PROD on dkrause VerDate Sep 11 2014 13:57 Sep 27, 2022 Jkt 029139 PO 00167 Frm 00020 Fmt 6580 Sfmt 6581 E:\\PUBLAW\\PUBL167.117 PUBL167"
+        },
+        {
+          "pdf_page": 20,
+          "matched_phrase": "CONGRESSIONAL NOTIFICATION",
+          "excerpt": "icial action or proceeding. ‘‘(II) Information that a covered entity has con- sented to be disclosed to third parties. ‘‘(III) Information necessary to fulfill the requirement of the congressional notification under subparagraph (H). Deadline. ‘‘(H) CONGRESSIONAL NOTIFICATION.—Not later than 60 days after the date on which the Secretary finds a violationPUBLAWS with LAP5T8D0R2PROD on dkrause VerDate Sep 11 2014 13:57 Sep 27, 2022 Jkt 029139 PO 00167 Frm 00020 Fmt 6580 Sfmt 6581 E:\\PUBLAW\\PUBL167.117 PUBL167"
+        }
+      ],
+      "source_anchor_found": true,
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "actor_delegation_verified": false,
+      "specific_transaction_verified": false,
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "current_law_review_complete": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

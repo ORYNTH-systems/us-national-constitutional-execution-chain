@@ -1,0 +1,42 @@
+{
+  "manifest_type": "NCEC_FRESH_SOURCE_ACQUISITION",
+  "manifest_created_at_utc": "2026-11-17T14:11:59.066653+00:00",
+  "historical_2026_09_22_records": "preserved_unmodified",
+  "historical_digest_discrepancies": "unresolved",
+  "source_count": 3,
+  "sources": [
+    {
+      "source": "constitution",
+      "canonical_locator": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "artifact_file": "constitution.html",
+      "bytes": 70555,
+      "sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "saved_bytes_integrity": "verified",
+      "content_marker_check": "passed",
+      "official_source_review": "pending",
+      "legal_interpretation": "not_performed"
+    },
+    {
+      "source": "bill-of-rights",
+      "canonical_locator": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+      "artifact_file": "bill-of-rights.html",
+      "bytes": 47259,
+      "sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "saved_bytes_integrity": "verified",
+      "content_marker_check": "passed",
+      "official_source_review": "pending",
+      "legal_interpretation": "not_performed"
+    },
+    {
+      "source": "amendments-11-27",
+      "canonical_locator": "https://www.archives.gov/founding-docs/amendments-11-27",
+      "artifact_file": "amendments-11-27.html",
+      "bytes": 57662,
+      "sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "saved_bytes_integrity": "verified",
+      "content_marker_check": "passed",
+      "official_source_review": "pending",
+      "legal_interpretation": "not_performed"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+﻿{
+    "step":  "191A-2R",
+    "created_utc":  "2026-11-17T19:49:58.1913427Z",
+    "original_manifest_sha256":  "568209080DC5333CBB76A64DBAB643BBA92BF4FEFC72BDAC95B1E48CBBD485E0",
+    "constitutional_matrix_sha256":  "C3CE9470B96D059184C7C577F94565668DB98497CC11B095EA13CE11485F21D7",
+    "sources":  [
+                    {
+                        "source_id":  "HOUSE-RULES",
+                        "source_url":  "https://rules.house.gov/",
+                        "filename":  "house-rules-source.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "E4F4F0DCA1320791A7DE152DF69BDD52B6A5B11F15C2456B32984917041101F7",
+                        "bytes":  56700,
+                        "error":  null,
+                        "authenticity_verified":  false,
+                        "governing_version_verified":  false,
+                        "legal_review_complete":  false,
+                        "authority_admitted":  false
+                    },
+                    {
+                        "source_id":  "HOUSE-COMMITTEES",
+                        "source_url":  "https://www.house.gov/committees",
+                        "filename":  "house-committees-source.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "D59B5E89BB94C92109713882292F075B7217D70C232024AA64F2123AF599E0A6",
+                        "bytes":  31397,
+                        "error":  null,
+                        "authenticity_verified":  false,
+                        "governing_version_verified":  false,
+                        "legal_review_complete":  false,
+                        "authority_admitted":  false
+                    },
+                    {
+                        "source_id":  "SENATE-RULES",
+                        "source_url":  "https://www.senate.gov/about/powers-procedures/rules-procedures.htm",
+                        "filename":  "senate-rules-source.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "A45DF8A372F889EEB6C4EE241A617CBE5D9ECC7354BFDBD3945552E275E30214",
+                        "bytes":  25835,
+                        "error":  null,
+                        "authenticity_verified":  false,
+                        "governing_version_verified":  false,
+                        "legal_review_complete":  false,
+                        "authority_admitted":  false
+                    },
+                    {
+                        "source_id":  "SENATE-COMMITTEES",
+                        "source_url":  "https://www.senate.gov/committees/",
+                        "filename":  "senate-committees-source.html",
+                        "status":  "ACQUIRED_UNADJUDICATED",
+                        "sha256":  "462F050CE817EE91A8C1261311208AA3BC0889117BD633A2C1EDE920D401DF1F",
+                        "bytes":  46036,
+                        "error":  null,
+                        "authenticity_verified":  false,
+                        "governing_version_verified":  false,
+                        "legal_review_complete":  false,
+                        "authority_admitted":  false
+                    },
+                    {
+                        "source_id":  "CONGRESS-LEGISLATION",
+                        "source_url":  "https://www.congress.gov/legislative-process",
+                        "filename":  "legislative-process-source.html",
+                        "status":  "NOT_ACQUIRED",
+                        "sha256":  null,
+                        "bytes":  null,
+                        "error":  "The remote server returned an error: (403) Forbidden.",
+                        "authenticity_verified":  false,
+                        "governing_version_verified":  false,
+                        "legal_review_complete":  false,
+                        "authority_admitted":  false
+                    }
+                ],
+    "canonical_promotion":  false,
+    "execution_permission_admitted":  false
+}

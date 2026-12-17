@@ -1,0 +1,30 @@
+{
+  "policy_version": "1.0.0",
+  "archive_root": "evidence/historical",
+  "hash_algorithm": "SHA256",
+  "digest_encoding": "UPPERCASE_HEX",
+  "source_identity": {
+    "unique_source_id_required": true,
+    "relative_archive_path_required": true,
+    "absolute_paths_allowed": false,
+    "path_traversal_allowed": false,
+    "symlink_escape_allowed": false
+  },
+  "integrity": {
+    "recompute_archived_source_digest": true,
+    "require_exact_passage_reproduction": true,
+    "require_source_provenance": true,
+    "hash_match_does_not_establish_authenticity": true
+  },
+  "historical_analysis": {
+    "chronology_requires_documented_dates": true,
+    "textual_similarity_does_not_establish_causation": true,
+    "source_admission_does_not_establish_causation": true,
+    "independence_requires_explicit_review": true
+  },
+  "authority_boundary": {
+    "declaration_is_binding_execution_authority": false,
+    "historical_evidence_grants_legal_authority": false,
+    "canonical_adjudication_promotion_allowed": false
+  }
+}

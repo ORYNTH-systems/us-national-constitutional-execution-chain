@@ -1,0 +1,91 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2O",
+  "created_utc": "2026-11-17T18:30:49.514686+00:00",
+  "investigation_type": "PUBLIC_DIGITAL_ARCHIVAL_LOCATOR_DISCOVERY",
+  "target": {
+    "congress": 79,
+    "bill": "S. 7",
+    "public_law": "79-404",
+    "approval_date": "1946-06-11",
+    "citation": "60 Stat. 237",
+    "instrument": "Original signed enrolled act"
+  },
+  "confirmed_collection": {
+    "custodian": "National Archives and Records Administration",
+    "record_group": "11",
+    "collection": "Original enrolled acts and resolutions",
+    "microfilm_publication": "M1326",
+    "microfilm_coverage": "1893-1956"
+  },
+  "item_level_locator": {
+    "national_archives_identifier": "NOT_IDENTIFIED",
+    "series_item_identifier": "NOT_IDENTIFIED",
+    "microfilm_roll": "NOT_IDENTIFIED",
+    "frame_or_image": "NOT_IDENTIFIED",
+    "box_or_folder": "NOT_IDENTIFIED",
+    "digitized_original_url": null,
+    "exact_instrument_match": false
+  },
+  "public_source_findings": [
+    {
+      "source": "NARA Guide to Senate Records, Chapter 1",
+      "url": "https://www.archives.gov/legislative/guide/senate/chapter-01.html",
+      "finding": "RG 11 original enrolled acts; M1326 covers 1893-1956",
+      "evidence_level": "COLLECTION_LEVEL"
+    },
+    {
+      "source": "NARA Records of U.S. Congress and Signed Laws",
+      "url": "https://www.archives.gov/legislative/research/getting-started/signed-laws",
+      "finding": "Original signed laws are held by the RG 11 custodial unit",
+      "evidence_level": "CUSTODY_GUIDANCE"
+    },
+    {
+      "source": "NARA Buying Microfilm",
+      "url": "https://www.archives.gov/research/order/microfilm",
+      "finding": "Roll identification is needed for digitized microfilm orders",
+      "evidence_level": "ACCESS_GUIDANCE"
+    },
+    {
+      "source": "NARA Guide to House Records, RG 233",
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/233.html",
+      "finding": "House Committee on Enrolled Bills records extend through the 79th Congress",
+      "evidence_level": "SECONDARY_LOCATOR_LEAD"
+    },
+    {
+      "source": "NARA Guide to Senate Records, Chapter 17",
+      "url": "https://www.archives.gov/legislative/guide/senate/chapter-17.html",
+      "finding": "No Senate Committee on Enrolled Bills records for the 77th-79th Congresses",
+      "evidence_level": "SERIES_AVAILABILITY"
+    }
+  ],
+  "search_outcome": {
+    "public_search_item_match": "NOT_ESTABLISHED",
+    "exact_roll_identification": "NOT_ESTABLISHED",
+    "original_instrument_download": "NOT_ACQUIRED",
+    "absence_from_archives_proven": false,
+    "digital_accessibility": "UNDETERMINED"
+  },
+  "next_action": {
+    "type": "TARGETED_NARA_RG11_REFERENCE_REQUEST",
+    "recipient": "archives1reference@nara.gov",
+    "request_sent": false,
+    "questions": [
+      "Identify the exact RG 11 item or archival locator for S. 7, 79th Congress, Public Law 79-404.",
+      "Confirm whether the instrument is included in M1326 and identify the roll and frame if applicable.",
+      "Confirm whether a digital image of the original signed instrument exists.",
+      "Identify available reproduction procedures and any fees.",
+      "Identify how to inspect the original signatures, presidential approval marking, and complete enrolled text."
+    ]
+  },
+  "limitations": {
+    "collection_identification_is_not_item_identification": true,
+    "published_statute_is_not_original_signed_instrument": true,
+    "complete_enrolled_text_comparison": "NOT_CERTIFIED",
+    "independent_original_approval_verification": "PENDING"
+  },
+  "legal_boundary": {
+    "published_statute_validity_disputed": false,
+    "repository_execution_permission_admitted": false
+  },
+  "r2n_baseline_sha256": "214634932e40598f1b0800ff25e813efd369118fd694f61ffb4b095562914cbb"
+}

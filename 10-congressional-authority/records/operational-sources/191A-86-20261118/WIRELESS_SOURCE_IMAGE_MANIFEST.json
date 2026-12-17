@@ -1,0 +1,18 @@
+{
+  "step": "191A-86",
+  "classification": "SOURCE_IMAGE_FOR_MANUAL_VERIFICATION",
+  "source_pdf": "congressional-record-2022-12-20-senate.pdf",
+  "source_pdf_sha256": "5EF71229D84813F0EC0D93549497FA403D57FEF838DB2DEB658161E447432D3F",
+  "source_pdf_page": 114,
+  "printed_congressional_record_page": "S7900",
+  "allocation_register_sha256": "B36A4B418AFCB4D97AB142794F4A9F5F264A0F964B34FB2C94DA12D2B9F9A8B1",
+  "image_filename": "WIRELESS_FY2023_S7900_PAGE.png",
+  "image_sha256": "D49C2C077659DA799B13954CD491CA0DEC1206F3BE7BD1F639EA73745CAADB3B",
+  "render_scale": 2.5,
+  "raw_extraction_token": "$1,1330,000",
+  "raw_total_token": "$1,350,000",
+  "visual_adjudication": "PENDING_MANUAL_REVIEW",
+  "normalized_program_amount": null,
+  "execution_permission_admitted": false,
+  "modifies_prior_evidence": false
+}

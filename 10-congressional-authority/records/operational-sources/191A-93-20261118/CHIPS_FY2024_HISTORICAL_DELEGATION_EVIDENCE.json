@@ -1,0 +1,133 @@
+{
+  "step": "191A-93-E",
+  "record_type": "CHIPS_HISTORICAL_DELEGATION_EVIDENCE",
+  "publication_method": "EXCLUSIVE_CREATE",
+  "source_chain": {
+    "PRIOR_REGISTER": {
+      "path_at_verification": "10-congressional-authority\\records\\operational-sources\\191A-92-20261118\\CHIPS_PRESIDENTIAL_DELEGATION_EVIDENCE_REGISTER.json",
+      "sha256": "C86E5F96A94D12F8CCD0BCD3F860051FAF8783C9BAB715894FBF1A39FA211D3B"
+    },
+    "FY2024_NIST": {
+      "path_at_verification": "C:\\Users\\18177\\Downloads\\NIST-NTIS-FY2024-Congressional-Budget-Submission.pdf",
+      "sha256": "A4111A0E5FC71E6B5168E8E191CACE6BBA9635F3BDD8C635A7F72742CB631C29"
+    },
+    "FY2026_NIST": {
+      "path_at_verification": "C:\\Users\\18177\\Downloads\\NIST-NTIS-FY2026-Congressional-Budget-Submission.pdf",
+      "sha256": "7201E3DDC648CFF754645767BF5C4D340E7642B0748F5DEA22C2899F35B47965"
+    }
+  },
+  "fy2024_evidence": {
+    "document": "NIST FY2024 Congressional Budget Submission",
+    "page_count": 258,
+    "budget_pdf_page": 175,
+    "organization_pdf_page": 7,
+    "budget_page_text_sha256": "794A6D439139BB2D346F5E2370816E31BCBC3FB95F2BF2D84FFB6DCA8B5B53AE",
+    "organization_page_text_sha256": "5CA1D49B67219C65E5464C2CF7C90CEBC06CE358D3482F602B093DC6FDF77FA2",
+    "anchors": [
+      {
+        "id": "FY2024_SECTION_102_I",
+        "pdf_page": 175,
+        "matched_text": "102 (a)(4)(A)(I)",
+        "source_context": " the Department of Commerce through the Creating Helpful Incentives to Produce Semiconductors (CHIPS) for America Fund to implement the semiconductor programs. Requirement Section 102 (a)(4)(A)(I) of the Act requires submission to Congress of detailed account, program, and project allocations of the full amount made available for the CHIPS for America Fund for fiscal year (FY) 2024, as part of the annual budget submission of the President under section 1105(a) of title 31, United States code. The President dele"
+      },
+      {
+        "id": "FY2024_PRESIDENTIAL_MEMORANDUM",
+        "pdf_page": 175,
+        "matched_text": "Presidential Memorandum signed on August 9, 2022",
+        "source_context": "President under section 1105(a) of title 31, United States code. The President delegated to the Secretary of Commerce the authority to submit this cost estimate to the Congress by Presidential Memorandum signed on August 9, 2022. This cost estimate fulfills this requirement. Allocation of Amounts Appropriated for FY 2024 The Act appropriated $6.3 billion for FY 2024 to carry out sections 9902 and 9906 of P.L. 116-283, as amended. The Secretary of Commerce has delegated authority to perform the functions and duties necessary to implement secti"
+      },
+      {
+        "id": "FY2024_COMMERCE_DELEGATION_ASSERTION",
+        "pdf_page": 175,
+        "matched_text": "Secretary of Commerce has delegated authority to perform the functions and duties",
+        "source_context": "this requirement. Allocation of Amounts Appropriated for FY 2024 The Act appropriated $6.3 billion for FY 2024 to carry out sections 9902 and 9906 of P.L. 116-283, as amended. The Secretary of Commerce has delegated authority to perform the functions and duties necessary to implement section 9902 and 9906 to the Undersecretary of Commerce for Standards and Technology and Director of the National Institute of Standards and Technology (NIST) . In FY 2024, the Department will obligate up to $6.3 billion of this funding. These obligations are attributable to programmatic expendi"
+      },
+      {
+        "id": "FY2024_CHIPS_IMPLEMENTATION_SCOPE",
+        "pdf_page": 175,
+        "matched_text": "implement section 9902 and 9906",
+        "source_context": "ion for FY 2024 to carry out sections 9902 and 9906 of P.L. 116-283, as amended. The Secretary of Commerce has delegated authority to perform the functions and duties necessary to implement section 9902 and 9906 to the Undersecretary of Commerce for Standards and Technology and Director of the National Institute of Standards and Technology (NIST) . In FY 2024, the Department will obligate up to $6.3 billion of this funding. These obligations are attributable to programmatic expenditures as well as the administrative costs of "
+      },
+      {
+        "id": "FY2024_REPORTED_APPROPRIATION",
+        "pdf_page": 175,
+        "matched_text": "$6.3 billion",
+        "source_context": "the Congress by Presidential Memorandum signed on August 9, 2022. This cost estimate fulfills this requirement. Allocation of Amounts Appropriated for FY 2024 The Act appropriated $6.3 billion for FY 2024 to carry out sections 9902 and 9906 of P.L. 116-283, as amended. The Secretary of Commerce has delegated authority to perform the functions and duties necessary to implement section 9902 and 9906 to the Undersecretary of Commerce for Standards and Technology and Director of the National Institute of Standa"
+      },
+      {
+        "id": "FY2023_ORGANIZATIONAL_NOTIFICATION_REFERENCE",
+        "pdf_page": 7,
+        "matched_text": "notified Congress of the organizational change on February 13, 2023",
+        "source_context": "NIST-1 Exhibit 2 U.S. DEPARTMENT OF COMMERCE National Institute of Standards and Technology New Organization The Department of Commerce notified Congress of the organizational change on February 13, 2023, and will be implemented in accordance with the FY 2021 NDAA (P.L. 116-283), and the CHIPS Act of 2022 (P.L. 117-167). Under Secretary of DIRECTOR Commerce for Chief of National Technical Standards and Staff Information Service Technology I I I I I CHIPS Program CHIPS R&D Associate Director for Associate Director for "
+      }
+    ],
+    "delegation_assertion": "SOURCE_VERIFIED",
+    "original_delegation_instrument": "UNVERIFIED",
+    "organizational_notification_reference": "SOURCE_VERIFIED",
+    "underlying_notification": "UNVERIFIED"
+  },
+  "fy2026_comparison": {
+    "pdf_page": 56,
+    "page_text_sha256": "4CF714FAD5F7407F3D5648BE0BF811484EA05E1185C58AB31898677A54D01412",
+    "anchors": [
+      {
+        "id": "FY2026_SECTION_102_II",
+        "pdf_page": 56,
+        "matched_text": "102 (a)(4)(A)(ii)",
+        "source_context": " the Department of Commerce through the Creating Helpful Incentives to Produce Semiconductors (CHIPS) for America Fund to implement the semiconductor programs. Requirement Section 102 (a)(4)(A)(ii) of the Act requires submission to Congress of detailed account, program, and project allocations of the full amount made available for the CHIPS for America Fund for fiscal year (FY) 2026, as part of the annual budget submission of the President under section 1105(a) of title 31, United States code. The President dele"
+      },
+      {
+        "id": "FY2026_COMMERCE_DELEGATION_ASSERTION",
+        "pdf_page": 56,
+        "matched_text": "Secretary of Commerce has delegated authority to perform the functions and duties",
+        "source_context": "this requirement. Allocation of Amounts Appropriated for FY 2026 The Act appropriated $6.6 billion for FY 2026 to carry out sections 9902 and 9906 of P.L. 116-283, as amended. The Secretary of Commerce has delegated authority to perform the functions and duties necessary to implement section 9902 and 9906 to the Under Secretary of Commerce for Standards and Technology and Director of the National Institute of Standards and Technology (NIST). The allocation plan includes programmatic expenditures as well as the administrative costs of the programs funded via the Act. Allocati"
+      }
+    ],
+    "fy2024_reference": "102(a)(4)(A)(i)",
+    "fy2026_reference": "102(a)(4)(A)(ii)",
+    "documentary_difference": "SOURCE_VERIFIED",
+    "statutory_explanation": "NOT_ADJUDICATED",
+    "legal_effect": "UNADJUDICATED"
+  },
+  "acquisition_queue": [
+    {
+      "id": "AUTH-001",
+      "document": "Original Commerce-to-NIST CHIPS delegation instrument",
+      "required_fields": [
+        "issuing_official",
+        "recipient",
+        "signature",
+        "effective_date",
+        "delegated_functions",
+        "limitations",
+        "redelegation_terms"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "AUTH-002",
+      "document": "February 13, 2023 congressional organizational notification",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "AUTH-003",
+      "document": "Dated FY2026 Commerce allocation instrument",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "AUTH-004",
+      "document": "Applicable FY2026 congressional allocation notification",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "findings": {
+    "fy2024_original_source": "SOURCE_VERIFIED",
+    "historical_delegation_assertion": "SOURCE_VERIFIED",
+    "original_signed_delegation": "UNVERIFIED",
+    "underlying_2023_notification": "UNVERIFIED",
+    "historical_allocation_instrument": "UNVERIFIED",
+    "legal_effect": "UNADJUDICATED",
+    "execution_permission": false
+  },
+  "earlier_evidence_modified": false
+}

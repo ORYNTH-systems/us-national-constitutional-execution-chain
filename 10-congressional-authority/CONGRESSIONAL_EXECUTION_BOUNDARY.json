@@ -1,0 +1,14 @@
+{
+  "policy_version": "0.1.0",
+  "declaration_independent_binding_authority": false,
+  "bill_of_rights_part_of_constitution": true,
+  "constitutional_amendments_require_source_verification": true,
+  "congressional_authority_requires_constitutional_basis": true,
+  "delegation_requires_enacted_legal_basis": true,
+  "repository_record_creates_legal_authority": false,
+  "missing_repository_record_proves_action_unlawful": false,
+  "missing_repository_record_restricts_private_activity": false,
+  "historical_evidence_creates_execution_permission": false,
+  "judicial_review_is_subordinate_to_congress": false,
+  "canonical_promotion_allowed": false
+}

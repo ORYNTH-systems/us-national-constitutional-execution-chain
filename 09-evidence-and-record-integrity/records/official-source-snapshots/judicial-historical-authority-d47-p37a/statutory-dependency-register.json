@@ -1,0 +1,360 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P37B",
+    "created_utc":  "2026-11-24T00:46:56.6028751Z",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "record_class":  "PRELIMINARY_STATUTORY_DEPENDENCY_REGISTER",
+    "source_binding":  [
+                           {
+                               "id":  "LAW-1992",
+                               "public_law":  "102-361",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-102publ361.pdf",
+                               "sha256":  "601CF3457A886875202A51D4394DF2D348064DBD1BD1CCDA4CDDE62C8DE00BA0",
+                               "bytes":  359925
+                           },
+                           {
+                               "id":  "LAW-2005",
+                               "public_law":  "109-8",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-109publ8.pdf",
+                               "sha256":  "D5EF9F082347FCB15A221A518D04F7AEFF836423077922E233D36E55C77B08EB",
+                               "bytes":  1146403
+                           },
+                           {
+                               "id":  "LAW-2012",
+                               "public_law":  "112-121",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/PLAW-112publ121.pdf",
+                               "sha256":  "E4A46E19AAF17C219A750E9033BABA2471B1FB0DB0AE66A510B569509AD3AA19",
+                               "bytes":  126932
+                           },
+                           {
+                               "id":  "LAW-2017",
+                               "public_law":  "115-72",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-115publ72.pdf",
+                               "sha256":  "F5AD7FEEFB1EDBBD8F9AEE7322F184D43482E95CA21B1873844AA2CB02E0EC68",
+                               "bytes":  225614
+                           },
+                           {
+                               "id":  "LAW-2020",
+                               "public_law":  "116-325",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-116publ325.pdf",
+                               "sha256":  "0C51A43916543412270877FF52AA2365C55324F459FF07377BED8E3701F266C3",
+                               "bytes":  218170
+                           },
+                           {
+                               "id":  "LAW-2026",
+                               "public_law":  "119-76",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-primary-public-laws-d13/PLAW-119publ76.pdf",
+                               "sha256":  "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE",
+                               "bytes":  195891
+                           },
+                           {
+                               "id":  "ACQUISITION-MANIFEST",
+                               "public_law":  null,
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/acquisition-manifest.json",
+                               "sha256":  "D8AED52DC4E3F0CB8C74FE863966CFFEDB64C51B02F1984CFAA3C5229B7B4370",
+                               "bytes":  6684
+                           },
+                           {
+                               "id":  "HISTORICAL-REVIEW",
+                               "public_law":  null,
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/historical-authority-review.json",
+                               "sha256":  "DA029D793DF5A8DD590636EFF319DD8135391FBB46E426EFBF8D6A57C7CBF965",
+                               "bytes":  6900
+                           },
+                           {
+                               "id":  "DATE-ADJUDICATION",
+                               "public_law":  null,
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-date-conflicts-d45h/date-adjudication-evidence.json",
+                               "sha256":  "542ECBB264DFB53119519139E3772E3D484CEC64C7FE8A2E780BA6CF170F3DA8",
+                               "bytes":  6561
+                           },
+                           {
+                               "id":  "CONDITIONAL-EFFECTIVITY",
+                               "public_law":  null,
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-effective-date-d46c/conditional-effectivity-adjudication.json",
+                               "sha256":  "E7362E2700D72E84B00FFD54989B1E4A26BDCDA1883238DA3818F04ECCAE557A",
+                               "bytes":  2184
+                           }
+                       ],
+    "statutory_instruments":  [
+                                  {
+                                      "public_law":  "102-361",
+                                      "provision":  "3",
+                                      "function":  "HISTORICAL_TEMPORARY_OFFICE_AUTHORITY",
+                                      "dependency_status":  "IDENTIFIED"
+                                  },
+                                  {
+                                      "public_law":  "109-8",
+                                      "provision":  "1223(b)-(c)",
+                                      "function":  "ADDITIONAL_AUTHORIZATION_AND_EXTENSION",
+                                      "dependency_status":  "IDENTIFIED_EXCEPTION_PENDING"
+                                  },
+                                  {
+                                      "public_law":  "112-121",
+                                      "provision":  "2(a)-(c); 4",
+                                      "function":  "EXTENSION_AND_REAUTHORIZATION_REVIEW",
+                                      "dependency_status":  "IDENTIFIED_COMPLIANCE_UNVERIFIED"
+                                  },
+                                  {
+                                      "public_law":  "115-72",
+                                      "provision":  "1003",
+                                      "function":  "TEMPORARY_JUDGESHIP_AUTHORITY",
+                                      "dependency_status":  "IMMEDIATE_AMENDMENT_TARGET"
+                                  },
+                                  {
+                                      "public_law":  "116-325",
+                                      "provision":  "4",
+                                      "function":  "TEMPORARY_JUDGESHIP_EXTENSION",
+                                      "dependency_status":  "IMMEDIATE_AMENDMENT_TARGET"
+                                  },
+                                  {
+                                      "public_law":  "119-76",
+                                      "provision":  "5; 6",
+                                      "function":  "THRESHOLD_AMENDMENT_AND_EFFECTIVITY",
+                                      "dependency_status":  "CONTROLLING_DATE_UNADMITTED"
+                                  }
+                              ],
+    "amendment_targets":  [
+                              {
+                                  "target_id":  "AMEND-001",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(a)(2)(A)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-002",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(a)(2)(B)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-003",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(b)(2)(A)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-004",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(b)(2)(B)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-005",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(b)(2)(C)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-006",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(b)(2)(D)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-007",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(b)(2)(E)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-008",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(b)(2)(F)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-009",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(c)(2)(A)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-010",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(c)(2)(B)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-011",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(d)(2)(A)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-012",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(d)(2)(B)(i)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-013",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(e)(2)(A)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-014",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "116-325",
+                                  "originating_provision":  "4(f)(2)(A)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              },
+                              {
+                                  "target_id":  "AMEND-015",
+                                  "amending_public_law":  "119-76",
+                                  "amending_section":  "5",
+                                  "originating_public_law":  "115-72",
+                                  "originating_provision":  "1003(b)(2)(A)",
+                                  "reported_removed_text":  "5 years",
+                                  "reported_inserted_text":  "10 years",
+                                  "review_basis":  "PRIOR_EXTERNAL_TEXT_EXAMINATION",
+                                  "formal_amendment_admission":  false,
+                                  "current_office_effect_verified":  false
+                              }
+                          ],
+    "historical_exceptions":  [
+                                  {
+                                      "exception_id":  "NCEC-D47-PL109-8-1223-B2C-XREF-001",
+                                      "source":  "Public Law 109-8",
+                                      "provision":  "Section 1223(b)(2)(C)",
+                                      "statutory_location":  "119 Stat. 198",
+                                      "reported_observation":  "Delaware vacancy provision references paragraph (1)(F), while Delaware authorization appears in paragraph (1)(C) and Maryland in paragraph (1)(F).",
+                                      "status":  "OBSERVED_UNRESOLVED",
+                                      "source_text_corrected":  false,
+                                      "subsequent_legislation_reconciliation":  "PENDING",
+                                      "controlling_interpretation_admitted":  false
+                                  },
+                                  {
+                                      "exception_id":  "NCEC-D47-PL112-121-SEC4-REVIEW-001",
+                                      "source":  "Public Law 112-121",
+                                      "provision":  "Section 4",
+                                      "statutory_location":  "126 Stat. 349",
+                                      "reported_observation":  "Congressional Judiciary Committee review and Administrative Office reporting requirements preceding further reauthorization.",
+                                      "status":  "REQUIREMENT_OBSERVED_COMPLIANCE_UNVERIFIED",
+                                      "compliance_evidence":  "PENDING",
+                                      "subsequent_applicability":  "PENDING",
+                                      "legal_consequence_adjudicated":  false
+                                  }
+                              ],
+    "temporal_adjudication":  {
+                                  "supported_historical_approval_date":  "2026-02-06",
+                                  "contradictory_source_date":  "2025-02-06",
+                                  "controlling_date_admitted":  false,
+                                  "conditional_section_5_effective_date":  "2026-04-01",
+                                  "effective_date_certified":  false,
+                                  "original_source_mutated":  false
+                              },
+    "unresolved_office_predicates":  [
+                                         "EXACT_DISTRICT_SPECIFIC_PREDECESSOR_CHAIN",
+                                         "APPLICABLE_OFFICE_AUTHORIZATION",
+                                         "APPOINTMENT_DATE",
+                                         "QUALIFYING_VACANCY_DATE",
+                                         "QUALIFYING_VACANCY_CAUSE",
+                                         "VACANCY_ORDINAL",
+                                         "APPLICABLE_TEMPORAL_THRESHOLD",
+                                         "PRESERVED_HISTORICAL_EXCEPTIONS",
+                                         "CURRENT_OFFICE_STATUS",
+                                         "CURRENT_AUTHORIZED_SEAT_COUNT"
+                                     ],
+    "limitations":  {
+                        "source_fingerprints_verified":  10,
+                        "statutory_instruments_identified":  6,
+                        "immediate_amendment_locators_recorded":  15,
+                        "exhaustive_statutory_lineage_certified":  false,
+                        "district_specific_dependency_edges_certified":  false,
+                        "independent_human_legal_review":  false,
+                        "congressional_review_compliance_verified":  false,
+                        "controlling_interpretation_admitted":  false,
+                        "current_authorized_seats_certified":  false,
+                        "amendment_chain_certified":  false,
+                        "enactment_date_conflict":  "OPEN_BLOCKED",
+                        "nara_provenance_exception":  "OPEN_BLOCKED",
+                        "r137_formal_gate":  "NOT_VERIFIED",
+                        "execution_permission":  false
+                    }
+}

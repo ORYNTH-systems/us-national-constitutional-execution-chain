@@ -1,0 +1,70 @@
+{
+  "step": "191A-94-D",
+  "publication_method": "EXCLUSIVE_CREATE",
+  "captured_at_utc": "2026-11-18T20:03:50.101908+00:00",
+  "dependency": {
+    "step": "191A-94-C-R1",
+    "sha256": "5D8D8F372A1E624DB87E4C6A04A062DCDAFCF7B596D48707CB02EDC7EE5F84A5"
+  },
+  "source": {
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53349/pdf/CHRG-118hhrg53349.pdf",
+    "final_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53349/pdf/CHRG-118hhrg53349.pdf",
+    "content_type": "application/pdf",
+    "filename": "congressional-chips-hearing.pdf",
+    "sha256": "7B49AD34C180AF88D516D0D85F662CF70C35946EBBD889F3B0E811C125371E04",
+    "bytes": 40045647,
+    "pdf_pages": 136,
+    "source_class": "CONGRESSIONAL_HEARING_RECORD",
+    "original_delegation_instrument": false,
+    "source_integrity": "PASS",
+    "authority_classification": "CORROBORATING_ONLY",
+    "extracted_term_matches": {
+      "CHIPS_PROGRAM_OFFICE": [
+        {
+          "pdf_page": 18,
+          "page_text_sha256": "B5E9DD4327262F6149AF0AED94461D7B2C597958481E89CB89A2926EB1D606E5",
+          "matched_text": "CHIPS program office",
+          "context": "mplementation. I personally have been particularly concerned about the health and safety of workers in semiconductor fabrication facilities, and what steps the CHIPS program office is taking to ensure that companies receiving CHIPS funding implement the highest standards for handling of toxic chemicals. I come from Silicon Valley, where we have seen first-hand both the tremendous benefits of the semiconductor industry but also the dark "
+        },
+        {
+          "pdf_page": 45,
+          "page_text_sha256": "2478EBF07EF780B21FF8A7526845CD17EBFBFBA4DCCCE039DA7E638BB18848DB",
+          "matched_text": "CHIPS Program Office",
+          "context": " manufac- turing is very high, more than will be covered by this investment. We need industry to capitalize on the investments made in CHIPS. In the last year, CHIPS Program Office has staffed up and re- leased two Notice of Funding Opportunity announcements. One of those was for the $39 billion for the Semiconductors Financial As- sistance Program, which has received hundreds of statements of in- quiry. In your perspective, have the in"
+        },
+        {
+          "pdf_page": 47,
+          "page_text_sha256": "ABB45EBC7B86A439D3AA6E7E184A7CFFA296C8A555A7F103AA06864B973CC45E",
+          "matched_text": "CHIPS Program Office",
+          "context": "he requirement to comply with NEPA may impact the dis- bursement of CHIPS funding and/or slow down the pace of con- struction. So here\u2019s my question. How\u2019s the CHIPS Program Office working with its industry partners, particularly small business applicants, to assuage this concern? And how can the CHIPS Program Office work with State and local authorities to reduce the potential for duplicative compliance activities that might further de"
+        },
+        {
+          "pdf_page": 61,
+          "page_text_sha256": "CE3B78AEBC4E2A819599680FF4AFA95D9F65F85C29EB699FEECA287E1628EC3A",
+          "matched_text": "CHIPS Program Office",
+          "context": "ed States? Secretary RAIMONDO. I do. Mr. STRONG. In August, the Commerce Department announced that in the year since the CHIPS Act was signed into law that the CHIPS Program Office has received more than 460 statements of interest for projects in 42 States. Over August recess, I had the op- portunity to visit with large chemical manufacturers in north Ala- bama, who are exploring expansion to support new semiconductor manufacturing beca"
+        }
+      ],
+      "UNDER_SECRETARY": [],
+      "DELEGATION": [],
+      "NIST": [
+        {
+          "pdf_page": 42,
+          "page_text_sha256": "AF178AC82C543F84B38131B64782F84A9CC6164536FF5DA2601E0A67D0610071",
+          "matched_text": "National Institute of Standards and Technology",
+          "context": "of the CHIPS and Science Act was critical in reenergizing the U.S. semiconductor production and maintaining America\u2019s technological global competitiveness. The National Institute of Standards and Technology, NIST\u2019s ex- tramural manufacturing programs are critical to supporting U.S. domestic manufacturing, and Congress authorized significant plus- ups for both the Manufacturing Extension Partnership (MEP) and the Manufacturing USA program in the CHIPS and Science"
+        }
+      ]
+    },
+    "interpretation": "UNADJUDICATED"
+  },
+  "findings": {
+    "hearing_source": "SOURCE_PRESERVED",
+    "original_signed_delegation": "UNVERIFIED",
+    "february_13_2023_notification": "UNVERIFIED",
+    "fy2026_allocation_instrument": "UNVERIFIED",
+    "fy2026_congressional_notification": "UNVERIFIED",
+    "legal_effect": "UNADJUDICATED",
+    "execution_permission": false
+  }
+}

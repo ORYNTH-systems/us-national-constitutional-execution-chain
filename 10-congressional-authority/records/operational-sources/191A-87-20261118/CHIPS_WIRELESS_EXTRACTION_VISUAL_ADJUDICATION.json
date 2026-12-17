@@ -1,0 +1,49 @@
+{
+  "step": "191A-87-B",
+  "record_id": "CHIPS-WIRELESS-VISUAL-001",
+  "related_allocation_record": "CHIPS-ALLOC-013",
+  "classification": "VISUAL_SOURCE_EXTRACTION_CORRECTION",
+  "source": {
+    "document": "Congressional Record - Senate",
+    "date": "2022-12-20",
+    "printed_page": "S7900",
+    "pdf_page": 114,
+    "pdf_sha256": "5EF71229D84813F0EC0D93549497FA403D57FEF838DB2DEB658161E447432D3F",
+    "image_sha256": "D49C2C077659DA799B13954CD491CA0DEC1206F3BE7BD1F639EA73745CAADB3B",
+    "image_manifest_sha256": "2114B6245D6238314DEDC980E941F02C68DD25E7BA2E9213B0C58CF10E6E5552",
+    "prior_allocation_register_sha256": "B36A4B418AFCB4D97AB142794F4A9F5F264A0F964B34FB2C94DA12D2B9F9A8B1"
+  },
+  "extraction": {
+    "original_token": "$1,1330,000",
+    "status": "MALFORMED_RELATIVE_TO_VISUAL_SOURCE",
+    "original_evidence_preserved": true
+  },
+  "visual_observation": {
+    "review_method": "MANUAL_REVIEW_OF_RENDERED_SOURCE_PAGE",
+    "program_amount": 1330000,
+    "administrative_expenses_parenthetical": 67500,
+    "inspector_general": 20000,
+    "stated_total": 1350000,
+    "units": "USD_THOUSANDS",
+    "status": "VISUAL_SOURCE_VERIFIED"
+  },
+  "arithmetic": {
+    "expression": "1330000 + 20000 = 1350000",
+    "result": "PASS",
+    "administrative_expenses_treatment": "NESTED_SUBALLOCATION_NOT_ADDITIVE"
+  },
+  "limitations": [
+    "Visual verification corrects extraction interpretation only",
+    "Original PDF and extraction evidence remain unchanged",
+    "No historical agency allocation action verified",
+    "No obligation or payment verified",
+    "No FY2026 statutory cross-reference adjudication",
+    "No legal execution permission established"
+  ],
+  "historical_allocation_execution_verified": false,
+  "obligation_verified": false,
+  "payment_verified": false,
+  "execution_permission_admitted": false,
+  "canonical_promotion": false,
+  "modifies_prior_evidence": false
+}

@@ -1,0 +1,58 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2M",
+  "created_utc": "2026-11-17T18:27:45.537376+00:00",
+  "subject": {
+    "congress": 79,
+    "bill": "S. 7",
+    "public_law": "79-404",
+    "statute": "Administrative Procedure Act",
+    "statutes_at_large": "60 Stat. 237"
+  },
+  "evidence_chain": {
+    "enrollment": {
+      "event_report_date": "1946-05-29",
+      "source": "Congressional Record",
+      "printed_page": 5881,
+      "finding": "The Congressional Record reports that the enrolled S. 7 was signed by the Speaker of the House and the President pro tempore of the Senate.",
+      "status": "CONTEMPORANEOUS_REPORT_VERIFIED",
+      "original_signed_instrument": "NOT_ACQUIRED"
+    },
+    "presentment": {
+      "reported_event_date": "1946-05-31",
+      "publication_date": "1946-06-01",
+      "source": "Congressional Record",
+      "printed_page": 6073,
+      "finding": "The Secretary of the Senate reported that enrolled S. 7 was presented to the President of the United States on May 31, 1946.",
+      "status": "CONTEMPORANEOUS_REPORT_VERIFIED",
+      "bill_number": "VISUALLY_CONFIRMED",
+      "ocr_exception": "RESOLVED_BY_R2L"
+    },
+    "approval": {
+      "date": "1946-06-11",
+      "source": "Published Public Law 79-404, 60 Stat. 237",
+      "finding": "The published statute records approval on June 11, 1946.",
+      "status": "PUBLISHED_STATUTE_REPORTED",
+      "independent_original_instrument_verification": "PENDING"
+    }
+  },
+  "source_integrity": {
+    "acquisition_manifest_sha256": "d0e61f750d665bcd9a0403ec9a2995bc908ce2998033c52b62642bba36a974f3",
+    "visual_adjudication_sha256": "d144ce7255a91b9b7d41dbd9836a989876a6457c295775d2dd0bd9cddbc053a4",
+    "prior_text_adjudication_sha256": "c36f592f5ae9285ea4a9416148f9a28e695217242eb83597ceb02cf2207f4145",
+    "discovery_register_sha256": "e7afa4e722f7c5d69a4df48ff71964863c933ce9dc63a6c0ddad89373d267884",
+    "enrollment_pdf_sha256": "1712cf4032161314e31d8348a7fe3e737cbfc53312feced8f7242787f01d0a31",
+    "presentment_pdf_sha256": "385c45eb78d0df5ab370f6535cae3d95a1050e3afacacfc8da79de63656b181c"
+  },
+  "outstanding_verification": {
+    "original_enrolled_instrument": "NOT_ACQUIRED",
+    "complete_enrolled_text_comparison": "NOT_CERTIFIED",
+    "independent_presidential_approval": "PENDING",
+    "next_source_target": "National Archives, Record Group 11, original enrolled laws"
+  },
+  "legal_interpretation_boundary": {
+    "published_statute_legal_validity_disputed": false,
+    "archival_gap_is_not_invalidity_evidence": true,
+    "repository_execution_permission_admitted": false,
+    "note": "The unresolved archival verification requirements are repository evidence gates, not findings that Public Law 79-404 is invalid or unenforceable."
+  }
+}

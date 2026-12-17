@@ -1,0 +1,794 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "constitutional_amendment_text_candidates",
+  "acquisition_id": "2026-11-17-nara-reacquisition-001",
+  "amendment_count": 27,
+  "source_hashes": {
+    "bill_of_rights": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+    "amendments_11_27": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2"
+  },
+  "historical_bracketed_text_preserved": true,
+  "historical_notes_separated": true,
+  "text_extraction_status": "candidate_requires_review",
+  "amendment_effects_reviewed": false,
+  "current_legal_effect_verified": false,
+  "historical_source_digest_discrepancy": "unresolved",
+  "canonical_promotion": false,
+  "records": [
+    {
+      "amendment_id": "NCEC-AMENDMENT-01",
+      "ratified_amendment_number": 1,
+      "ratified_amendment_roman": "I",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        91
+      ],
+      "transcription_text": "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.",
+      "transcription_sha256": "69be9b199c542c56183c408a23d7fd41fc878ec2634be6583db1659fb0e91063",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-02",
+      "ratified_amendment_number": 2,
+      "ratified_amendment_roman": "II",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        93
+      ],
+      "transcription_text": "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.",
+      "transcription_sha256": "bbe612b8fc9492e9fa81eff6a0cd5a0dde20d1f8345987283b9ff935e1020cfc",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-03",
+      "ratified_amendment_number": 3,
+      "ratified_amendment_roman": "III",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        95
+      ],
+      "transcription_text": "No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner, nor in time of war, but in a manner to be prescribed by law.",
+      "transcription_sha256": "97052f38c6cce93dba3120e0308ac0bd6e73881925c7bb1368476358831be722",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-04",
+      "ratified_amendment_number": 4,
+      "ratified_amendment_roman": "IV",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        97
+      ],
+      "transcription_text": "The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized.",
+      "transcription_sha256": "07aa05c65aa81cf66f5505294ee0348e5d74650da20d041d0c24062a471bca06",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-05",
+      "ratified_amendment_number": 5,
+      "ratified_amendment_roman": "V",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        99
+      ],
+      "transcription_text": "No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a Grand Jury, except in cases arising in the land or naval forces, or in the Militia, when in actual service in time of War or public danger; nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb; nor shall be compelled in any criminal case to be a witness against himself, nor be deprived of life, liberty, or property, without due process of law; nor shall private property be taken for public use, without just compensation.",
+      "transcription_sha256": "1fd7554a5bbaa29510b39f15ba39a2b65880c63ff20d1284045241a922c89713",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-06",
+      "ratified_amendment_number": 6,
+      "ratified_amendment_roman": "VI",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        101
+      ],
+      "transcription_text": "In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury of the State and district wherein the crime shall have been committed, which district shall have been previously ascertained by law, and to be informed of the nature and cause of the accusation; to be confronted with the witnesses against him; to have compulsory process for obtaining witnesses in his favor, and to have the Assistance of Counsel for his defence.",
+      "transcription_sha256": "508bbde59eed242fbc1a310d59408ff8527bef1098fe8f0ae8ef048fc9c053d1",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-07",
+      "ratified_amendment_number": 7,
+      "ratified_amendment_roman": "VII",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        103
+      ],
+      "transcription_text": "In Suits at common law, where the value in controversy shall exceed twenty dollars, the right of trial by jury shall be preserved, and no fact tried by a jury, shall be otherwise re-examined in any Court of the United States, than according to the rules of the common law.",
+      "transcription_sha256": "e1c042a5e3be2b81c3309347961cf3ce2e93e40c0214052bcee87f3bee362c89",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-08",
+      "ratified_amendment_number": 8,
+      "ratified_amendment_roman": "VIII",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        105
+      ],
+      "transcription_text": "Excessive bail shall not be required, nor excessive fines imposed, nor cruel and unusual punishments inflicted.",
+      "transcription_sha256": "16c9db7db23bf62f778a37561877d5f6f6161cb47b782011bdbcbf8cca1786f4",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-09",
+      "ratified_amendment_number": 9,
+      "ratified_amendment_roman": "IX",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        107
+      ],
+      "transcription_text": "The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people.",
+      "transcription_sha256": "4b65cd9bd56fb0a4857aac71d88c532ef8caa46f158727ab69316ba34908ce0d",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-10",
+      "ratified_amendment_number": 10,
+      "ratified_amendment_roman": "X",
+      "source_id": "bill-of-rights",
+      "source_filename": "bill-of-rights.html",
+      "source_sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "source_line_indices": [
+        109
+      ],
+      "transcription_text": "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.",
+      "transcription_sha256": "61d6089b8c8daf7b49aa12fbd952a9b1f2db9c1994ca401631b91480a641beaf",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-11",
+      "ratified_amendment_number": 11,
+      "ratified_amendment_roman": "XI",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        51
+      ],
+      "transcription_text": "The Judicial power of the United States shall not be construed to extend to any suit in law or equity, commenced or prosecuted against one of the United States by Citizens of another State, or by Citizens or Subjects of any Foreign State.",
+      "transcription_sha256": "60a190bde83f7cf2dd475a1a424ee64d880b873b7a56a2b0200f686b2a8ece55",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 48,
+          "text": "Passed by Congress March 4, 1794. Ratified February 7, 1795.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 49,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 50,
+          "text": "Article III, section 2, of the Constitution was modified by amendment 11.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-12",
+      "ratified_amendment_number": 12,
+      "ratified_amendment_roman": "XII",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        56
+      ],
+      "transcription_text": "The Electors shall meet in their respective states and vote by ballot for President and Vice-President, one of whom, at least, shall not be an inhabitant of the same state with themselves; they shall name in their ballots the person voted for as President, and in distinct ballots the person voted for as Vice-President, and they shall make distinct lists of all persons voted for as President, and of all persons voted for as Vice-President, and of the number of votes for each, which lists they shall sign and certify, and transmit sealed to the seat of the government of the United States, directed to the President of the Senate; -- the President of the Senate shall, in the presence of the Senate and House of Representatives, open all the certificates and the votes shall then be counted; -- The person having the greatest number of votes for President, shall be the President, if such number be a majority of the whole number of Electors appointed; and if no person have such majority, then from the persons having the highest numbers not exceeding three on the list of those voted for as President, the House of Representatives shall choose immediately, by ballot, the President. But in choosing the President, the votes shall be taken by states, the representation from each state having one vote; a quorum for this purpose shall consist of a member or members from two-thirds of the states, and a majority of all the states shall be necessary to a choice. [And if the House of Representatives shall not choose a President whenever the right of choice shall devolve upon them, before the fourth day of March next following, then the Vice-President shall act as President, as in the case of the death or other constitutional disability of the President. --]* The person having the greatest number of votes as Vice-President, shall be the Vice-President, if such number be a majority of the whole number of Electors appointed, and if no person have a majority, then from the two highest numbers on the list, the Senate shall choose the Vice-President; a quorum for the purpose shall consist of two-thirds of the whole number of Senators, and a majority of the whole number shall be necessary to a choice. But no person constitutionally ineligible to the office of President shall be eligible to that of Vice-President of the United States.",
+      "transcription_sha256": "6f0eef994642bd534c749d9b42d37c10b8ab1af115710335e9fc00c8a48983e0",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 53,
+          "text": "Passed by Congress December 9, 1803. Ratified June 15, 1804.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 54,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 55,
+          "text": "A portion of Article II, section 1 of the Constitution was superseded by the 12th amendment.",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 57,
+          "text": "*Superseded by section 3 of the 20th amendment.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-13",
+      "ratified_amendment_number": 13,
+      "ratified_amendment_roman": "XIII",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        62,
+        63,
+        64,
+        65
+      ],
+      "transcription_text": "Section 1.\nNeither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.\nSection 2.\nCongress shall have power to enforce this article by appropriate legislation.",
+      "transcription_sha256": "f789bf22efd8224e09fc8678063dfb2b479809a82a33827585e8e19cecc32106",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 59,
+          "text": "Passed by Congress January 31, 1865. Ratified December 6, 1865.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 60,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 61,
+          "text": "A portion of Article IV, section 2, of the Constitution was superseded by the 13th amendment.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-14",
+      "ratified_amendment_number": 14,
+      "ratified_amendment_roman": "XIV",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "transcription_text": "Section 1.\nAll persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.\nSection 2.\nRepresentatives shall be apportioned among the several States according to their respective numbers, counting the whole number of persons in each State, excluding Indians not taxed. But when the right to vote at any election for the choice of electors for President and Vice-President of the United States, Representatives in Congress, the Executive and Judicial officers of a State, or the members of the Legislature thereof, is denied to any of the male inhabitants of such State, being twenty-one years of age,* and citizens of the United States, or in any way abridged, except for participation in rebellion, or other crime, the basis of representation therein shall be reduced in the proportion which the number of such male citizens shall bear to the whole number of male citizens twenty-one years of age in such State.\nSection 3.\nNo person shall be a Senator or Representative in Congress, or elector of President and Vice-President, or hold any office, civil or military, under the United States, or under any State, who, having previously taken an oath, as a member of Congress, or as an officer of the United States, or as a member of any State legislature, or as an executive or judicial officer of any State, to support the Constitution of the United States, shall have engaged in insurrection or rebellion against the same, or given aid or comfort to the enemies thereof. But Congress may by a vote of two-thirds of each House, remove such disability.\nSection 4.\nThe validity of the public debt of the United States, authorized by law, including debts incurred for payment of pensions and bounties for services in suppressing insurrection or rebellion, shall not be questioned. But neither the United States nor any State shall assume or pay any debt or obligation incurred in aid of insurrection or rebellion against the United States, or any claim for the loss or emancipation of any slave; but all such debts, obligations and claims shall be held illegal and void.\nSection 5.\nThe Congress shall have power to enforce, by appropriate legislation, the provisions of this article.",
+      "transcription_sha256": "6a620266b77976aa0871840133890a0acdd03b94e7654bcc88a4d76f33f4a613",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 67,
+          "text": "Passed by Congress June 13, 1866. Ratified July 9, 1868.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 68,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 69,
+          "text": "Article I, section 2, of the Constitution was modified by section 2 of the 14th amendment.",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 80,
+          "text": "*Changed by section 1 of the 26th amendment.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-15",
+      "ratified_amendment_number": 15,
+      "ratified_amendment_roman": "XV",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        83,
+        84,
+        85,
+        86
+      ],
+      "transcription_text": "Section 1.\nThe right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude--\nSection 2.\nThe Congress shall have power to enforce this article by appropriate legislation.",
+      "transcription_sha256": "767b588617e7e82c536550db2c074e40cd618bf2dc9fb8db944abfeef6ec852a",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 82,
+          "text": "Passed by Congress February 26, 1869. Ratified February 3, 1870.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-16",
+      "ratified_amendment_number": 16,
+      "ratified_amendment_roman": "XVI",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        91
+      ],
+      "transcription_text": "The Congress shall have power to lay and collect taxes on incomes, from whatever source derived, without apportionment among the several States, and without regard to any census or enumeration.",
+      "transcription_sha256": "536020d2d48694249f1792d4c989aa8d5581e323192d0267489b5e518878fc44",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 88,
+          "text": "Passed by Congress July 2, 1909. Ratified February 3, 1913.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 89,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 90,
+          "text": "Article I, section 9, of the Constitution was modified by amendment 16.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-17",
+      "ratified_amendment_number": 17,
+      "ratified_amendment_roman": "XVII",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        96,
+        97,
+        98
+      ],
+      "transcription_text": "The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures.\nWhen vacancies happen in the representation of any State in the Senate, the executive authority of such State shall issue writs of election to fill such vacancies: Provided, That the legislature of any State may empower the executive thereof to make temporary appointments until the people fill the vacancies by election as the legislature may direct.\nThis amendment shall not be so construed as to affect the election or term of any Senator chosen before it becomes valid as part of the Constitution.",
+      "transcription_sha256": "63b2ba3897d901976873f16e841b65eb15aababbabd81190ceb5a6864219a981",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 93,
+          "text": "Passed by Congress May 13, 1912. Ratified April 8, 1913.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 94,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 95,
+          "text": "Article I, section 3, of the Constitution was modified by the 17th amendment.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-18",
+      "ratified_amendment_number": 18,
+      "ratified_amendment_roman": "XVIII",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "transcription_text": "Section 1.\nAfter one year from the ratification of this article the manufacture, sale, or transportation of intoxicating liquors within, the importation thereof into, or the exportation thereof from the United States and all territory subject to the jurisdiction thereof for beverage purposes is hereby prohibited.\nSection 2.\nThe Congress and the several States shall have concurrent power to enforce this article by appropriate legislation.\nSection 3.\nThis article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of the several States, as provided in the Constitution, within seven years from the date of the submission hereof to the States by the Congress.",
+      "transcription_sha256": "83b66a6ca3c5e2891e1259a8e120b2999fdb3ed667201421b25bef8384ede9b7",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 100,
+          "text": "Passed by Congress December 18, 1917. Ratified January 16, 1919. Repealed by amendment 21.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-19",
+      "ratified_amendment_number": 19,
+      "ratified_amendment_roman": "XIX",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        109,
+        110
+      ],
+      "transcription_text": "The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex.\nCongress shall have power to enforce this article by appropriate legislation.",
+      "transcription_sha256": "d431970c4110094d90631397c9579e8fee60ea3ec2e22f034c111d687e1959de",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 108,
+          "text": "Passed by Congress June 4, 1919. Ratified August 18, 1920.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-20",
+      "ratified_amendment_number": 20,
+      "ratified_amendment_roman": "XX",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "transcription_text": "Section 1.\nThe terms of the President and Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and the terms of their successors shall then begin.\nSection 2.\nThe Congress shall assemble at least once in every year, and such meeting shall begin at noon on the 3d day of January, unless they shall by law appoint a different day.\nSection 3.\nIf, at the time fixed for the beginning of the term of the President, the President elect shall have died, the Vice President elect shall become President. If a President shall not have been chosen before the time fixed for the beginning of his term, or if the President elect shall have failed to qualify, then the Vice President elect shall act as President until a President shall have qualified; and the Congress may by law provide for the case wherein neither a President elect nor a Vice President elect shall have qualified, declaring who shall then act as President, or the manner in which one who is to act shall be selected, and such person shall act accordingly until a President or Vice President shall have qualified.\nSection 4.\nThe Congress may by law provide for the case of the death of any of the persons from whom the House of Representatives may choose a President whenever the right of choice shall have devolved upon them, and for the case of the death of any of the persons from whom the Senate may choose a Vice President whenever the right of choice shall have devolved upon them.\nSection 5.\nSections 1 and 2 shall take effect on the 15th day of October following the ratification of this article.\nSection 6.\nThis article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.",
+      "transcription_sha256": "f822c410e12b02598d5b2bba3de775b2fc19b4d6e856c7288dc69e6a2eb14480",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 112,
+          "text": "Passed by Congress March 2, 1932. Ratified January 23, 1933.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 113,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 114,
+          "text": "Article I, section 4, of the Constitution was modified by section 2 of this amendment. In addition, a portion of the 12th amendment was superseded by section 3.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-21",
+      "ratified_amendment_number": 21,
+      "ratified_amendment_roman": "XXI",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "transcription_text": "Section 1.\nThe eighteenth article of amendment to the Constitution of the United States is hereby repealed.\nSection 2.\nThe transportation or importation into any State, Territory, or possession of the United States for delivery or use therein of intoxicating liquors, in violation of the laws thereof, is hereby prohibited.\nSection 3.\nThis article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by conventions in the several States, as provided in the Constitution, within seven years from the date of the submission hereof to the States by the Congress.",
+      "transcription_sha256": "fcb4f5353422d8c2eeb5c36fc0e34873c599a00bbc222d7890fd039e54d06e32",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 128,
+          "text": "Passed by Congress February 20, 1933. Ratified December 5, 1933.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-22",
+      "ratified_amendment_number": 22,
+      "ratified_amendment_roman": "XXII",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        137,
+        138,
+        139,
+        140
+      ],
+      "transcription_text": "Section 1.\nNo person shall be elected to the office of the President more than twice, and no person who has held the office of President, or acted as President, for more than two years of a term to which some other person was elected President shall be elected to the office of the President more than once. But this Article shall not apply to any person holding the office of President when this Article was proposed by the Congress, and shall not prevent any person who may be holding the office of President, or acting as President, during the term within which this Article becomes operative from holding the office of President or acting as President during the remainder of such term.\nSection 2.\nThis article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission to the States by the Congress.",
+      "transcription_sha256": "0f9a225b8fd8d1819336f19f31dc3a4677ed4ef946e8eeebfc315c8f5858690c",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 136,
+          "text": "Passed by Congress March 21, 1947. Ratified February 27, 1951.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-23",
+      "ratified_amendment_number": 23,
+      "ratified_amendment_roman": "XXIII",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        143,
+        144,
+        145,
+        146,
+        147
+      ],
+      "transcription_text": "Section 1.\nThe District constituting the seat of Government of the United States shall appoint in such manner as the Congress may direct:\nA number of electors of President and Vice President equal to the whole number of Senators and Representatives in Congress to which the District would be entitled if it were a State, but in no event more than the least populous State; they shall be in addition to those appointed by the States, but they shall be considered, for the purposes of the election of President and Vice President, to be electors appointed by a State; and they shall meet in the District and perform such duties as provided by the twelfth article of amendment.\nSection 2.\nThe Congress shall have power to enforce this article by appropriate legislation.",
+      "transcription_sha256": "768461ad899c65e6cc2374d1eed76dee1666d0604118f82afeb4c14fce341af0",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 142,
+          "text": "Passed by Congress June 16, 1960. Ratified March 29, 1961.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-24",
+      "ratified_amendment_number": 24,
+      "ratified_amendment_roman": "XXIV",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        150,
+        151,
+        152,
+        153
+      ],
+      "transcription_text": "Section 1.\nThe right of citizens of the United States to vote in any primary or other election for President or Vice President, for electors for President or Vice President, or for Senator or Representative in Congress, shall not be denied or abridged by the United States or any State by reason of failure to pay any poll tax or other tax.\nSection 2.\nThe Congress shall have power to enforce this article by appropriate legislation.",
+      "transcription_sha256": "ce127a30e9f64def1170119ffbcd5c12b24f0a7b67af72eb5afa2f6df7352f5c",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 149,
+          "text": "Passed by Congress August 27, 1962. Ratified January 23, 1964.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-25",
+      "ratified_amendment_number": 25,
+      "ratified_amendment_roman": "XXV",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166
+      ],
+      "transcription_text": "Section 1.\nIn case of the removal of the President from office or of his death or resignation, the Vice President shall become President.\nSection 2.\nWhenever there is a vacancy in the office of the Vice President, the President shall nominate a Vice President who shall take office upon confirmation by a majority vote of both Houses of Congress.\nSection 3.\nWhenever the President transmits to the President pro tempore of the Senate and the Speaker of the House of Representatives his written declaration that he is unable to discharge the powers and duties of his office, and until he transmits to them a written declaration to the contrary, such powers and duties shall be discharged by the Vice President as Acting President.\nSection 4.\nWhenever the Vice President and a majority of either the principal officers of the executive departments or of such other body as Congress may by law provide, transmit to the President pro tempore of the Senate and the Speaker of the House of Representatives their written declaration that the President is unable to discharge the powers and duties of his office, the Vice President shall immediately assume the powers and duties of the office as Acting President.\nThereafter, when the President transmits to the President pro tempore of the Senate and the Speaker of the House of Representatives his written declaration that no inability exists, he shall resume the powers and duties of his office unless the Vice President and a majority of either the principal officers of the executive department or of such other body as Congress may by law provide, transmit within four days to the President pro tempore of the Senate and the Speaker of the House of Representatives their written declaration that the President is unable to discharge the powers and duties of his office. Thereupon Congress shall decide the issue, assembling within forty-eight hours for that purpose if not in session. If the Congress, within twenty-one days after receipt of the latter written declaration, or, if Congress is not in session, within twenty-one days after Congress is required to assemble, determines by two-thirds vote of both Houses that the President is unable to discharge the powers and duties of his office, the Vice President shall continue to discharge the same as Acting President; otherwise, the President shall resume the powers and duties of his office.",
+      "transcription_sha256": "c4ef886f400e2239f9d34c2c57b851e0214cc2476a381e3bfe533f9e500c523e",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 155,
+          "text": "Passed by Congress July 6, 1965. Ratified February 10, 1967.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 156,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 157,
+          "text": "Article II, section 1, of the Constitution was affected by the 25th amendment.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-26",
+      "ratified_amendment_number": 26,
+      "ratified_amendment_roman": "XXVI",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        171,
+        172,
+        173,
+        174
+      ],
+      "transcription_text": "Section 1.\nThe right of citizens of the United States, who are eighteen years of age or older, to vote shall not be denied or abridged by the United States or by any State on account of age.\nSection 2.\nThe Congress shall have power to enforce this article by appropriate legislation.",
+      "transcription_sha256": "76d71b135fb82a89c0af539f510f3e79b9428dec7f30078adc294cd225ba8844",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 168,
+          "text": "Passed by Congress March 23, 1971. Ratified July 1, 1971.",
+          "classification": "ratification_or_proposal_metadata"
+        },
+        {
+          "source_line_index": 169,
+          "text": "Note:",
+          "classification": "national_archives_annotation"
+        },
+        {
+          "source_line_index": 170,
+          "text": "Amendment 14, section 2, of the Constitution was modified by section 1 of the 26th amendment.",
+          "classification": "national_archives_annotation"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    },
+    {
+      "amendment_id": "NCEC-AMENDMENT-27",
+      "ratified_amendment_number": 27,
+      "ratified_amendment_roman": "XXVII",
+      "source_id": "amendments-11-27",
+      "source_filename": "amendments-11-27.html",
+      "source_sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "source_line_indices": [
+        177
+      ],
+      "transcription_text": "No law, varying the compensation for the services of the Senators and Representatives, shall take effect, until an election of Representatives shall have intervened.",
+      "transcription_sha256": "b8afbbac971fad6f50676ac964baac977a9f4aa5d3fb615691a20fad66dd4e9f",
+      "transcription_normalization": "html_text_lines_joined_with_newline",
+      "source_annotations": [
+        {
+          "source_line_index": 176,
+          "text": "Originally proposed Sept. 25, 1789. Ratified May 7, 1992.",
+          "classification": "ratification_or_proposal_metadata"
+        }
+      ],
+      "text_extraction_status": "candidate_verified_against_source_lines",
+      "current_legal_effect": "not_determined",
+      "amendment_relationships": "pending",
+      "canonical_promotion": false
+    }
+  ]
+}

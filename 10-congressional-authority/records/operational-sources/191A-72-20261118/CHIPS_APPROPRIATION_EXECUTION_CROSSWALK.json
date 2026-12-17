@@ -1,0 +1,346 @@
+{
+  "step": "191A-72-R1",
+  "case": "CHIPS_ACT_PUBLIC_LAW_117_167",
+  "classification": "PRELIMINARY_APPROPRIATION_EXECUTION_CROSSWALK",
+  "sources": {
+    "public_law": {
+      "path": "10-congressional-authority/records/operational-sources/191A-30-20261117/public-law-117-167.pdf",
+      "sha256": "D54282D575A016EA573DDFFE5A40177362A3088720582AB750F15A5CD0AE3E65"
+    },
+    "candidates": {
+      "path": "10-congressional-authority/records/operational-sources/191A-35-20261117/CHIPS_STATUTORY_AUTHORITY_CANDIDATES.json",
+      "sha256": "0014FDE0CFB961EF7E9A745FF1E30BE392072C170EB4A4CF6A846946D8BB1412"
+    },
+    "fiscal_manifest": {
+      "path": "10-congressional-authority/records/operational-sources/191A-70-20261118/FEDERAL_FISCAL_CONTROL_SOURCE_MANIFEST.json",
+      "sha256": "D4BB5D015D6AFA6D44C166A1F0B233CFFB09AC4A77FE4422E158B130DCAE8388"
+    }
+  },
+  "fiscal_controls": {
+    "31 USC 1301": {
+      "source_sha256": "0069A1B9F8E0DF3DFF8CF9CA920BC1BC7345A47E6564EEF9C8BF5312D6613F75",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1301/"
+    },
+    "31 USC 1502": {
+      "source_sha256": "2EB15EEA0E379CF9AE61BB16F92F773B36882AADD50CC0412A6609D865515BD0",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1502/"
+    },
+    "31 USC 1341": {
+      "source_sha256": "593519C4D672D70F2B7915B5495C848E18B68AC24542D05A29D86463538F747E",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1341/"
+    },
+    "31 USC 1501": {
+      "source_sha256": "C2552DC00F5B57A14815B5F0FA61A783A251C603A02AE10CB4FCAD85E1BC2283",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1501/"
+    },
+    "31 USC 1517": {
+      "source_sha256": "1B980FBFE3D4CC1D17EE275E8860778BA9D8893096BA0264C00E1C69576A121D",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1517/"
+    }
+  },
+  "records": [
+    {
+      "id": "CHIPS-FISCAL-001",
+      "candidate": "CHIPS-PROV-001",
+      "fund": "Commerce semiconductor fund",
+      "locator": "Division A, section 102(a)(2)",
+      "pages": [
+        8,
+        9
+      ],
+      "amounts": {
+        "2022": 24000000000,
+        "2023": 7000000000,
+        "2024": 6300000000,
+        "2025": 6100000000,
+        "2026": 6600000000
+      },
+      "availability": "Generally until expended, subject to statutory exceptions",
+      "restrictions": [
+        "Purpose-specific allocations",
+        "Loan subsidy and guarantee limits",
+        "Transfers, administration, and oversight"
+      ],
+      "total_enacted_usd": 50000000000,
+      "amount_evidence": [
+        {
+          "fiscal_year": "2022",
+          "amount_usd": 24000000000,
+          "matched_anchor": "24,000,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (a)(1),out of amounts in the Treasury not otherwise appropriated— (i) for fiscal year 2022,$24,000,000,000,to remain available until expended,of which $19,000,000,000 shall be for section 9902 of Public Law 116–283,$2,000,000,000 shall be for subsection (c) of section 9906 of Public Law 116–283,$2,500,000,000 shall be for su",
+          "source_pdf_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "fiscal_year": "2023",
+          "amount_usd": 7000000000,
+          "matched_anchor": "7,000,000,000",
+          "excerpt": " of section 9906 of Public Law 116– 283,and $500,000,000 shall be for subsections (e) and (f) of section 9906 of Public Law 116–283; (ii) for fiscal year 2023,$7,000,000,000 to remain available until expended,of which $5,000,000,000 shall be for section 9902 of Public Law 116–283 and $2,000,000,000 shall be for subsections (c),(d),(e),and (f) of section 9906 of Public Law 116–283; (iii) for",
+          "source_pdf_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "fiscal_year": "2024",
+          "amount_usd": 6300000000,
+          "matched_anchor": "6,300,000,000",
+          "excerpt": "n 9902 of Public Law 116–283 and $2,000,000,000 shall be for subsections (c),(d),(e),and (f) of section 9906 of Public Law 116–283; (iii) for fiscal year 2024,$6,300,000,000,to remain available until expended,of which $5,000,000,000 shall be for section 9902 of Public Law 116–283 and $1,300,000,000 shall be for subsections (c),(d),(e),and (f) of section 9906 of Public Law 116–283; (iv) for ",
+          "source_pdf_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "fiscal_year": "2025",
+          "amount_usd": 6100000000,
+          "matched_anchor": "6,100,000,000",
+          "excerpt": "on 9902 of Public Law 116–283 and $1,300,000,000 shall be for subsections (c),(d),(e),and (f) of section 9906 of Public Law 116–283; (iv) for fiscal year 2025,$6,100,000,000,to remain available until expended,of which $5,000,000,000 shall be for section 9902 of Public Law 116–283 and $1,100,000,000 shall be for subsections (c),(d),(e),and (f) of section 9906 of Public Law 116–283; and (v) f",
+          "source_pdf_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "fiscal_year": "2026",
+          "amount_usd": 6600000000,
+          "matched_anchor": "6,600,000,000",
+          "excerpt": "9902 of Public Law 116–283 and $1,100,000,000 shall be for subsections (c),(d),(e),and (f) of section 9906 of Public Law 116–283; and (v) for fiscal year 2026,$6,600,000,000,to remain available until expended,of which $5,000,000,000 shall be for section 9902 of Public Law 116– 283 and $1,600,000,000 shall be for subsections (c),(d),(e),and (f) of section 9906 of Public Law 116–283.PUBLAWS w",
+          "source_pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "unobligated_balance_verified": false,
+      "apportionment_verified": false,
+      "allotment_verified": false,
+      "delegation_verified": false,
+      "specific_obligation_verified": false,
+      "payment_verified": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "id": "CHIPS-FISCAL-002",
+      "candidate": "CHIPS-PROV-002",
+      "fund": "Defense semiconductor fund",
+      "locator": "Division A, section 102(b)(2)",
+      "pages": [
+        10
+      ],
+      "amounts": {
+        "2023": 400000000,
+        "2024": 400000000,
+        "2025": 400000000,
+        "2026": 400000000,
+        "2027": 400000000
+      },
+      "availability": "Specified September 30 dates for each fiscal-year amount",
+      "restrictions": [
+        "Construction restriction",
+        "Allocation submissions",
+        "Transfer and account restrictions"
+      ],
+      "total_enacted_usd": 2000000000,
+      "amount_evidence": [
+        {
+          "fiscal_year": "2023",
+          "amount_usd": 400000000,
+          "matched_anchor": "400,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (b)(1),out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023,$400,000,000,to remain avail- able until September 30,2023; (B) for fiscal year 2024,$400,000,000,to remain avail- able until September 30,2024; (C) for fiscal year 2025,$400,000,000,to remain avail- able until September 30,2025; (D",
+          "source_pdf_pages": [
+            10
+          ]
+        },
+        {
+          "fiscal_year": "2024",
+          "amount_usd": 400000000,
+          "matched_anchor": "400,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (b)(1),out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023,$400,000,000,to remain avail- able until September 30,2023; (B) for fiscal year 2024,$400,000,000,to remain avail- able until September 30,2024; (C) for fiscal year 2025,$400,000,000,to remain avail- able until September 30,2025; (D",
+          "source_pdf_pages": [
+            10
+          ]
+        },
+        {
+          "fiscal_year": "2025",
+          "amount_usd": 400000000,
+          "matched_anchor": "400,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (b)(1),out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023,$400,000,000,to remain avail- able until September 30,2023; (B) for fiscal year 2024,$400,000,000,to remain avail- able until September 30,2024; (C) for fiscal year 2025,$400,000,000,to remain avail- able until September 30,2025; (D",
+          "source_pdf_pages": [
+            10
+          ]
+        },
+        {
+          "fiscal_year": "2026",
+          "amount_usd": 400000000,
+          "matched_anchor": "400,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (b)(1),out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023,$400,000,000,to remain avail- able until September 30,2023; (B) for fiscal year 2024,$400,000,000,to remain avail- able until September 30,2024; (C) for fiscal year 2025,$400,000,000,to remain avail- able until September 30,2025; (D",
+          "source_pdf_pages": [
+            10
+          ]
+        },
+        {
+          "fiscal_year": "2027",
+          "amount_usd": 400000000,
+          "matched_anchor": "400,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (b)(1),out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023,$400,000,000,to remain avail- able until September 30,2023; (B) for fiscal year 2024,$400,000,000,to remain avail- able until September 30,2024; (C) for fiscal year 2025,$400,000,000,to remain avail- able until September 30,2025; (D",
+          "source_pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "unobligated_balance_verified": false,
+      "apportionment_verified": false,
+      "allotment_verified": false,
+      "delegation_verified": false,
+      "specific_obligation_verified": false,
+      "payment_verified": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "id": "CHIPS-FISCAL-003",
+      "candidate": "CHIPS-PROV-003",
+      "fund": "NSF semiconductor workforce fund",
+      "locator": "Division A, section 102(d)(2)",
+      "pages": [
+        13
+      ],
+      "amounts": {
+        "2023": 25000000,
+        "2024": 25000000,
+        "2025": 50000000,
+        "2026": 50000000,
+        "2027": 50000000
+      },
+      "availability": "Until expended",
+      "restrictions": [
+        "Program purpose",
+        "Allocation submissions",
+        "Applicable transfers"
+      ],
+      "total_enacted_usd": 200000000,
+      "amount_evidence": [
+        {
+          "fiscal_year": "2023",
+          "amount_usd": 25000000,
+          "matched_anchor": "25,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (d)(1),out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023,$25,000,000,to remain avail- able until expended; (B) for fiscal year 2024,$25,000,000,to remain avail- able until expended; (C) for fiscal year 2025,$50,000,000,to remain avail- able until expended; (D) for fiscal year 2026,$50,00",
+          "source_pdf_pages": [
+            13
+          ]
+        },
+        {
+          "fiscal_year": "2024",
+          "amount_usd": 25000000,
+          "matched_anchor": "25,000,000",
+          "excerpt": "urposes,there is appropriated to the Fund established in subsection (d)(1),out of amounts in the Treasury not otherwise appropriated— (A) for fiscal year 2023,$25,000,000,to remain avail- able until expended; (B) for fiscal year 2024,$25,000,000,to remain avail- able until expended; (C) for fiscal year 2025,$50,000,000,to remain avail- able until expended; (D) for fiscal year 2026,$50,00",
+          "source_pdf_pages": [
+            13
+          ]
+        },
+        {
+          "fiscal_year": "2025",
+          "amount_usd": 50000000,
+          "matched_anchor": "50,000,000",
+          "excerpt": "ear 2023,$25,000,000,to remain avail- able until expended; (B) for fiscal year 2024,$25,000,000,to remain avail- able until expended; (C) for fiscal year 2025,$50,000,000,to remain avail- able until expended; (D) for fiscal year 2026,$50,000,000,to remain avail- able until expended; and (E) for fiscal year 2027,$50,000,000,to remain avail- able until expended. (3) ALLOCATION AUTHORITY.— ",
+          "source_pdf_pages": [
+            13
+          ]
+        },
+        {
+          "fiscal_year": "2026",
+          "amount_usd": 50000000,
+          "matched_anchor": "50,000,000",
+          "excerpt": "ear 2023,$25,000,000,to remain avail- able until expended; (B) for fiscal year 2024,$25,000,000,to remain avail- able until expended; (C) for fiscal year 2025,$50,000,000,to remain avail- able until expended; (D) for fiscal year 2026,$50,000,000,to remain avail- able until expended; and (E) for fiscal year 2027,$50,000,000,to remain avail- able until expended. (3) ALLOCATION AUTHORITY.— ",
+          "source_pdf_pages": [
+            13
+          ]
+        },
+        {
+          "fiscal_year": "2027",
+          "amount_usd": 50000000,
+          "matched_anchor": "50,000,000",
+          "excerpt": "ear 2023,$25,000,000,to remain avail- able until expended; (B) for fiscal year 2024,$25,000,000,to remain avail- able until expended; (C) for fiscal year 2025,$50,000,000,to remain avail- able until expended; (D) for fiscal year 2026,$50,000,000,to remain avail- able until expended; and (E) for fiscal year 2027,$50,000,000,to remain avail- able until expended. (3) ALLOCATION AUTHORITY.— ",
+          "source_pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "unobligated_balance_verified": false,
+      "apportionment_verified": false,
+      "allotment_verified": false,
+      "delegation_verified": false,
+      "specific_obligation_verified": false,
+      "payment_verified": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "id": "CHIPS-FISCAL-004",
+      "candidate": null,
+      "fund": "Public Wireless Supply Chain Innovation Fund",
+      "locator": "Division A, section 106(a)",
+      "pages": [
+        28
+      ],
+      "amounts": {
+        "2022": 150000000,
+        "2023": 1350000000
+      },
+      "availability": "FY2022 through 2031-09-30; FY2023 through 2032-09-30",
+      "restrictions": [
+        "Program purpose",
+        "Administrative spending cap",
+        "Inspector General transfer"
+      ],
+      "total_enacted_usd": 1500000000,
+      "amount_evidence": [
+        {
+          "fiscal_year": "2022",
+          "amount_usd": 150000000,
+          "matched_anchor": "150,000,000",
+          "excerpt": "(Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4652(a)(1)),out of amounts in the Treasury not otherwise appropriated— (1) $150,000,000 for fiscal year 2022,to remain available until September 30,2031; and (2) $1,350,000,000 for fiscal year 2023,to remain available until September 30,2032. (b) USE OF FUNDS,ADMINISTRATION,AND OVERSIGHT.—Of the amounts ma",
+          "source_pdf_pages": [
+            28
+          ]
+        },
+        {
+          "fiscal_year": "2023",
+          "amount_usd": 1350000000,
+          "matched_anchor": "1,350,000,000",
+          "excerpt": "2(a)(1)),out of amounts in the Treasury not otherwise appropriated— (1) $150,000,000 for fiscal year 2022,to remain available until September 30,2031; and (2) $1,350,000,000 for fiscal year 2023,to remain available until September 30,2032. (b) USE OF FUNDS,ADMINISTRATION,AND OVERSIGHT.—Of the amounts made available under subsection (a)— (1) not more than 5 percent of the amounts allocated p",
+          "source_pdf_pages": [
+            28
+          ]
+        }
+      ],
+      "full_subsection_verified": false,
+      "current_law_verified": false,
+      "unobligated_balance_verified": false,
+      "apportionment_verified": false,
+      "allotment_verified": false,
+      "delegation_verified": false,
+      "specific_obligation_verified": false,
+      "payment_verified": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "scope_limitations": [
+    "Not exhaustive of all appropriations in the Act",
+    "Annual amounts checked against designated PDF page sets",
+    "Amount matches do not establish complete subsection verification",
+    "Enacted amounts are not current available balances",
+    "Subsequent amendments and fiscal actions not reconciled",
+    "No transaction, obligation, or payment adjudicated"
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false,
+  "modifies_prior_evidence": false
+}

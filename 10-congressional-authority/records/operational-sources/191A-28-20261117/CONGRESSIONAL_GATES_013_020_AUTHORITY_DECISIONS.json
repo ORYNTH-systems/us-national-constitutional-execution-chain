@@ -1,0 +1,380 @@
+{
+  "step": "191A-28",
+  "classification": "CONGRESSIONAL_AUTHORITY_CHAIN_COMPLETION",
+  "prior_gate_001_007_sha256": "6CE7A717372550F3EABBB6F85DAD8A0BD2D63E8EE27F686BF848D43E2AE145CF",
+  "prior_gate_008_012_sha256": "BF00430515A19D4C949A5A1A581033AFBA855223A06F7837195408CC66051AC1",
+  "operational_baseline_sha256": "5CB7BE761E3AAA904212FA51616794C429BDB2E1A355C3183B600BA11E5CDB2A",
+  "new_gate_count": 8,
+  "total_gate_count": 20,
+  "new_records": [
+    {
+      "gate_id": "ARTI-GATE-013",
+      "stage": "Appropriations and spending authority",
+      "responsible_actors": [
+        "House",
+        "Senate",
+        "President",
+        "Federal agencies and accountable officials"
+      ],
+      "authority_sources_for_review": [
+        "Article I Section 7 Clause 1",
+        "Article I Section 8",
+        "Article I Section 9 Clause 7",
+        "Applicable appropriations statutes",
+        "31 USC 1301",
+        "31 USC 1341",
+        "31 USC 1501"
+      ],
+      "required_evidence": [
+        "Enacted appropriation or other budget authority",
+        "Purpose and availability",
+        "Amount and period of availability",
+        "Applicable obligation and expenditure record"
+      ],
+      "legal_effect": "Federal funds may be obligated and expended only within applicable legal authority.",
+      "blocking_conditions": [
+        "No legally available budget authority",
+        "Purpose, amount, or time restriction violated",
+        "Unverified obligation authority"
+      ],
+      "critical_distinctions": [
+        "Authorization of a program is not necessarily an appropriation.",
+        "An appropriation does not independently authorize every agency action.",
+        "The House revenue-origination rule does not mean all appropriations originate constitutionally in the House."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-014",
+      "stage": "Executive implementation",
+      "responsible_actors": [
+        "President",
+        "Authorized executive officers",
+        "Agencies"
+      ],
+      "authority_sources_for_review": [
+        "Article II Sections 1 and 3",
+        "Enacted organic and program statutes",
+        "Applicable administrative and procedural statutes"
+      ],
+      "required_evidence": [
+        "Operative enacted law",
+        "Agency jurisdiction",
+        "Officer appointment or authorization",
+        "Applicable delegation",
+        "Required administrative procedure",
+        "Decision and action records"
+      ],
+      "legal_effect": "An authorized official implements law within the powers and limits legally assigned.",
+      "blocking_conditions": [
+        "No operative statutory or constitutional authority",
+        "Invalid or exceeded delegation",
+        "Required procedure omitted",
+        "Controlling judicial restriction"
+      ],
+      "critical_distinctions": [
+        "Executive implementation is not itself congressional enactment.",
+        "Appropriated funds do not cure missing substantive authority.",
+        "Agency guidance does not automatically create binding law."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-015",
+      "stage": "Congressional oversight",
+      "responsible_actors": [
+        "House",
+        "Senate",
+        "Committees",
+        "Authorized committee chairs and members"
+      ],
+      "authority_sources_for_review": [
+        "Article I legislative powers",
+        "Article I Section 5",
+        "Applicable chamber rules",
+        "Applicable subpoena statutes and judicial precedent"
+      ],
+      "required_evidence": [
+        "Committee jurisdiction",
+        "Authorized oversight purpose",
+        "Applicable committee rules",
+        "Valid authorization of requested action",
+        "Hearing, request, or subpoena record",
+        "Compliance or challenge record"
+      ],
+      "legal_effect": "Congress may conduct oversight within constitutionally and legally applicable limits.",
+      "blocking_conditions": [
+        "No valid jurisdiction or authorization for a compulsory demand",
+        "Applicable privilege or constitutional restriction unresolved",
+        "Required procedural conditions unmet"
+      ],
+      "critical_distinctions": [
+        "A committee chair does not possess unlimited compulsory authority.",
+        "Oversight is not identical to prosecution or judicial adjudication.",
+        "Enforcement of congressional subpoenas can require separate legal proceedings."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-016",
+      "stage": "Judicial challenge and review",
+      "responsible_actors": [
+        "Courts with jurisdiction",
+        "Parties with legally cognizable claims"
+      ],
+      "authority_sources_for_review": [
+        "Article III",
+        "Applicable jurisdictional statutes",
+        "Applicable causes of action and review statutes",
+        "Controlling judicial precedent"
+      ],
+      "required_evidence": [
+        "Identified governmental act",
+        "Proper court and jurisdiction",
+        "Standing and justiciability analysis",
+        "Available cause of action",
+        "Reviewability and timing",
+        "Relevant record and requested relief"
+      ],
+      "legal_effect": "A court may adjudicate an authorized case or controversy and grant legally available relief.",
+      "blocking_conditions": [
+        "No jurisdiction",
+        "No standing or other justiciability requirement",
+        "No applicable avenue of review",
+        "Procedural bar"
+      ],
+      "critical_distinctions": [
+        "Not every governmental action is immediately reviewable.",
+        "A disputed authority claim is not automatically a judicial holding.",
+        "Judicial review does not itself enact or appropriate funds."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-017",
+      "stage": "Nonstatutory congressional actions",
+      "responsible_actors": [
+        "House",
+        "Senate",
+        "Congress acting under applicable constitutional provisions"
+      ],
+      "authority_sources_for_review": [
+        "Article I Sections 2, 3, 5 and 7",
+        "Article V",
+        "Applicable chamber rules",
+        "Relevant judicial precedent"
+      ],
+      "required_evidence": [
+        "Instrument classification",
+        "Constitutional basis",
+        "Required chamber vote or action",
+        "Presentment analysis where required",
+        "Official journal or authenticated resolution"
+      ],
+      "legal_effect": "A congressional action may have an internal, constitutional, or statutory consequence depending on its type.",
+      "blocking_conditions": [
+        "Instrument type unresolved",
+        "Required chamber action missing",
+        "Presentment improperly bypassed where constitutionally required"
+      ],
+      "critical_distinctions": [
+        "Simple resolutions generally govern one chamber and are not statutes.",
+        "Concurrent resolutions generally do not enact ordinary binding federal law.",
+        "Some constitutional actions, including Article V proposals, do not require presidential presentment.",
+        "A legislative veto cannot evade constitutional bicameralism and presentment requirements."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-018",
+      "stage": "Article V constitutional amendment",
+      "responsible_actors": [
+        "House and Senate",
+        "State legislatures or ratifying conventions",
+        "States participating in the convention application process"
+      ],
+      "authority_sources_for_review": [
+        "Article V",
+        "Applicable ratification and certification law",
+        "Relevant judicial precedent"
+      ],
+      "required_evidence": [
+        "Valid proposal route",
+        "Required two-thirds congressional proposal vote or convention route",
+        "Proposed amendment text",
+        "Specified ratification mode",
+        "Ratification by three-fourths of states",
+        "Official ratification records"
+      ],
+      "legal_effect": "A proposed amendment becomes part of the Constitution only after satisfaction of Article V requirements.",
+      "blocking_conditions": [
+        "Proposal threshold unmet",
+        "Ratification threshold unmet",
+        "Ratification method or other Article V requirement unresolved"
+      ],
+      "critical_distinctions": [
+        "The convention proposal route differs from congressional proposal.",
+        "Article V proposals are not presented to the President for signature.",
+        "Ordinary legislative majorities cannot amend the Constitution.",
+        "Article V contains an equal-suffrage-in-the-Senate limitation."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-019",
+      "stage": "Delegation and bounded authority",
+      "responsible_actors": [
+        "Congress",
+        "President where constitutionally applicable",
+        "Agency heads",
+        "Authorized subordinate officials"
+      ],
+      "authority_sources_for_review": [
+        "Enacted enabling statutes",
+        "Article I",
+        "Article II",
+        "Applicable delegation and appointment statutes",
+        "Controlling judicial precedent"
+      ],
+      "required_evidence": [
+        "Enabling authority",
+        "Delegating actor's authority",
+        "Valid delegation instrument",
+        "Scope and limitations",
+        "Effective period",
+        "Subdelegation authority if used",
+        "Specific action-to-authority match"
+      ],
+      "legal_effect": "An actor may exercise only the authority validly conferred and applicable to the action.",
+      "blocking_conditions": [
+        "Authority source absent",
+        "Delegation exceeds enabling authority",
+        "Unauthorized subdelegation",
+        "Expired or restricted authority",
+        "Action outside scope"
+      ],
+      "critical_distinctions": [
+        "Capability to perform an action does not confer legal authority.",
+        "A delegation cannot expand the delegator's own lawful powers.",
+        "Statutory and constitutional limits remain operative at execution."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-020",
+      "stage": "Publication, authentication and legal effect",
+      "responsible_actors": [
+        "Congressional enrollment officials",
+        "President where applicable",
+        "Office of the Federal Register and other authorized publication officials",
+        "Implementing agencies"
+      ],
+      "authority_sources_for_review": [
+        "Article I Section 7",
+        "1 USC Chapters 2 and 3",
+        "Federal Register Act where applicable",
+        "Specific statutory effective-date provisions"
+      ],
+      "required_evidence": [
+        "Authenticated enacted text",
+        "Public law identification if applicable",
+        "Official publication record",
+        "Enactment date",
+        "Effective-date clause or governing default rule",
+        "Any condition precedent, suspension, amendment, or judicial order"
+      ],
+      "legal_effect": "The authoritative legal text and operative dates are established for a particular law or provision.",
+      "blocking_conditions": [
+        "Enactment not established",
+        "Text identity unresolved",
+        "Effective date or applicable condition unresolved",
+        "Superseding law or controlling order not evaluated"
+      ],
+      "critical_distinctions": [
+        "Publication and enactment are different events.",
+        "An enacted law may have delayed or staggered effective dates.",
+        "An agency regulation has separate publication and effective-date requirements.",
+        "Official text authentication does not establish the legality of every implementing action."
+      ],
+      "source_provision_verification": "PENDING",
+      "current_law_review_complete": false,
+      "specific_government_action_verified": false,
+      "legal_analysis_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "coverage": [
+    "ARTI-GATE-001",
+    "ARTI-GATE-002",
+    "ARTI-GATE-003",
+    "ARTI-GATE-004",
+    "ARTI-GATE-005",
+    "ARTI-GATE-006",
+    "ARTI-GATE-007",
+    "ARTI-GATE-008",
+    "ARTI-GATE-009",
+    "ARTI-GATE-010",
+    "ARTI-GATE-011",
+    "ARTI-GATE-012",
+    "ARTI-GATE-013",
+    "ARTI-GATE-014",
+    "ARTI-GATE-015",
+    "ARTI-GATE-016",
+    "ARTI-GATE-017",
+    "ARTI-GATE-018",
+    "ARTI-GATE-019",
+    "ARTI-GATE-020"
+  ],
+  "operational_model": {
+    "ordinary_enactment": "Bicameral passage followed by constitutionally sufficient presidential disposition",
+    "spending": "Valid budget authority plus purpose, time, amount and obligation constraints",
+    "implementation": "Operative law plus valid actor-specific authority and applicable procedures",
+    "oversight": "Authorized congressional inquiry subject to jurisdiction and legal constraints",
+    "judicial_review": "Independent judicial process where jurisdiction and review conditions are satisfied",
+    "constitutional_amendment": "Separate Article V proposal and ratification route"
+  },
+  "verification_limits": [
+    "Twenty-gate analytical coverage is not twenty verified legal authorities.",
+    "Current statutes, case law, chamber rules and particular actions require independent source adjudication.",
+    "These gates represent branching legal processes, not a single compulsory sequence.",
+    "No specific government action or spending obligation is approved by this repository."
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

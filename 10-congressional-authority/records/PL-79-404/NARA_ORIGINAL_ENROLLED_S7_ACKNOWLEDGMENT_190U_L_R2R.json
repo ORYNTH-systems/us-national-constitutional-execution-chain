@@ -1,0 +1,67 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2R",
+  "record_type": "NARA_REFERENCE_ACKNOWLEDGMENT",
+  "created_utc": "2026-11-17T18:39:46.751193+00:00",
+  "target": {
+    "bill": "S. 7",
+    "congress": 79,
+    "public_law": "79-404",
+    "approval_date": "1946-06-11",
+    "citation": "60 Stat. 237"
+  },
+  "acknowledgment": {
+    "status": "RECEIPT_ACKNOWLEDGED",
+    "sender_display": "archives1reference",
+    "sender_email": "archives1reference+noreply@nara.gov",
+    "recipient": "ashley@orynth.net",
+    "subject": "Archival locator and reproduction request - S. 7, 79th Congress, Public Law 79-404 (1946)",
+    "displayed_received_date": "2026-11-17",
+    "displayed_received_time": "12:38 PM",
+    "time_zone": "NOT_ESTABLISHED",
+    "verified_utc_timestamp": null,
+    "source_type": "USER_PROVIDED_INBOX_DISPLAY",
+    "original_email_export_acquired": false,
+    "email_headers_independently_verified": false,
+    "acknowledgment_text": "Thank you for contacting Archives 1 Reference. We have received your request. We will assign it to a staff member, who will respond as soon as possible.\n\nThank you,\n\nA1 Reference Branch\nArchival Operations ? Washington, DC\nNational Archives and Records Administration",
+    "receipt_confirmed_by_acknowledgment": true,
+    "assigned_staff_member": null,
+    "reference_number": null,
+    "substantive_response_received": false
+  },
+  "evidence_classification": {
+    "level": "RECEIPT_ACKNOWLEDGMENT",
+    "supports": [
+      "NARA received the archival reference request",
+      "NARA indicated the request would be assigned to staff"
+    ],
+    "does_not_support": [
+      "Original instrument located",
+      "Original instrument digitized",
+      "Specific M1326 roll identified",
+      "Original signatures independently verified",
+      "Complete enrolled text independently compared"
+    ]
+  },
+  "baseline": {
+    "r2q_sha256": "747e921196cf1cd5ab3c3626e9ad7c26ea05724065daa31fb30c46f335b24da3",
+    "r2p_request_sha256": "661a71f99e7bbb71695a082020edbf040252efd961b35aea2979dcdc53d73485",
+    "r2p_tracking_sha256": "ccd82d031ceb8a787f1d8aee3710190993effa8ab64ee1ed975d6aae0b33de1b"
+  },
+  "outstanding": {
+    "nara_staff_assignment": "PENDING",
+    "nara_substantive_response": "AWAITING",
+    "original_signed_enrolled_instrument": "NOT_ACQUIRED",
+    "exact_archival_locator": "NOT_IDENTIFIED",
+    "microfilm_roll": "NOT_IDENTIFIED",
+    "digital_reproduction": "NOT_ACQUIRED",
+    "complete_enrolled_text_comparison": "NOT_CERTIFIED"
+  },
+  "legal_boundary": {
+    "published_statute_validity_disputed": false,
+    "repository_execution_permission_admitted": false
+  },
+  "repository_controls": {
+    "prior_evidence_modified": false,
+    "git_stage_commit_push_authorized": false
+  }
+}

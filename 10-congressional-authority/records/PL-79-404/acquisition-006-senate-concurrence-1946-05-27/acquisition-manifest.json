@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "event_id": "NCEC-PL-79-404-ACQ-006",
+  "case_id": "NCEC-PL-79-404",
+  "source_publisher": "United States Department of Justice",
+  "source_type": "Historical congressional proceedings compilation",
+  "source_url": "https://www.justice.gov/jmd/ls/legislative_histories/pl79-404/proceedings-05-1946.pdf",
+  "final_url": "https://www.justice.gov/sites/default/files/jmd/legacy/2013/11/19/proceedings-05-1946.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "content_bytes": 9876991,
+  "content_sha256": "51b5fabd2b95d6fc9280618f614bf62f3b45538fce7fbed9ec83c8f8d1027b06",
+  "house_passage_record_path": "10-congressional-authority/records/PL-79-404/HOUSE_PASSAGE_EVIDENCE_RECORD.json",
+  "house_passage_record_sha256": "36871c8ff291f7040aa59c6f145462ab9d382b4d87f4fd4a61bb908b52b2af4c",
+  "candidate_senate_action_date": "1946-05-27",
+  "candidate_congressional_record_page": 5791,
+  "senate_concurrence_verified": false,
+  "bicameral_text_reconciled": false,
+  "presentment_verified": false,
+  "execution_permission_admitted": false,
+  "status": "SENATE_CONCURRENCE_SOURCE_ACQUIRED_REVIEW_PENDING"
+}

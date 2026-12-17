@@ -1,0 +1,196 @@
+{
+    "schema_version":  "1.0.0",
+    "operation":  "D47-C18-R137-P41A",
+    "record_class":  "PRELIMINARY_INTERVENING_AMENDMENT_REVIEW",
+    "created_utc":  "2026-11-24T00:59:35.2078194Z",
+    "repository_head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+    "repository_branch":  "feature/declaration-foundation-batch-011",
+    "review_origin":  "EXTERNAL_ASSISTANT_SOURCE_EXAMINATION",
+    "independent_human_legal_review":  false,
+    "acquisition_archive_sha256":  "968AD0AF714527A463BC4145CEA8328D0343DDE5129993E4C919BDB7F9AC55EC",
+    "acquisition_manifest_sha256":  "76339D08BB08209CF0299EC1DB1506F9DBC1F51115BE8F212DD9A0DC08798290",
+    "source_binding":  [
+                           {
+                               "id":  "P40B-S01-HTML",
+                               "law":  "PL104-317",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.htm",
+                               "sha256":  "289A78C5C5052EAA0ADB6F8B60DCC51CB4554A48C4A6FC30D2B0E753E132537A",
+                               "bytes":  44066,
+                               "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-104publ317/html/PLAW-104publ317.htm",
+                               "representation":  "html"
+                           },
+                           {
+                               "id":  "P40B-S01-PDF",
+                               "law":  "PL104-317",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-104publ317.pdf",
+                               "sha256":  "0BACE81DF26895C6925ED3FB25231A270E264EB4C4954CF469F96980DE469758",
+                               "bytes":  246202,
+                               "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-104publ317/pdf/PLAW-104publ317.pdf",
+                               "representation":  "pdf"
+                           },
+                           {
+                               "id":  "P40B-S02-HTML",
+                               "law":  "PL115-31",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.htm",
+                               "sha256":  "8F26CE32F2447289BB467BA37D0F826CFCF35B9BD9CF5F7AD24889FD6C33698D",
+                               "bytes":  2441539,
+                               "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-115publ31/html/PLAW-115publ31.htm",
+                               "representation":  "html"
+                           },
+                           {
+                               "id":  "P40B-S02-PDF",
+                               "law":  "PL115-31",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-115publ31.pdf",
+                               "sha256":  "2800A8D34079A7D776C71B860CCEFD8483C42145832C420186A425F23C6AAABA",
+                               "bytes":  2030090,
+                               "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-115publ31/pdf/PLAW-115publ31.pdf",
+                               "representation":  "pdf"
+                           },
+                           {
+                               "id":  "P40B-S03-HTML",
+                               "law":  "PL116-159",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.htm",
+                               "sha256":  "F1E6D25241D42CD10F6705A5853371E0D1A40E0639160F38032E69BB3CB98FEC",
+                               "bytes":  148173,
+                               "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-116publ159/html/PLAW-116publ159.htm",
+                               "representation":  "html"
+                           },
+                           {
+                               "id":  "P40B-S03-PDF",
+                               "law":  "PL116-159",
+                               "path":  "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/intervening-amendments-p41a/PLAW-116publ159.pdf",
+                               "sha256":  "9F1868C0573F6A15068D7A3CEE9A6765E4BFAEEAA0DA89BFABF9367A69F1B9C4",
+                               "bytes":  300725,
+                               "source_url":  "https://www.govinfo.gov/content/pkg/PLAW-116publ159/pdf/PLAW-116publ159.pdf",
+                               "representation":  "pdf"
+                           }
+                       ],
+    "protected_record_binding":  {
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/statutory-dependency-register.json":  "AF207A10373A645225A3C557993AB2569D328C9AD29CF7BDF64F5A573E370015",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/district-statutory-applicability-matrix.json":  "618E25A038D0DB0F20BCD4F2E7EE72B65C7EF90CB5C641E8880E8CC71D021F52",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/statutory-predicate-reconciliation.json":  "B58AB4B07572E39CAF56947A794E4F68C933BD697844431C24C432112415D32A",
+                                     "09-evidence-and-record-integrity/records/official-source-snapshots/judicial-historical-authority-d47-p37a/temporal-dependency-correction.json":  "DBF292256BFA92B7BF35DFE7E793F7C99CCA7EE9B7A7C29882FF22E277420EA1"
+                                 },
+    "identified_instruments":  [
+                                   "102-361",
+                                   "104-317",
+                                   "109-8",
+                                   "112-121",
+                                   "115-31",
+                                   "115-72",
+                                   "116-159",
+                                   "116-325",
+                                   "119-76"
+                               ],
+    "intervening_amendment_findings":  [
+                                           {
+                                               "finding_id":  "P41A-AMEND-1996-001",
+                                               "public_law":  "104-317",
+                                               "provision":  "Title III Section 307",
+                                               "citation":  "110 Stat. 3852",
+                                               "enactment_date":  "1996-10-19",
+                                               "amended_law":  "102-361",
+                                               "amended_provision":  "Section 3(b), first sentence",
+                                               "prior_temporal_origin":  "DATE_OF_ENACTMENT",
+                                               "revised_temporal_origin":  "APPOINTMENT_DATE_OF_JUDGE_FILLING_TEMPORARY_POSITION",
+                                               "html_source":  "PLAW-104publ317.htm",
+                                               "pdf_source":  "PLAW-104publ317.pdf",
+                                               "review_status":  "EXTERNAL_TEXT_REVIEW_REPORTED",
+                                               "appointment_history_verified":  false,
+                                               "current_office_effect_certified":  false
+                                           },
+                                           {
+                                               "finding_id":  "P41A-AMEND-2017-001",
+                                               "public_law":  "115-31",
+                                               "provision":  "Division E Title III Section 307",
+                                               "citation":  "131 Stat. 347-348",
+                                               "enactment_date":  "2017-05-05",
+                                               "amended_law":  "112-121",
+                                               "amended_provision":  "Section 2(a)(2)",
+                                               "modification":  "EXPANDS_EXCEPTION_LIST_AND_ADDS_F_G_H",
+                                               "affected_districts":  [
+                                                                          "MI-E",
+                                                                          "PR",
+                                                                          "VA-E"
+                                                                      ],
+                                               "vacancy_ordinal":  1,
+                                               "threshold_years":  6,
+                                               "comparator":  "GREATER_THAN_OR_EQUAL",
+                                               "temporal_origin":  "ENACTMENT_OF_AMENDED_2012_ACT",
+                                               "qualifying_causes":  [
+                                                                         "DEATH",
+                                                                         "RETIREMENT",
+                                                                         "RESIGNATION",
+                                                                         "REMOVAL"
+                                                                     ],
+                                               "statutory_consequence":  "QUALIFYING_VACANCY_NOT_FILLED",
+                                               "html_source":  "PLAW-115publ31.htm",
+                                               "pdf_source":  "PLAW-115publ31.pdf",
+                                               "review_status":  "EXTERNAL_TEXT_REVIEW_REPORTED",
+                                               "vacancy_history_verified":  false,
+                                               "current_office_effect_certified":  false
+                                           },
+                                           {
+                                               "finding_id":  "P41A-AMEND-2020-001",
+                                               "public_law":  "116-159",
+                                               "provision":  "Division A Section 139",
+                                               "enactment_date":  "2020-10-01",
+                                               "amended_law":  "112-121",
+                                               "amended_provision":  "Section 2(b)(2)(C)(i)",
+                                               "affected_district":  "TN-E",
+                                               "vacancy_ordinal":  1,
+                                               "prior_threshold_years":  5,
+                                               "revised_threshold_years":  9,
+                                               "modification":  "THRESHOLD_EXTENSION",
+                                               "html_source":  "PLAW-116publ159.htm",
+                                               "pdf_source":  "PLAW-116publ159.pdf",
+                                               "review_status":  "EXTERNAL_HTML_TEXT_REVIEW_REPORTED",
+                                               "pdf_text_crosscheck":  "PENDING",
+                                               "vacancy_history_verified":  false,
+                                               "current_office_effect_certified":  false
+                                           }
+                                       ],
+    "accounting":  {
+                       "identified_instruments":  9,
+                       "newly_reviewed_instruments":  3,
+                       "acquired_representations":  6,
+                       "immediate_amendment_targets":  15,
+                       "preliminary_vacancy_predicates":  26,
+                       "districts_mapped":  15,
+                       "controlling_dates_certified":  0,
+                       "district_lineages_certified":  0
+                   },
+    "unresolved_requirements":  [
+                                    "RECONCILE_ALL_INTERVENING_AMENDMENTS_WITH_SUCCESSOR_PROVISIONS",
+                                    "COMPLETE_2020_INTERVENING_PDF_TEXT_CROSSCHECK",
+                                    "VERIFY_HISTORICAL_VACANCY_AND_APPOINTMENT_EVENTS",
+                                    "RECONCILE_DELAWARE_CROSS_REFERENCE",
+                                    "VERIFY_CONGRESSIONAL_REAUTHORIZATION_REVIEW_COMPLIANCE",
+                                    "RESOLVE_OR_RETAIN_ENACTMENT_DATE_EXCEPTION",
+                                    "RECONCILE_NARA_PROVENANCE_EXCEPTION",
+                                    "VERIFY_CURRENT_AUTHORIZED_SEATS"
+                                ],
+    "controlling_status":  {
+                               "historical_approval_date_supported":  "2026-02-06",
+                               "conditional_section_5_effective_date":  "2026-04-01",
+                               "prior_candidate_dates":  [
+                                                             "2031-01-12",
+                                                             "2032-10-26"
+                                                         ],
+                               "candidate_dates_certified":  false,
+                               "controlling_enactment_date_admitted":  false,
+                               "enactment_date_conflict":  "OPEN_BLOCKED",
+                               "nara_provenance_exception":  "OPEN_BLOCKED",
+                               "delaware_xref":  "OBSERVED_UNRESOLVED",
+                               "reauthorization_compliance":  "NOT_VERIFIED",
+                               "historical_dependency_closure":  "PENDING",
+                               "amendment_chain_certified":  false,
+                               "appointment_history_verified":  false,
+                               "vacancy_history_verified":  false,
+                               "current_authorized_seats_certified":  false,
+                               "incumbent_termination_inferred":  false,
+                               "r137_formal_gate":  "NOT_VERIFIED",
+                               "legal_admission":  false,
+                               "execution_permission":  false
+                           }
+}

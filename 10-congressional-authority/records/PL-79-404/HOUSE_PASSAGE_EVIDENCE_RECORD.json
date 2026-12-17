@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "record_id": "NCEC-PL-79-404-HOUSE-PASSAGE-001",
+  "case_id": "NCEC-PL-79-404",
+  "bill": "S. 7",
+  "congress": 79,
+  "chamber": "HOUSE",
+  "action_date": "1946-05-24",
+  "source": {
+    "pdf_path": "10-congressional-authority/records/PL-79-404/acquisition-005-house-floor-1946-05-24/CONGRESSIONAL_RECORD_HOUSE_1946-05-24.pdf",
+    "pdf_sha256": "4931f584322d2a13c7a1db94b847c4f8ebbc1746f85f6e91b6b8c33e6b9a7d3e",
+    "manifest_path": "10-congressional-authority/records/PL-79-404/acquisition-005-house-floor-1946-05-24/acquisition-manifest.json",
+    "manifest_sha256": "747e2709fd545a3a21996507c2f08f096da1c0c21965fb520ad66acfbc166939",
+    "committee_record_sha256": "234ea8373a5c9acd544cf28abf474e46ff99d936da0e39c784222c42358e0038",
+    "senate_passage_record_sha256": "edcd22ed24446e4bb768e2a85b5279e4cb628813c3eb543eb837eeb560b19161"
+  },
+  "evidence_anchors": [
+    {
+      "pdf_page": 84,
+      "event": "House Resolution 615 identifies S. 7"
+    },
+    {
+      "pdf_page": 86,
+      "event": "Committee of the Whole consideration"
+    },
+    {
+      "pdf_page": 103,
+      "event": "Replacement amendment presented"
+    },
+    {
+      "pdf_page": 107,
+      "event": "Committee amendment adopted and reported"
+    },
+    {
+      "pdf_page": 107,
+      "event": "House amendment adopted; third reading; passage"
+    },
+    {
+      "pdf_page": 124,
+      "event": "Senate notified of House passage with amendment"
+    }
+  ],
+  "adjudication": {
+    "house_floor_consideration": "TEXT_VERIFIED",
+    "house_amendment_adoption": "TEXT_VERIFIED",
+    "house_third_reading": "TEXT_VERIFIED",
+    "house_passage": "TEXT_VERIFIED",
+    "senate_receipt_of_house_message": "TEXT_VERIFIED",
+    "house_amended_text_reconciled": false,
+    "senate_concurrence_in_house_amendment": "NOT_VERIFIED",
+    "bicameral_text_identity": "NOT_VERIFIED",
+    "presentment": "NOT_VERIFIED",
+    "presidential_signature": "NOT_INDEPENDENTLY_VERIFIED",
+    "current_statutory_effect": "NOT_VERIFIED",
+    "delegated_execution": "NOT_VERIFIED"
+  },
+  "legal_boundary": {
+    "house_passage_is_not_senate_concurrence": true,
+    "house_passage_is_not_enactment": true,
+    "execution_permission_admitted": false
+  },
+  "status": "HOUSE_PASSAGE_TEXT_VERIFIED_SENATE_CONCURRENCE_PENDING"
+}

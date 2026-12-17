@@ -1,0 +1,349 @@
+{
+  "step": "191A-20",
+  "classification": "CONSTITUTIONAL_TEXT_RECONCILIATION_REVIEW",
+  "source_sha256": {
+    "original_constitution": "1F1312439D49932C19745D08391BE7A310B8AC00879515F50E25F75EACB63E13",
+    "amendments": "D95E6A790313BD7E93ABDD311159DB139DE63BB9A373D67C583B0C9CC44AB3A2",
+    "preliminary_findings": "AD26155B151EC24C1A725E5712210901C8B91BC0E25BC406F1D99553D5944C9F"
+  },
+  "original_constitution_extracted_characters": 29949,
+  "amendments_extracted_characters": 20568,
+  "constitutional_results": [
+    {
+      "review_id": "ARTI-ADJ-A01",
+      "constitutional_anchor": "Article I Section 1",
+      "candidate_text_matches": [
+        {
+          "phrase": "All legislative Powers herein granted",
+          "located": true,
+          "excerpt": "al Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America. Article. I. Section. 1. All legislative Powers herein granted shall be vested in a Congress of the United States, which shall consist of a Senate and House of Representatives. Section. 2. The House of Representatives shall be composed of Members chosen every second Year by the People of the several States, and"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A02",
+      "constitutional_anchor": "Article I Section 2; Fourteenth Amendment Section 2; relevant subsequent amendments",
+      "candidate_text_matches": [
+        {
+          "phrase": "chosen every second Year",
+          "located": true,
+          "excerpt": "l be vested in a Congress of the United States, which shall consist of a Senate and House of Representatives. Section. 2. The House of Representatives shall be composed of Members chosen every second Year by the People of the several States, and the Electors in each State shall have the Qualifications requisite for Electors of the most numerous Branch of the State Legislature. No Person shall be a Representative who shall not have attained to the Age"
+        },
+        {
+          "phrase": "Qualifications",
+          "located": true,
+          "excerpt": ". Section. 2. The House of Representatives shall be composed of Members chosen every second Year by the People of the several States, and the Electors in each State shall have the Qualifications requisite for Electors of the most numerous Branch of the State Legislature. No Person shall be a Representative who shall not have attained to the Age of twenty five Years, and been seven Years a Citizen of the United States, and who shall not, whe"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A03",
+      "constitutional_anchor": "Article I Section 2 Clause 5; House Rule I",
+      "candidate_text_matches": [
+        {
+          "phrase": "chuse their Speaker",
+          "located": true,
+          "excerpt": "hen vacancies happen in the Representation from any State, the Executive Authority thereof shall issue Writs of Election to fill such Vacancies. The House of Representatives shall chuse their Speaker and other Officers; and shall have the sole Power of Impeachment. Section. 3. The Senate of the United States shall be composed of two Senators from each State, chosen by the Legislature thereof, for six Years; and each Senator shall have one Vote. "
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A04",
+      "constitutional_anchor": "Article I Section 3; Seventeenth Amendment; Senate Rule I",
+      "candidate_text_matches": [
+        {
+          "phrase": "two Senators from each State",
+          "located": true,
+          "excerpt": "use of Representatives shall chuse their Speaker and other Officers; and shall have the sole Power of Impeachment. Section. 3. The Senate of the United States shall be composed of two Senators from each State, chosen by the Legislature thereof, for six Years; and each Senator shall have one Vote. Immediately after they shall be assembled in Consequence of the first Election, they shall be divided as equally as may be into three Classes. The Seats of the "
+        },
+        {
+          "phrase": "Vice President",
+          "located": true,
+          "excerpt": "d to the Age of thirty Years, and been nine Years a Citizen of the United States, and who shall not, when elected, be an Inhabitant of that State for which he shall be chosen. The Vice President of the United States shall be President of the Senate, but shall have no Vote, unless they be equally divided. The Senate shall chuse their other Officers, and also a President pro tempore, in the Absence of the Vice President, or when he shall exer"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A05",
+      "constitutional_anchor": "Article I Section 4 Clause 1; Seventeenth Amendment",
+      "candidate_text_matches": [
+        {
+          "phrase": "Times, Places and Manner",
+          "located": true,
+          "excerpt": "r Profit under the United States: but the Party convicted shall nevertheless be liable and subject to Indictment, Trial, Judgment and Punishment, according to Law. Section. 4. The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations, except as to the Places of chusing Senators. The Congress sh"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A06",
+      "constitutional_anchor": "Article I Section 5 Clause 1",
+      "candidate_text_matches": [
+        {
+          "phrase": "Judge of the Elections, Returns and Qualifications",
+          "located": true,
+          "excerpt": "mble at least once in every Year, and such Meeting shall be on the first Monday in December , unless they shall by Law appoint a different Day. Section. 5. Each House shall be the Judge of the Elections, Returns and Qualifications of its own Members, and a Majority of each shall constitute a Quorum to do Business; but a smaller Number may adjourn from day to day, and may be authorized to compel the Attendance of absent Members, in such Manner, and under such Penalties as each"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A07",
+      "constitutional_anchor": "Article I Section 5 Clause 1",
+      "candidate_text_matches": [
+        {
+          "phrase": "a Majority of each shall constitute a Quorum",
+          "located": true,
+          "excerpt": "nday in December , unless they shall by Law appoint a different Day. Section. 5. Each House shall be the Judge of the Elections, Returns and Qualifications of its own Members, and a Majority of each shall constitute a Quorum to do Business; but a smaller Number may adjourn from day to day, and may be authorized to compel the Attendance of absent Members, in such Manner, and under such Penalties as each House may provide. Each House may determine the Rules of its Proceed"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A08",
+      "constitutional_anchor": "Article I Section 5 Clause 2",
+      "candidate_text_matches": [
+        {
+          "phrase": "determine the Rules of its Proceedings",
+          "located": true,
+          "excerpt": "r may adjourn from day to day, and may be authorized to compel the Attendance of absent Members, in such Manner, and under such Penalties as each House may provide. Each House may determine the Rules of its Proceedings, punish its Members for disorderly Behaviour, and, with the Concurrence of two thirds, expel a Member. Each House shall keep a Journal of its Proceedings, and from time to time publish the same, excepting such Parts as may in their Judgment require "
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A09",
+      "constitutional_anchor": "Article I Section 5 Clause 2",
+      "candidate_text_matches": [
+        {
+          "phrase": "expel a Member",
+          "located": true,
+          "excerpt": "h Penalties as each House may provide. Each House may determine the Rules of its Proceedings, punish its Members for disorderly Behaviour, and, with the Concurrence of two thirds, expel a Member. Each House shall keep a Journal of its Proceedings, and from time to time publish the same, excepting such Parts as may in their Judgment require Secrecy; and the Yeas and Nays of the Members of either House on any question shall, at the Desire of "
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A10",
+      "constitutional_anchor": "Article I Section 5 Clause 3",
+      "candidate_text_matches": [
+        {
+          "phrase": "keep a Journal of its Proceedings",
+          "located": true,
+          "excerpt": "vide. Each House may determine the Rules of its Proceedings, punish its Members for disorderly Behaviour, and, with the Concurrence of two thirds, expel a Member. Each House shall keep a Journal of its Proceedings, and from time to time publish the same, excepting such Parts as may in their Judgment require Secrecy; and the Yeas and Nays of the Members of either House on any question shall, at the Desire of one fifth of those Present, be entered on the Journa"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    },
+    {
+      "review_id": "ARTI-ADJ-A11",
+      "constitutional_anchor": "Article I Section 5 Clause 4",
+      "candidate_text_matches": [
+        {
+          "phrase": "more than three days",
+          "located": true,
+          "excerpt": " shall, at the Desire of one fifth of those Present, be entered on the Journal. Neither House, during the Session of Congress, shall, without the Consent of the other, adjourn for more than three days, nor to any other Place than that in which the two Houses shall be sitting. Section. 6. The Senators and Representatives shall receive a Compensation for their Services, to be ascertained by Law, and paid out of the Treasury of the United States. Th"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "constitutional_interpretation_adjudicated": false
+    }
+  ],
+  "amendment_results": [
+    {
+      "amendment": "XII",
+      "candidate_text_matches": [
+        {
+          "phrase": "President",
+          "located": true,
+          "excerpt": " 1804. Note: A portion of Article II, section 1 of the Constitution was superseded by the 12th amendment. The Electors shall meet in their respective states and vote by ballot for President and Vice-President, one of whom, at least, shall not be an inhabitant of the same state with themselves; they shall name in their ballots the person voted for as President, and in distinct ballots the person voted for as Vice-President, and they sha"
+        },
+        {
+          "phrase": "Vice-President",
+          "located": true,
+          "excerpt": " portion of Article II, section 1 of the Constitution was superseded by the 12th amendment. The Electors shall meet in their respective states and vote by ballot for President and Vice-President, one of whom, at least, shall not be an inhabitant of the same state with themselves; they shall name in their ballots the person voted for as President, and in distinct ballots the person voted for as Vice-President, and they shall make distinct li"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XIV",
+      "candidate_text_matches": [
+        {
+          "phrase": "Representatives shall be apportioned",
+          "located": true,
+          "excerpt": "any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws. Section 2. Representatives shall be apportioned among the several States according to their respective numbers, counting the whole number of persons in each State, excluding Indians not taxed. But when the right to vote at any election for the choice of electors for President and Vice-President o"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XV",
+      "candidate_text_matches": [
+        {
+          "phrase": "right of citizens of the United States to vote",
+          "located": true,
+          "excerpt": "islation, the provisions of this article. *Changed by section 1 of the 26th amendment. AMENDMENT XV Passed by Congress February 26, 1869. Ratified February 3, 1870. Section 1. The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude-- Section 2. The Congress shall have power to enforce this article by appropriate legislation. AMENDMENT XVI Passed by"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XVII",
+      "candidate_text_matches": [
+        {
+          "phrase": "two Senators from each State",
+          "located": true,
+          "excerpt": "ress May 13, 1912. Ratified April 8, 1913. Note: Article I, section 3, of the Constitution was modified by the 17th amendment. The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures. When vacancies happen in the "
+        },
+        {
+          "phrase": "elected by the people",
+          "located": true,
+          "excerpt": "ril 8, 1913. Note: Article I, section 3, of the Constitution was modified by the 17th amendment. The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures. When vacancies happen in the representation of any S"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XIX",
+      "candidate_text_matches": [
+        {
+          "phrase": "right of citizens of the United States to vote",
+          "located": true,
+          "excerpt": "islation, the provisions of this article. *Changed by section 1 of the 26th amendment. AMENDMENT XV Passed by Congress February 26, 1869. Ratified February 3, 1870. Section 1. The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude-- Section 2. The Congress shall have power to enforce this article by appropriate legislation. AMENDMENT XVI Passed by"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XX",
+      "candidate_text_matches": [
+        {
+          "phrase": "terms of the President",
+          "located": true,
+          "excerpt": "te: Article I, section 4, of the Constitution was modified by section 2 of this amendment. In addition, a portion of the 12th amendment was superseded by section 3. Section 1. The terms of the President and Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and the terms o"
+        },
+        {
+          "phrase": "terms of Senators and Representatives",
+          "located": true,
+          "excerpt": "dition, a portion of the 12th amendment was superseded by section 3. Section 1. The terms of the President and Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and the terms of their successors shall then begin. Section 2. The Congress shall assemble at least once in every year, and su"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XXIII",
+      "candidate_text_matches": [
+        {
+          "phrase": "District constituting the seat of Government",
+          "located": true,
+          "excerpt": " States within seven years from the date of its submission to the States by the Congress. AMENDMENT XXIII Passed by Congress June 16, 1960. Ratified March 29, 1961. Section 1. The District constituting the seat of Government of the United States shall appoint in such manner as the Congress may direct: A number of electors of President and Vice President equal to the whole number of Senators and Representatives in Congress to which the District would be entitled if it we"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XXIV",
+      "candidate_text_matches": [
+        {
+          "phrase": "poll tax",
+          "located": true,
+          "excerpt": "rs for President or Vice President, or for Senator or Representative in Congress, shall not be denied or abridged by the United States or any State by reason of failure to pay any poll tax or other tax. Section 2. The Congress shall have power to enforce this article by appropriate legislation. AMENDMENT XXV Passed by Congress July 6, 1965. Ratified February 10, 1967. Note: Article II, section 1, of the Constitution was affected by th"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XXV",
+      "candidate_text_matches": [
+        {
+          "phrase": "vacancy in the office of the Vice President",
+          "located": true,
+          "excerpt": "amendment. Section 1. In case of the removal of the President from office or of his death or resignation, the Vice President shall become President. Section 2. Whenever there is a vacancy in the office of the Vice President, the President shall nominate a Vice President who shall take office upon confirmation by a majority vote of both Houses of Congress. Section 3. Whenever the President transmits to the President pro tempore of the Senate and the Speaker of the House"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    },
+    {
+      "amendment": "XXVI",
+      "candidate_text_matches": [
+        {
+          "phrase": "eighteen years of age",
+          "located": true,
+          "excerpt": "ed July 1, 1971. Note: Amendment 14, section 2, of the Constitution was modified by section 1 of the 26th amendment. Section 1. The right of citizens of the United States, who are eighteen years of age or older, to vote shall not be denied or abridged by the United States or by any State on account of age. Section 2. The Congress shall have power to enforce this article by appropriate legislation. AMENDMENT XXVII Originally proposed Sept. 25, 1789"
+        }
+      ],
+      "all_candidate_phrases_located": true,
+      "legal_effect_reconciled": false
+    }
+  ],
+  "amendment_relationships_for_review": {
+    "A01": [],
+    "A02": [
+      "XIV",
+      "XV",
+      "XIX",
+      "XX",
+      "XXIV",
+      "XXVI"
+    ],
+    "A03": [],
+    "A04": [
+      "XII",
+      "XVII",
+      "XX",
+      "XXV"
+    ],
+    "A05": [
+      "XV",
+      "XVII",
+      "XIX",
+      "XX",
+      "XXIV",
+      "XXVI"
+    ],
+    "A06": [
+      "XIV",
+      "XVII"
+    ],
+    "A07": [],
+    "A08": [],
+    "A09": [],
+    "A10": [],
+    "A11": []
+  },
+  "limitations": [
+    "Phrase matching does not authenticate complete clauses or establish legal interpretation.",
+    "Original Article I wording must be read alongside later constitutional amendments.",
+    "Amendment relevance is not the same as direct modification of an Article I clause.",
+    "Judicial decisions, federal statutes and current chamber rules remain separate review layers.",
+    "No actor-specific execution authority is established by this report."
+  ],
+  "constitutional_adjudication_complete": false,
+  "amendment_reconciliation_complete": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

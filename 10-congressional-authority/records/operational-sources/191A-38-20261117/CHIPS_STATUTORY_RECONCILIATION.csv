@@ -1,0 +1,13 @@
+provision_id,subject,gate_id,historical_reference_candidate,target_codified_section,comparison_category,codified_locator_found,full_text_legal_reconciliation,amendment_effect_adjudicated,current_law_through_2026_11_17_verified,canonical_promotion,execution_permission_admitted
+CHIPS-PROV-001,Commerce semiconductor fund appropriation,ARTI-GATE-013,"Division A, section 102(a)",,ENACTED_APPROPRIATION_OUTSIDE_TARGET_CODE_SECTIONS,False,PENDING,False,False,False,False
+CHIPS-PROV-002,Defense semiconductor fund appropriation,ARTI-GATE-013,"Division A, section 102(b)",,ENACTED_APPROPRIATION_OUTSIDE_TARGET_CODE_SECTIONS,False,PENDING,False,False,False,False
+CHIPS-PROV-003,NSF semiconductor workforce appropriation,ARTI-GATE-013,"Division A, section 102(d)",,ENACTED_APPROPRIATION_OUTSIDE_TARGET_CODE_SECTIONS,False,PENDING,False,False,False,False
+CHIPS-PROV-004,Semiconductor award restrictions,ARTI-GATE-014,Amendments to 15 U.S.C. 4652,4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-005,Required foreign-expansion agreement,ARTI-GATE-014,15 U.S.C. 4652(a)(6)(C),4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-006,Violation and recovery process,ARTI-GATE-014,15 U.S.C. 4652(a)(6)(C),4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-007,Mature-node funding authorization,ARTI-GATE-013,15 U.S.C. 4652(e)(6),4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-008,Loan and guarantee advance budget authority,ARTI-GATE-013,15 U.S.C. 4652(g)(7),4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-009,Inspector General audit,ARTI-GATE-015,15 U.S.C. 4652(h),4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-010,Additional Commerce agreement powers,ARTI-GATE-019,15 U.S.C. 4659,4659,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-011,APA exclusions for specified Secretary functions,ARTI-GATE-016,Amendments to 15 U.S.C. 4652,4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False
+CHIPS-PROV-012,Congressional notification following violation,ARTI-GATE-015,15 U.S.C. 4652(a)(6),4652,CODIFIED_TEXT_CANDIDATE,True,PENDING,False,False,False,False

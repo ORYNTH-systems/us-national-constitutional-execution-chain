@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "record_id": "NCEC-PL-79-404-HOUSE-COMMITTEE-001",
+  "case_id": "NCEC-PL-79-404",
+  "created_utc": "2026-11-17T17:06:39.562556+00:00",
+  "bill": "S. 7",
+  "congress": 79,
+  "chamber": "HOUSE",
+  "committee": "Committee on the Judiciary",
+  "report_number": "H. Rept. 79-1980",
+  "report_date": "1946-05-03",
+  "source": {
+    "pdf_path": "10-congressional-authority/records/PL-79-404/acquisition-004-house-report-1980/HOUSE_REPORT_79-1980.pdf",
+    "pdf_sha256": "f1b2112c2c2a440200ddb2bd81259610991de982648e398168d96e4632549473",
+    "manifest_path": "10-congressional-authority/records/PL-79-404/acquisition-004-house-report-1980/acquisition-manifest.json",
+    "manifest_sha256": "0f7f1ecf6769a061a0e216cc9198023db54528a0578a2e9827a9a6682658a15a",
+    "pdf_pages_total": 62
+  },
+  "evidence_anchors": [
+    {
+      "id": "REPORT_IDENTITY",
+      "pdf_page": 1,
+      "finding": "House Report 1980 on S. 7, dated May 3, 1946"
+    },
+    {
+      "id": "COMMITTEE_RECOMMENDATION",
+      "pdf_page": 5,
+      "finding": "Judiciary Committee favorably reported S. 7 with an amendment and recommended passage as amended",
+      "extracted_context": "report the bill favorably to the House, with an amendment, with the recommenda¬ tion that, as amended, the bill do pass"
+    },
+    {
+      "id": "REPLACEMENT_AMENDMENT",
+      "pdf_page": 5,
+      "finding": "Committee proposed replacing all bill text after the enacting clause",
+      "extracted_context": "The committee amendment is as follows: Strike out all of the bill after the enacting clause and insert in lieu thereof"
+    }
+  ],
+  "adjudication": {
+    "house_report_identity": "TEXT_VERIFIED",
+    "committee_favorable_report": "TEXT_VERIFIED",
+    "committee_replacement_amendment_proposed": "TEXT_VERIFIED",
+    "committee_amendment_adopted_by_house": "NOT_VERIFIED",
+    "house_floor_passage": "NOT_VERIFIED",
+    "senate_passed_text_reconciled": false,
+    "house_amendment_full_text_reconciled": false,
+    "bicameral_text_identity": "NOT_VERIFIED",
+    "presentment": "NOT_VERIFIED",
+    "presidential_approval": "NOT_INDEPENDENTLY_VERIFIED",
+    "current_statutory_effect": "NOT_VERIFIED",
+    "delegated_execution": "NOT_VERIFIED"
+  },
+  "legal_boundary": {
+    "committee_recommendation_is_not_house_passage": true,
+    "proposed_amendment_is_not_adopted_amendment": true,
+    "execution_permission_admitted": false
+  },
+  "status": "HOUSE_COMMITTEE_AMENDMENT_VERIFIED_FLOOR_ACTION_PENDING"
+}

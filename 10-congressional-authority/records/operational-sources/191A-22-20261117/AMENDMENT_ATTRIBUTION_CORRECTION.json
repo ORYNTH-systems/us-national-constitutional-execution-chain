@@ -1,0 +1,191 @@
+{
+  "step": "191A-22",
+  "classification": "AMENDMENT_ATTRIBUTION_CORRECTION",
+  "original_report_sha256": "12D33DE3195C7DEDF1E932E58B8BA5591E32532E951D680E1C3E6B33FCB46B99",
+  "source_sha256": "D95E6A790313BD7E93ABDD311159DB139DE63BB9A373D67C583B0C9CC44AB3A2",
+  "amendment_results": [
+    {
+      "amendment": "XII",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "President",
+          "within_correct_amendment": true,
+          "excerpt": "ed by the 12th amendment. The Electors shall meet in their respective states and vote by ballot for President and Vice-President, one of whom, at least, shall not be an inhabitant of the same state with themselves; they shall name in their ballots the person voted for as President, and in distinct ballots the person voted for a"
+        },
+        {
+          "phrase": "Vice-President",
+          "within_correct_amendment": true,
+          "excerpt": " amendment. The Electors shall meet in their respective states and vote by ballot for President and Vice-President, one of whom, at least, shall not be an inhabitant of the same state with themselves; they shall name in their ballots the person voted for as President, and in distinct ballots the person voted for as Vice-President, a"
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XIV",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "Representatives shall be apportioned",
+          "within_correct_amendment": true,
+          "excerpt": "of law; nor deny to any person within its jurisdiction the equal protection of the laws. Section 2. Representatives shall be apportioned among the several States according to their respective numbers, counting the whole number of persons in each State, excluding Indians not taxed. But when the right to vote at any election for the choice of electors for "
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XV",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "right of citizens of the United States to vote",
+          "within_correct_amendment": true,
+          "excerpt": "AMENDMENT XV Passed by Congress February 26, 1869. Ratified February 3, 1870. Section 1. The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude-- Section 2. The Congress shall have power to enforce this article by appropriate legisl"
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XVII",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "two Senators from each State",
+          "within_correct_amendment": true,
+          "excerpt": "nstitution was modified by the 17th amendment. The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures."
+        },
+        {
+          "phrase": "elected by the people",
+          "within_correct_amendment": true,
+          "excerpt": " 17th amendment. The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures. When vacancies happen "
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XIX",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "right of citizens of the United States to vote",
+          "within_correct_amendment": true,
+          "excerpt": "AMENDMENT XIX Passed by Congress June 4, 1919. Ratified August 18, 1920. The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex. Congress shall have power to enforce this article by appropriate legislation. "
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XX",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "terms of the President",
+          "within_correct_amendment": true,
+          "excerpt": "amendment. In addition, a portion of the 12th amendment was superseded by section 3. Section 1. The terms of the President and Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not "
+        },
+        {
+          "phrase": "terms of Senators and Representatives",
+          "within_correct_amendment": true,
+          "excerpt": "The terms of the President and Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and the terms of their successors shall then begin. Section 2. The Congress shall assemble at le"
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XXIII",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "District constituting the seat of Government",
+          "within_correct_amendment": true,
+          "excerpt": "AMENDMENT XXIII Passed by Congress June 16, 1960. Ratified March 29, 1961. Section 1. The District constituting the seat of Government of the United States shall appoint in such manner as the Congress may direct: A number of electors of President and Vice President equal to the whole number of Senators and Representatives in Congress to which the Distr"
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XXIV",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "poll tax",
+          "within_correct_amendment": true,
+          "excerpt": ", shall not be denied or abridged by the United States or any State by reason of failure to pay any poll tax or other tax. Section 2. The Congress shall have power to enforce this article by appropriate legislation. "
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XXV",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "vacancy in the office of the Vice President",
+          "within_correct_amendment": true,
+          "excerpt": "his death or resignation, the Vice President shall become President. Section 2. Whenever there is a vacancy in the office of the Vice President, the President shall nominate a Vice President who shall take office upon confirmation by a majority vote of both Houses of Congress. Section 3. Whenever the President transmits to the President pro tempore of the Senat"
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    },
+    {
+      "amendment": "XXVI",
+      "section_isolated": true,
+      "checks": [
+        {
+          "phrase": "eighteen years of age",
+          "within_correct_amendment": true,
+          "excerpt": " by section 1 of the 26th amendment. Section 1. The right of citizens of the United States, who are eighteen years of age or older, to vote shall not be denied or abridged by the United States or by any State on account of age. Section 2. The Congress shall have power to enforce this article by appropriate legislation. AMENDMENT XXVII Orig"
+        }
+      ],
+      "all_checks_pass": true,
+      "legal_effect_adjudicated": false
+    }
+  ],
+  "relationship_classifications_for_review": {
+    "A02": {
+      "XIV": "DIRECT_APPORTIONMENT_MODIFICATION",
+      "XV": "VOTING_RIGHTS_CONSTRAINT",
+      "XIX": "VOTING_RIGHTS_CONSTRAINT",
+      "XX": "DIRECT_TERM_TIMING_MODIFICATION",
+      "XXIV": "VOTING_RIGHTS_CONSTRAINT",
+      "XXVI": "VOTING_RIGHTS_CONSTRAINT"
+    },
+    "A04": {
+      "XII": "INDIRECT_VICE_PRESIDENT_SELECTION",
+      "XVII": "DIRECT_SENATE_SELECTION_MODIFICATION",
+      "XX": "DIRECT_TERM_TIMING_MODIFICATION",
+      "XXV": "INDIRECT_VICE_PRESIDENT_VACANCY"
+    },
+    "A05": {
+      "XV": "VOTING_RIGHTS_CONSTRAINT",
+      "XVII": "DIRECT_SENATE_ELECTION_MODIFICATION",
+      "XIX": "VOTING_RIGHTS_CONSTRAINT",
+      "XX": "CONGRESSIONAL_ASSEMBLY_TIMING_MODIFICATION",
+      "XXIV": "VOTING_RIGHTS_CONSTRAINT",
+      "XXVI": "VOTING_RIGHTS_CONSTRAINT"
+    },
+    "A06": {
+      "XIV": "POTENTIAL_ELIGIBILITY_CONSTRAINT_SECTION_3",
+      "XVII": "SENATE_ELECTION_AND_VACANCY_CONTEXT"
+    }
+  },
+  "correction": "Amendment XIX must be matched within its own section, not the first similar phrase in Amendment XV.",
+  "limitations": [
+    "Amendment section matching verifies text attribution, not complete legal interpretation.",
+    "Fourteenth Amendment Section 3 eligibility questions require separate examination.",
+    "Amendment relationships require review of operative text and relevant legal authority.",
+    "Current chamber rules and actor-specific authority remain unverified."
+  ],
+  "constitutional_adjudication_complete": false,
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

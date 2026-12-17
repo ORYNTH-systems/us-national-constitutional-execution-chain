@@ -1,0 +1,32 @@
+﻿{
+    "step":  "191A-2",
+    "record_type":  "congressional_operational_source_acquisition",
+    "created_utc":  "2026-11-17T19:48:38.9980713Z",
+    "branch":  "feature/declaration-foundation-batch-011",
+    "constitutional_matrix_sha256":  "C3CE9470B96D059184C7C577F94565668DB98497CC11B095EA13CE11485F21D7",
+    "constitutional_clause_count":  53,
+    "source_count":  5,
+    "acquired_count":  0,
+    "sources":  [
+                    {
+                        "source_id":  "HOUSE-RULES",
+                        "source_name":  "House Rules and Manuals",
+                        "source_url":  "https://rules.house.gov/",
+                        "local_filename":  "house-rules-source.html",
+                        "http_status":  null,
+                        "acquisition_status":  "NOT_ACQUIRED",
+                        "sha256":  null,
+                        "content_bytes":  null,
+                        "error":  "Operation cancelled due to security concerns. Use -UseBasicParsing parameter for safe HTML parsing without script execution.",
+                        "source_authenticity_verified":  false,
+                        "substantive_content_verified":  false,
+                        "current_governing_version_verified":  false,
+                        "legal_effect_adjudicated":  false
+                    }
+                ],
+    "constitutional_records_modified":  false,
+    "source_content_legally_adjudicated":  false,
+    "execution_permission_admitted":  false,
+    "canonical_promotion":  false,
+    "next_gate":  "191A-3-SOURCE-AUTHENTICITY-AND-RULE-VERSION-ADJUDICATION"
+}

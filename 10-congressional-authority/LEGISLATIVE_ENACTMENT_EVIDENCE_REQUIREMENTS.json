@@ -1,0 +1,282 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "legislative_enactment_evidence_requirements",
+  "source_procedure_register": "ARTICLE_I_SECTION_7_ENACTMENT_PROCEDURE_REGISTER.json",
+  "source_procedure_sha256": "76dd165a98811388e7b3b503322efd6e76912047f57ebcba5a279283b11e7ac8",
+  "source_execution_matrix": "CONGRESSIONAL_EXECUTION_CHAIN_MATRIX_FULL_ARTICLE_I.json",
+  "source_execution_matrix_sha256": "c3ce9470b96d059184c7c577f94565668db98497cc11b095ea13ce11485f21d7",
+  "evidence_requirement_count": 14,
+  "ordinary_bill_pathway_count": 3,
+  "constitutional_review_branch_count": 3,
+  "requirements": [
+    {
+      "requirement_id": "NCEC-ENACT-EV-001",
+      "requirement_code": "BILL_IDENTITY",
+      "evidence_needed": "Congress, bill number, version, and legislative history",
+      "candidate_authoritative_source": "Congress.gov and official congressional records",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-002",
+      "requirement_code": "HOUSE_PASSAGE",
+      "evidence_needed": "House passage of the relevant final legislative text",
+      "candidate_authoritative_source": "House Journal, Congressional Record, and official actions",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-003",
+      "requirement_code": "SENATE_PASSAGE",
+      "evidence_needed": "Senate passage of the relevant final legislative text",
+      "candidate_authoritative_source": "Senate Journal, Congressional Record, and official actions",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-004",
+      "requirement_code": "TEXT_RECONCILIATION",
+      "evidence_needed": "Both houses agreed to identical final legislative text",
+      "candidate_authoritative_source": "Enrolled bill and official legislative history",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-005",
+      "requirement_code": "PRESENTMENT",
+      "evidence_needed": "Presentment of the enrolled bill to the President",
+      "candidate_authoritative_source": "Official presentment and legislative records",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-006",
+      "requirement_code": "PRESIDENTIAL_SIGNATURE",
+      "evidence_needed": "Signature and date of presidential approval",
+      "candidate_authoritative_source": "Enrolled act and official presidential records",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-007",
+      "requirement_code": "TEN_DAY_CALCULATION",
+      "evidence_needed": "Presentment date, Sundays excluded, and return deadline",
+      "candidate_authoritative_source": "Official dates and congressional calendar",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-008",
+      "requirement_code": "RETURN_PREVENTION",
+      "evidence_needed": "Whether congressional adjournment prevented return",
+      "candidate_authoritative_source": "Adjournment records and applicable constitutional law",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-009",
+      "requirement_code": "VETO_RETURN",
+      "evidence_needed": "Presidential objections and return to originating house",
+      "candidate_authoritative_source": "Veto message and congressional records",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-010",
+      "requirement_code": "HOUSE_OVERRIDE",
+      "evidence_needed": "Required two-thirds approval in originating house",
+      "candidate_authoritative_source": "Official roll-call and journal records",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-011",
+      "requirement_code": "SENATE_OVERRIDE",
+      "evidence_needed": "Required two-thirds approval in the other house",
+      "candidate_authoritative_source": "Official roll-call and journal records",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-012",
+      "requirement_code": "PUBLIC_LAW_IDENTITY",
+      "evidence_needed": "Public law number, enacted text, and enactment date",
+      "candidate_authoritative_source": "GovInfo Statutes at Large and official public law",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-013",
+      "requirement_code": "CURRENT_STATUTORY_EFFECT",
+      "evidence_needed": "Effective dates, amendments, repeal, and judicial constraints",
+      "candidate_authoritative_source": "Statutes at Large, U.S. Code, and controlling law",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    },
+    {
+      "requirement_id": "NCEC-ENACT-EV-014",
+      "requirement_code": "DELEGATED_EXECUTION",
+      "evidence_needed": "Specific delegation, actor, scope, and applicable limits",
+      "candidate_authoritative_source": "Statute, regulations, orders, and action-specific evidence",
+      "source_document_id": null,
+      "source_sha256": null,
+      "source_acquired": false,
+      "evidence_verified": false,
+      "legal_conclusion_admitted": false,
+      "review_status": "pending"
+    }
+  ],
+  "pathways": [
+    {
+      "pathway_id": "NCEC-ENACT-PATH-01",
+      "name": "Presidential signature",
+      "procedure_codes": [
+        "BICAMERAL_PASSAGE",
+        "PRESIDENTIAL_PRESENTMENT",
+        "PRESIDENTIAL_APPROVAL"
+      ],
+      "evidence_codes": [
+        "BILL_IDENTITY",
+        "HOUSE_PASSAGE",
+        "SENATE_PASSAGE",
+        "TEXT_RECONCILIATION",
+        "PRESENTMENT",
+        "PRESIDENTIAL_SIGNATURE",
+        "PUBLIC_LAW_IDENTITY"
+      ]
+    },
+    {
+      "pathway_id": "NCEC-ENACT-PATH-02",
+      "name": "Enactment without signature",
+      "procedure_codes": [
+        "BICAMERAL_PASSAGE",
+        "PRESIDENTIAL_PRESENTMENT",
+        "TEN_DAY_RETURN_RULE",
+        "ADJOURNMENT_EXCEPTION"
+      ],
+      "evidence_codes": [
+        "BILL_IDENTITY",
+        "HOUSE_PASSAGE",
+        "SENATE_PASSAGE",
+        "TEXT_RECONCILIATION",
+        "PRESENTMENT",
+        "TEN_DAY_CALCULATION",
+        "RETURN_PREVENTION",
+        "PUBLIC_LAW_IDENTITY"
+      ],
+      "special_condition": "No presidential return within the constitutional period, and no adjournment preventing return"
+    },
+    {
+      "pathway_id": "NCEC-ENACT-PATH-03",
+      "name": "Veto override",
+      "procedure_codes": [
+        "BICAMERAL_PASSAGE",
+        "PRESIDENTIAL_PRESENTMENT",
+        "PRESIDENTIAL_OBJECTIONS",
+        "FIRST_HOUSE_RECONSIDERATION",
+        "SECOND_HOUSE_RECONSIDERATION",
+        "RECORDED_OVERRIDE_VOTES"
+      ],
+      "evidence_codes": [
+        "BILL_IDENTITY",
+        "HOUSE_PASSAGE",
+        "SENATE_PASSAGE",
+        "TEXT_RECONCILIATION",
+        "PRESENTMENT",
+        "VETO_RETURN",
+        "HOUSE_OVERRIDE",
+        "SENATE_OVERRIDE",
+        "PUBLIC_LAW_IDENTITY"
+      ]
+    }
+  ],
+  "review_branches": [
+    {
+      "branch": "revenue_bill",
+      "procedure_codes": [
+        "REVENUE_ORIGINATION",
+        "SENATE_AMENDMENT"
+      ],
+      "legal_scope_review_required": true
+    },
+    {
+      "branch": "covered_order_resolution_or_vote",
+      "procedure_codes": [
+        "BICAMERAL_ORDER_SCOPE",
+        "ADJOURNMENT_EXCLUSION",
+        "ORDER_PRESENTMENT",
+        "ORDER_APPROVAL_OR_OVERRIDE"
+      ],
+      "constitutional_exceptions_review_required": true
+    },
+    {
+      "branch": "separate_constitutional_procedure",
+      "examples": [
+        "constitutional_amendment_proposal",
+        "impeachment",
+        "internal_congressional_proceedings"
+      ],
+      "ordinary_bill_pathway_not_presumed": true
+    }
+  ],
+  "pathway_verified": false,
+  "specific_enactment_verified": false,
+  "statutory_authority_verified": false,
+  "delegated_execution_verified": false,
+  "execution_permission_admitted": false,
+  "canonical_promotion": false,
+  "historical_source_digest_discrepancy": "unresolved",
+  "status": "ENACTMENT_EVIDENCE_FRAMEWORK_PENDING_ACQUISITION"
+}

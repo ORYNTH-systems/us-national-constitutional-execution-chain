@@ -1,0 +1,78 @@
+{
+  "step": "191A-70-R1",
+  "acquisition_date": "2026-11-18T15:05:15.497701+00:00",
+  "source_authority": "Office of the Law Revision Counsel",
+  "source_cutoff": "Public Law 119-124",
+  "source_cutoff_date": "2026-10-15",
+  "sections": [
+    {
+      "section": "31 USC 1301",
+      "category": "PURPOSE",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1301/",
+      "final_url": "https://uscode.house.gov/us/usc/119-124/t31/s1301/",
+      "source_cutoff": "Public Law 119-124",
+      "source_cutoff_date": "2026-10-15",
+      "filename": "olrc-title31-section-1301.html",
+      "sha256": "0069A1B9F8E0DF3DFF8CF9CA920BC1BC7345A47E6564EEF9C8BF5312D6613F75",
+      "http_status": 200,
+      "heading_check": "PASS",
+      "legal_effect_adjudicated": false
+    },
+    {
+      "section": "31 USC 1502",
+      "category": "TIME",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1502/",
+      "final_url": "https://uscode.house.gov/us/usc/119-124/t31/s1502/",
+      "source_cutoff": "Public Law 119-124",
+      "source_cutoff_date": "2026-10-15",
+      "filename": "olrc-title31-section-1502.html",
+      "sha256": "2EB15EEA0E379CF9AE61BB16F92F773B36882AADD50CC0412A6609D865515BD0",
+      "http_status": 200,
+      "heading_check": "PASS",
+      "legal_effect_adjudicated": false
+    },
+    {
+      "section": "31 USC 1341",
+      "category": "ANTIDEFICIENCY",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1341/",
+      "final_url": "https://uscode.house.gov/us/usc/119-124/t31/s1341/",
+      "source_cutoff": "Public Law 119-124",
+      "source_cutoff_date": "2026-10-15",
+      "filename": "olrc-title31-section-1341.html",
+      "sha256": "593519C4D672D70F2B7915B5495C848E18B68AC24542D05A29D86463538F747E",
+      "http_status": 200,
+      "heading_check": "PASS",
+      "legal_effect_adjudicated": false
+    },
+    {
+      "section": "31 USC 1501",
+      "category": "OBLIGATION_DOCUMENTATION",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1501/",
+      "final_url": "https://uscode.house.gov/us/usc/119-124/t31/s1501/",
+      "source_cutoff": "Public Law 119-124",
+      "source_cutoff_date": "2026-10-15",
+      "filename": "olrc-title31-section-1501.html",
+      "sha256": "C2552DC00F5B57A14815B5F0FA61A783A251C603A02AE10CB4FCAD85E1BC2283",
+      "http_status": 200,
+      "heading_check": "PASS",
+      "legal_effect_adjudicated": false
+    },
+    {
+      "section": "31 USC 1517",
+      "category": "APPORTIONMENT",
+      "source_url": "https://uscode.house.gov/us/usc/119-124/t31/s1517/",
+      "final_url": "https://uscode.house.gov/us/usc/119-124/t31/s1517/",
+      "source_cutoff": "Public Law 119-124",
+      "source_cutoff_date": "2026-10-15",
+      "filename": "olrc-title31-section-1517.html",
+      "sha256": "1B980FBFE3D4CC1D17EE275E8860778BA9D8893096BA0264C00E1C69576A121D",
+      "http_status": 200,
+      "heading_check": "PASS",
+      "legal_effect_adjudicated": false
+    }
+  ],
+  "case": "CHIPS_ACT_PUBLIC_LAW_117_167",
+  "current_law_after_cutoff_verified": false,
+  "case_specific_application_adjudicated": false,
+  "execution_permission_admitted": false
+}

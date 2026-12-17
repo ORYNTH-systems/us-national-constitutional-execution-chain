@@ -1,0 +1,59 @@
+{
+  "record_id": "NCEC-PL79-404-190U-L-R2S",
+  "record_type": "NARA_SUBSTANTIVE_RESPONSE_INTAKE_CONTROL",
+  "created_utc": "2026-11-17T18:40:59.529150+00:00",
+  "target": {
+    "bill": "S. 7",
+    "congress": 79,
+    "public_law": "79-404",
+    "approval_date": "1946-06-11",
+    "citation": "60 Stat. 237"
+  },
+  "intake": {
+    "status": "AWAITING_SUBSTANTIVE_RESPONSE",
+    "nara_receipt_acknowledged": true,
+    "substantive_response_received": false,
+    "response_received_utc": null,
+    "response_sender": null,
+    "response_subject": null,
+    "original_email_export_path": null,
+    "original_email_sha256": null,
+    "email_headers_verified": false,
+    "nara_reference_number": null
+  },
+  "required_response_evidence": {
+    "original_email_export": "PENDING",
+    "message_headers": "PENDING",
+    "archival_item_identifier": "PENDING",
+    "record_group_and_series": "PENDING",
+    "box_folder_or_item_locator": "PENDING",
+    "m1326_roll_and_frame": "PENDING",
+    "digital_reproduction_url": "PENDING",
+    "complete_enrolled_text": "PENDING",
+    "congressional_signatures": "PENDING",
+    "presidential_approval_markings": "PENDING",
+    "reproduction_instructions": "PENDING",
+    "custodial_referral": "PENDING_IF_APPLICABLE"
+  },
+  "adjudication_rules": {
+    "do_not_infer_missing_identifiers": true,
+    "do_not_equate_collection_level_locator_with_item_level_locator": true,
+    "do_not_treat_published_statute_as_original_instrument": true,
+    "do_not_certify_signatures_without_inspection": true,
+    "do_not_certify_full_text_identity_without_comparison": true,
+    "record_negative_search_results_as_search_limited": true,
+    "retain_original_response_unchanged": true
+  },
+  "baseline": {
+    "r2r_sha256": "541cf1e522c0cb4b38a43f35a0f9119e02a5f03ffd60e08b927954bef663b278",
+    "r2q_sha256": "747e921196cf1cd5ab3c3626e9ad7c26ea05724065daa31fb30c46f335b24da3"
+  },
+  "legal_boundary": {
+    "published_statute_validity_disputed": false,
+    "repository_execution_permission_admitted": false
+  },
+  "repository_controls": {
+    "prior_evidence_modified": false,
+    "git_stage_commit_push_authorized": false
+  }
+}

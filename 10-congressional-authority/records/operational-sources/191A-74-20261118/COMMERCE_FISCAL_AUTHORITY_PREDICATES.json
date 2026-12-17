@@ -1,0 +1,298 @@
+{
+  "step": "191A-74",
+  "case": "CHIPS_ACT_PUBLIC_LAW_117_167",
+  "fund": "CHIPS_FOR_AMERICA_FUND",
+  "appropriation_record": "CHIPS-FISCAL-001",
+  "source_hashes": {
+    "public_law": "D54282D575A016EA573DDFFE5A40177362A3088720582AB750F15A5CD0AE3E65",
+    "crosswalk": "60DC2E250FEF6C302FC3B747940DA892F5E0B700C828DBF4DABDCB183D7441D2",
+    "fiscal_manifest": "D4BB5D015D6AFA6D44C166A1F0B233CFFB09AC4A77FE4422E158B130DCAE8388"
+  },
+  "predicate_count": 16,
+  "predicates": [
+    {
+      "predicate_id": "CHIPS-COM-FISC-001",
+      "category": "FUND_PURPOSE",
+      "legal_locator_or_control": "102(a)(1)",
+      "source_anchor": {
+        "pdf_page": 8,
+        "matched_anchor": "Secretary of Commerce to carry out sections 9902",
+        "excerpt": " Helpful Incentives to Produce Semiconductors (CHIPS) for America Fund’’ (referred to in this subsection as the ‘‘Fund’’) for the Secretary of Commerce to carry out sections 9902, 9904, and 9906 of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. Transfer 4652, 4654, and 4656; Public Law 116–283). Amounts in the authority. Fund to carry out secti"
+      },
+      "required_verification": "Verify the proposed action falls within the fund's statutory purposes",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-002",
+      "category": "PROGRAM_ALLOCATION",
+      "legal_locator_or_control": "102(a)(2)(A)",
+      "source_anchor": {
+        "pdf_page": 8,
+        "matched_anchor": "24,000,000,000",
+        "excerpt": " the Fund established in subsection (a)(1), out of amounts in the Treasury not otherwise appropriated— (i) for fiscal year 2022, $24,000,000,000, to remain available until expended, of which $19,000,000,000 shall be for section 9902 of Public Law 116–283, $2,000,000,000 shall be for subsection (c) of section 9906 of Public Law 116–283, $2,500,000,000 shall be fo"
+      },
+      "required_verification": "Identify the applicable fiscal-year and program allocation",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-003",
+      "category": "TRANSFER_AVAILABILITY",
+      "legal_locator_or_control": "102(a)(1)",
+      "source_anchor": {
+        "pdf_page": 8,
+        "matched_anchor": "September 30, 2025",
+        "excerpt": "d for such purposes, except that amounts transferred to carry out section 9904 of Public Law 116–283 shall remain available until September 30, 2025. (2) APPROPRIATION.— (A) In addition to amounts otherwise available for such purposes, there is appropriated to the Fund established in subsection (a)(1), out of amounts in the Treasury not otherwise appropriated— (i) f"
+      },
+      "required_verification": "Determine whether the section 9904 transfer exception applies",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-004",
+      "category": "LOAN_SUBSIDY_LIMIT",
+      "legal_locator_or_control": "102(a)(2)(B)(i)",
+      "source_anchor": {
+        "pdf_page": 9,
+        "matched_anchor": "6,000,000,000",
+        "excerpt": "LIC LAW 117–167—AUG. 9, 2022 136 STAT. 1373 (B) DIRECT LOANS AND LOAN GUARANTEES.—The Sec- retary of Commerce may use— (i) up to $6,000,000,000 of the amounts made avail- able for fiscal year 2022 for section 9902 of Public Law 116–283 for the cost of direct loans and loan guarantees, as authorized by section 9902 of Public Law 116–283, provided that— (I) such "
+      },
+      "required_verification": "Verify loan subsidy cost, funding source, and statutory ceilings",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-005",
+      "category": "ADMINISTRATION_OVERSIGHT",
+      "legal_locator_or_control": "102(a)(2)(B)(ii)",
+      "source_anchor": {
+        "pdf_page": 9,
+        "matched_anchor": "2 percent",
+        "excerpt": "amount of direct loans and total loan principal, any part of which is to be guaranteed, not to exceed $75,000,000,000; (ii) up to 2 percent of the amounts made available Transfer in each fiscal year for salaries and expenses, adminis- authority. tration, and oversight purposes to carry out sections 9902 and 9906 of Public Law 116–283, of which $5,000,000 in"
+      },
+      "required_verification": "Verify administrative use, limits, and Inspector General transfers",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-006",
+      "category": "MATURE_NODE_RESERVATION",
+      "legal_locator_or_control": "102(a)(3)",
+      "source_anchor": {
+        "pdf_page": 9,
+        "matched_anchor": "2,000,000,000",
+        "excerpt": "lement section 9902 of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4652), $2,000,000,000 shall be to provide Federal financial assistance to covered entities to incentivize investment in facilities and equipment in the United States for the fabrication, assembly, testing, or packaging of semiconductors at m"
+      },
+      "required_verification": "Verify the mature-technology-node funding reservation",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-007",
+      "category": "PRESIDENTIAL_SUBMISSION",
+      "legal_locator_or_control": "102(a)(4)(A)",
+      "source_anchor": {
+        "pdf_page": 9,
+        "matched_anchor": "SUBMISSION OF COST ESTIMATES",
+        "excerpt": "mature technology nodes under subsection (e) of that section, as added by section 103 of this Act. (4) ALLOCATION AUTHORITY.— (A) SUBMISSION OF COST ESTIMATES.—The President President. shall submit to Congress detailed account, program, and project allocations of the full amount made available under subsection (a)(2)— (i) for fiscal years 2022 and 2023, not later than Time pe"
+      },
+      "required_verification": "Obtain applicable presidential account, program, and project submissions",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-008",
+      "category": "CONGRESSIONAL_ALTERNATE_ALLOCATION",
+      "legal_locator_or_control": "102(a)(4)(B)",
+      "source_anchor": {
+        "pdf_page": 9,
+        "matched_anchor": "ALTERNATE ALLOCATION",
+        "excerpt": "rough 2026, as part of the annual budget submission of the Presi- dent under section 1105(a) of title 31, United States Code. (B) ALTERNATE ALLOCATION.— (i) IN GENERAL.—The Committees on Appropria- tions of the House of Representatives and the Senate may provide for alternate allocation of amounts made available under subsection (a)(2), including by account, program, "
+      },
+      "required_verification": "Determine whether Congress enacted applicable alternate allocations",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-009",
+      "category": "PRESIDENTIAL_RESIDUAL_ALLOCATION",
+      "legal_locator_or_control": "102(a)(4)(B)(ii)",
+      "source_anchor": {
+        "pdf_page": 10,
+        "matched_anchor": "INSUFFICIENT ALTERNATE ALLOCATION",
+        "excerpt": "cated by the President or apportioned or allotted by account, program, and project pursuant to title 31, United States Code. (II) INSUFFICIENT ALTERNATE ALLOCATION.—If Congress enacts legislation establishing alternate allocations, including by account, program, and project, for amounts made available under sub- section (a)(2) that are less than the full amount appropriated under "
+      },
+      "required_verification": "Verify the statutory branch and any residual presidential allocation",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-010",
+      "category": "PURPOSE_CONTROL",
+      "legal_locator_or_control": "31 USC 1301",
+      "source_anchor": {
+        "pdf_page": 8,
+        "matched_anchor": "there is appropriated",
+        "excerpt": " remain available until September 30, 2025. (2) APPROPRIATION.— (A) In addition to amounts otherwise available for such purposes, there is appropriated to the Fund established in subsection (a)(1), out of amounts in the Treasury not otherwise appropriated— (i) for fiscal year 2022, $24,000,000,000, to remain available until expended, of which $19,000,000,000 shall be f"
+      },
+      "required_verification": "Reconcile the transaction's purpose with statutory appropriation limits",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-011",
+      "category": "TIME_CONTROL",
+      "legal_locator_or_control": "31 USC 1502",
+      "source_anchor": {
+        "pdf_page": 8,
+        "matched_anchor": "remain available until expended",
+        "excerpt": "ed in subsection (a)(1), out of amounts in the Treasury not otherwise appropriated— (i) for fiscal year 2022, $24,000,000,000, to remain available until expended, of which $19,000,000,000 shall be for section 9902 of Public Law 116–283, $2,000,000,000 shall be for subsection (c) of section 9906 of Public Law 116–283, $2,500,000,000 shall be for subsection (d) of section 9906 of "
+      },
+      "required_verification": "Classify the applicable account availability and any exceptions",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-012",
+      "category": "AMOUNT_CONTROL",
+      "legal_locator_or_control": "31 USC 1341",
+      "source_anchor": {
+        "pdf_page": 8,
+        "matched_anchor": "24,000,000,000",
+        "excerpt": " the Fund established in subsection (a)(1), out of amounts in the Treasury not otherwise appropriated— (i) for fiscal year 2022, $24,000,000,000, to remain available until expended, of which $19,000,000,000 shall be for section 9902 of Public Law 116–283, $2,000,000,000 shall be for subsection (c) of section 9906 of Public Law 116–283, $2,500,000,000 shall be fo"
+      },
+      "required_verification": "Verify sufficient legally available budget authority",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-013",
+      "category": "OBLIGATION_DOCUMENTATION",
+      "legal_locator_or_control": "31 USC 1501",
+      "source_anchor": {
+        "pdf_page": 9,
+        "matched_anchor": "DIRECT LOANS AND LOAN GUARANTEES",
+        "excerpt": "PUBLIC LAW 117–167—AUG. 9, 2022 136 STAT. 1373 (B) DIRECT LOANS AND LOAN GUARANTEES.—The Sec- retary of Commerce may use— (i) up to $6,000,000,000 of the amounts made avail- able for fiscal year 2022 for section 9902 of Public Law 116–283 for the cost of direct loans and loan guarantees, as authorized "
+      },
+      "required_verification": "Obtain documentary evidence of the actual obligation",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-014",
+      "category": "APPORTIONMENT_ALLOTMENT",
+      "legal_locator_or_control": "31 USC 1517",
+      "source_anchor": {
+        "pdf_page": 10,
+        "matched_anchor": "apportioned and allotted",
+        "excerpt": "subsection, the difference between the amount appropriated and the alter- nate allocation shall be allocated by the President and apportioned and allotted by account, program, and project pursuant to title 31, United States Code. (b) CHIPS FOR AMERICA DEFENSE FUND.— (1) ESTABLISHMENT.—There is established in the Treasury of the United States a fund to be known as the ‘‘Cr"
+      },
+      "required_verification": "Verify applicable apportionment and allotment limitations",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-015",
+      "category": "DELEGATED_OFFICIAL",
+      "legal_locator_or_control": "TRANSACTION",
+      "source_anchor": {
+        "pdf_page": 8,
+        "matched_anchor": "Secretary of Commerce",
+        "excerpt": " Helpful Incentives to Produce Semiconductors (CHIPS) for America Fund’’ (referred to in this subsection as the ‘‘Fund’’) for the Secretary of Commerce to carry out sections 9902, 9904, and 9906 of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. Transfer 4652, 4654, and 4656; Public Law 116–283). Amounts in the authori"
+      },
+      "required_verification": "Verify the acting official's current delegated authority",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    },
+    {
+      "predicate_id": "CHIPS-COM-FISC-016",
+      "category": "PAYMENT_AUTHORITY",
+      "legal_locator_or_control": "TRANSACTION",
+      "source_anchor": {
+        "pdf_page": 9,
+        "matched_anchor": "amounts made available",
+        "excerpt": "loans and total loan principal, any part of which is to be guaranteed, not to exceed $75,000,000,000; (ii) up to 2 percent of the amounts made available Transfer in each fiscal year for salaries and expenses, adminis- authority. tration, and oversight purposes to carry out sections 9902 and 9906 of Public Law 116–283, of which $5,000,000 in each of fiscal years 2022 thr"
+      },
+      "required_verification": "Verify the payment instrument, certification, and supporting obligation",
+      "source_anchor_verified": true,
+      "legal_application_adjudicated": false,
+      "transaction_evidence_verified": false,
+      "predicate_satisfied": false,
+      "predicate_status": "UNRESOLVED",
+      "execution_permission_admitted": false
+    }
+  ],
+  "interpretation_limits": [
+    "Source anchor verification does not establish legal satisfaction",
+    "Fiscal statutes require separate transaction-level application",
+    "Congressional alternate allocations require enacted-law verification",
+    "Presidential allocations and apportionments are not presumed",
+    "Loan subsidy cost and loan principal are different quantities",
+    "No specific award, obligation, disbursement, or official verified",
+    "Current law and subsequent fiscal actions not fully reconciled"
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false,
+  "modifies_prior_evidence": false
+}

@@ -1,0 +1,109 @@
+{
+    "schema":  "NCEC_D45H_ADJUDICATION_V1",
+    "conflict_id":  "NCEC-D45-PL119-76-ENACTMENT-DATE-001",
+    "generated_utc":  "2026-11-23T04:05:08.8875970Z",
+    "repository":  {
+                       "head":  "501ae3ff1f03307b73f3420bc2b1d65fa06d5107",
+                       "branch":  "feature/declaration-foundation-batch-011",
+                       "tracked_clean":  true
+                   },
+    "evidence_basis":  "D45-G-R2 successful console adjudication, with independently hash-verified preserved source artifacts",
+    "source_artifacts":  [
+                             {
+                                 "id":  "D45B_REGISTER",
+                                 "relative_path":  "judicial-date-conflicts-d45b/official-date-representations.csv",
+                                 "sha256":  "EAB4CAFBFA246183E09E2843B784D70B2094170134A82C2DD2D85D93675A2861"
+                             },
+                             {
+                                 "id":  "D45B_CONFLICT",
+                                 "relative_path":  "judicial-date-conflicts-d45b/date-conflict-adjudication.json",
+                                 "sha256":  "27A4A4340AD833DF4B438ACC3DC9D0D07D3FF2DC8B1FA52FF5DEA4E4A3109510"
+                             },
+                             {
+                                 "id":  "D45B_MANIFEST",
+                                 "relative_path":  "judicial-date-conflicts-d45b/evidence-manifest.json",
+                                 "sha256":  "1C685EC22CA58AE61F210936DDEDAF1AA4223F7EB6485AA86A7022C2D048D85D"
+                             },
+                             {
+                                 "id":  "D45C_LAW",
+                                 "relative_path":  "judicial-date-conflicts-d45c/govinfo-public-law.pdf",
+                                 "sha256":  "ACED019EEA7E63DAA94E617F6816C25AFB407F5F296DD4EEA72549343C0755AE"
+                             },
+                             {
+                                 "id":  "D45C_MODS",
+                                 "relative_path":  "judicial-date-conflicts-d45c/govinfo-metadata.xml",
+                                 "sha256":  "6DD3C02FB6EC6948477A5A4A8DBF11BD786554E5A44881180C6220B83964001C"
+                             },
+                             {
+                                 "id":  "D45C_MANIFEST",
+                                 "relative_path":  "judicial-date-conflicts-d45c/acquisition-manifest.json",
+                                 "sha256":  "292FAD56E2CBF1F53B22F81484C79CD422B568A4A9E04ED26BA9DBF22132992C"
+                             },
+                             {
+                                 "id":  "D45E_PRESIDENTIAL",
+                                 "relative_path":  "judicial-date-conflicts-d45e/presidential-acts-approved-2026.pdf",
+                                 "sha256":  "E413074847BF29A5698CCAD8FC221D889C8F9B4E51E279F0F7A6908F50E5937C"
+                             },
+                             {
+                                 "id":  "D45E_CONGRESSIONAL",
+                                 "relative_path":  "judicial-date-conflicts-d45e/congressional-record-2026-04-14-house.pdf",
+                                 "sha256":  "48F77BC687F5C40BF31AB603995A380922BB4CE2DFAC02682752C6718168CA22"
+                             },
+                             {
+                                 "id":  "D45E_MANIFEST",
+                                 "relative_path":  "judicial-date-conflicts-d45e/acquisition-manifest.json",
+                                 "sha256":  "85BA5B2F0787ADE27262F0EA0AC6D0D4C774728C83C033716922D7B7BB4B7729"
+                             }
+                         ],
+    "observations":  [
+                         {
+                             "source":  "D45C_LAW",
+                             "location":  "PDF headers, pages 1-6",
+                             "date":  "2026-02-06",
+                             "occurrence_count":  6,
+                             "classification":  "PUBLIC_LAW_HEADER"
+                         },
+                         {
+                             "source":  "D45C_LAW",
+                             "location":  "PDF page 6, approval line",
+                             "date":  "2025-02-06",
+                             "occurrence_count":  1,
+                             "classification":  "CONFLICTING_APPROVAL_LINE"
+                         },
+                         {
+                             "source":  "D45C_MODS",
+                             "location":  "originInfo/dateIssued",
+                             "date":  "2025-02-06",
+                             "occurrence_count":  2,
+                             "classification":  "CONFLICTING_METADATA"
+                         },
+                         {
+                             "source":  "D45E_PRESIDENTIAL",
+                             "location":  "PDF page 1, Approved February 6 / S. 3424 / Public Law 119-76",
+                             "date":  "2026-02-06",
+                             "occurrence_count":  1,
+                             "classification":  "INDEPENDENT_APPROVAL_LIST"
+                         },
+                         {
+                             "source":  "D45E_CONGRESSIONAL",
+                             "location":  "PDF page 3, Senate bills approved by President / S. 3424",
+                             "date":  "2026-02-06",
+                             "occurrence_count":  1,
+                             "classification":  "PRESIDENTIAL_NOTIFICATION_TO_HOUSE"
+                         }
+                     ],
+    "adjudication":  {
+                         "supported_historical_approval_date":  "2026-02-06",
+                         "finding":  "INDEPENDENTLY_CORROBORATED",
+                         "source_representation_conflict":  "OPEN_BLOCKED",
+                         "conflicting_2025_representations_preserved":  true,
+                         "original_govinfo_artifacts_modified":  false,
+                         "controlling_enactment_date_formally_admitted":  false,
+                         "effective_date_certified":  false,
+                         "amendment_chain_certified":  false,
+                         "judicial_seat_totals_certified":  0,
+                         "formal_admission":  false,
+                         "execution_permission":  false
+                     },
+    "next_gate":  "D46_CONDITIONAL_EFFECTIVE_DATE_RECONSTRUCTION"
+}

@@ -1,0 +1,275 @@
+{
+  "step": "191A-26",
+  "scope": "Congressional operating gates 001-007",
+  "constitutional_baseline_sha256": "79CA3474D33DE8047146873BF2FBBFB0A1E711A959345BC1C91E4AD6C7EB1F26",
+  "operational_crosswalk_sha256": "5CB7BE761E3AAA904212FA51616794C429BDB2E1A355C3183B600BA11E5CDB2A",
+  "record_count": 7,
+  "records": [
+    {
+      "gate_id": "ARTI-GATE-001",
+      "stage": "Introduction",
+      "actors": [
+        "House member",
+        "Senator",
+        "authorized chamber officers"
+      ],
+      "house_authority": [
+        "House Rule XII"
+      ],
+      "senate_authority": [
+        "Senate Rule XIV"
+      ],
+      "constitutional_authority": [
+        "Article I Sections 1, 5"
+      ],
+      "required_evidence": [
+        "Measure identifier and Congress",
+        "Chamber of introduction",
+        "Introduction date",
+        "Official bill text or authenticated record"
+      ],
+      "effect": "A legislative proposal enters the chamber's legislative process.",
+      "exception": "Introduction does not require committee approval or establish enacted law.",
+      "constitutional_basis_classification": "ANALYTICAL",
+      "chamber_rule_citations": "PROVISION_LEVEL_REVIEW_REQUIRED",
+      "current_rule_version_verified": false,
+      "specific_legislative_event_verified": false,
+      "legal_effect_of_specific_action_verified": false,
+      "decision_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-002",
+      "stage": "Referral",
+      "actors": [
+        "Speaker or authorized House referral process",
+        "Senate under applicable rules"
+      ],
+      "house_authority": [
+        "House Rule X",
+        "House Rule XII"
+      ],
+      "senate_authority": [
+        "Senate Rule XVII"
+      ],
+      "constitutional_authority": [
+        "Article I Section 5 Clause 2"
+      ],
+      "required_evidence": [
+        "Official referral entry",
+        "Receiving committee or committees",
+        "Applicable jurisdiction rule",
+        "Any subsequent referral change"
+      ],
+      "effect": "A measure is assigned for committee consideration under chamber procedures.",
+      "exception": "Not every measure follows ordinary committee referral.",
+      "constitutional_basis_classification": "ANALYTICAL",
+      "chamber_rule_citations": "PROVISION_LEVEL_REVIEW_REQUIRED",
+      "current_rule_version_verified": false,
+      "specific_legislative_event_verified": false,
+      "legal_effect_of_specific_action_verified": false,
+      "decision_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-003",
+      "stage": "Committee consideration",
+      "actors": [
+        "Committee",
+        "Committee chair",
+        "Committee members"
+      ],
+      "house_authority": [
+        "House Rule X",
+        "House Rule XI"
+      ],
+      "senate_authority": [
+        "Senate Rule XXV",
+        "Senate Rule XXVI"
+      ],
+      "constitutional_authority": [
+        "Article I Section 5 Clause 2"
+      ],
+      "required_evidence": [
+        "Committee jurisdiction",
+        "Applicable committee rules",
+        "Hearing or markup record when applicable",
+        "Committee vote and report when applicable"
+      ],
+      "effect": "A committee may consider, amend, report, or take no action on a measure.",
+      "exception": "A committee report is not the same as passage by the chamber.",
+      "constitutional_basis_classification": "ANALYTICAL",
+      "chamber_rule_citations": "PROVISION_LEVEL_REVIEW_REQUIRED",
+      "current_rule_version_verified": false,
+      "specific_legislative_event_verified": false,
+      "legal_effect_of_specific_action_verified": false,
+      "decision_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-004",
+      "stage": "Discharge or procedural bypass",
+      "actors": [
+        "House",
+        "Senate",
+        "Members using authorized procedures"
+      ],
+      "house_authority": [
+        "House Rule XV",
+        "Applicable special orders or House actions"
+      ],
+      "senate_authority": [
+        "Senate Rule XVII",
+        "Senate Rule XIV",
+        "Applicable Senate orders"
+      ],
+      "constitutional_authority": [
+        "Article I Section 5 Clause 2"
+      ],
+      "required_evidence": [
+        "Specific discharge, bypass, or floor-access procedure",
+        "Applicable procedural conditions",
+        "Official motion, order, or chamber action",
+        "Recorded outcome"
+      ],
+      "effect": "A measure may reach floor consideration without ordinary committee reporting.",
+      "exception": "The available procedure and its conditions must be established for the specific chamber and measure.",
+      "constitutional_basis_classification": "ANALYTICAL",
+      "chamber_rule_citations": "PROVISION_LEVEL_REVIEW_REQUIRED",
+      "current_rule_version_verified": false,
+      "specific_legislative_event_verified": false,
+      "legal_effect_of_specific_action_verified": false,
+      "decision_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-005",
+      "stage": "Floor consideration",
+      "actors": [
+        "House",
+        "Senate",
+        "Presiding officer",
+        "Participating members"
+      ],
+      "house_authority": [
+        "House Rules XIII-XIX",
+        "House Rule XX"
+      ],
+      "senate_authority": [
+        "Senate Rule VIII",
+        "Senate Rule XIV",
+        "Senate Rule XV",
+        "Senate Rule XXII"
+      ],
+      "constitutional_authority": [
+        "Article I Section 5"
+      ],
+      "required_evidence": [
+        "Official calendar or floor action",
+        "Governing consideration procedure",
+        "Amendment history",
+        "Final passage vote or other disposition"
+      ],
+      "effect": "A chamber considers and may pass, reject, amend, or otherwise dispose of a measure.",
+      "exception": "Debate, cloture, a special rule, and final passage are distinct actions.",
+      "constitutional_basis_classification": "ANALYTICAL",
+      "chamber_rule_citations": "PROVISION_LEVEL_REVIEW_REQUIRED",
+      "current_rule_version_verified": false,
+      "specific_legislative_event_verified": false,
+      "legal_effect_of_specific_action_verified": false,
+      "decision_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-006",
+      "stage": "Bicameral agreement",
+      "actors": [
+        "House of Representatives",
+        "Senate"
+      ],
+      "house_authority": [
+        "House Rule XXII",
+        "Applicable voting rules"
+      ],
+      "senate_authority": [
+        "Applicable Senate legislative and voting rules"
+      ],
+      "constitutional_authority": [
+        "Article I Section 7"
+      ],
+      "required_evidence": [
+        "House-passed text",
+        "Senate-passed text",
+        "Official chamber passage records",
+        "Proof that the final text is identical"
+      ],
+      "effect": "Both chambers agree to the same legislative text.",
+      "exception": "Bicameral passage alone does not complete ordinary constitutional presentment.",
+      "constitutional_basis_classification": "ANALYTICAL",
+      "chamber_rule_citations": "PROVISION_LEVEL_REVIEW_REQUIRED",
+      "current_rule_version_verified": false,
+      "specific_legislative_event_verified": false,
+      "legal_effect_of_specific_action_verified": false,
+      "decision_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    },
+    {
+      "gate_id": "ARTI-GATE-007",
+      "stage": "Conference or amendment exchange",
+      "actors": [
+        "House",
+        "Senate",
+        "Appointed conferees when applicable"
+      ],
+      "house_authority": [
+        "House Rule XXII"
+      ],
+      "senate_authority": [
+        "Senate Rule XXVIII"
+      ],
+      "constitutional_authority": [
+        "Article I Section 7"
+      ],
+      "required_evidence": [
+        "Disagreement or amendment history",
+        "Conference appointment when applicable",
+        "Conference report or amendment exchange",
+        "Final approval by both chambers"
+      ],
+      "effect": "Differences between chamber versions may be resolved.",
+      "exception": "Conference is not mandatory; a conference report is not itself enacted law.",
+      "constitutional_basis_classification": "ANALYTICAL",
+      "chamber_rule_citations": "PROVISION_LEVEL_REVIEW_REQUIRED",
+      "current_rule_version_verified": false,
+      "specific_legislative_event_verified": false,
+      "legal_effect_of_specific_action_verified": false,
+      "decision_status": "SUBSTANTIVE_OPERATIONAL_ANALYSIS",
+      "canonical_promotion": false,
+      "execution_permission_admitted": false
+    }
+  ],
+  "critical_distinctions": [
+    "Introduction is not enactment.",
+    "Referral is not committee approval.",
+    "Committee approval is not chamber passage.",
+    "Committee reporting is not universally required.",
+    "Procedural votes are not necessarily passage votes.",
+    "Both chambers must agree to identical text for ordinary statutory enactment.",
+    "Conference agreement requires the applicable subsequent chamber actions.",
+    "A chamber-rule violation does not automatically establish constitutional invalidity."
+  ],
+  "limitations": [
+    "Rule references are provision-level research targets pending clause verification.",
+    "Current Senate amendments and current House rules require confirmation.",
+    "Constitutional, statutory, and parliamentary consequences must be distinguished.",
+    "No specific legislative measure has been independently verified."
+  ],
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}

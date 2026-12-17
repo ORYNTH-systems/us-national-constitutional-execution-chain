@@ -1,0 +1,17 @@
+{
+  "step": "191A-69",
+  "type": "append_only_classification_correction",
+  "original_source": "10-congressional-authority/records/operational-sources/191A-32-20261117/CHIPS_ACT_ENACTMENT_RECONSTRUCTION.json",
+  "original_sha256": "5CA80AD711B6A13EE2DB2B8A264D41695954AF830995BBF538C02F1477F4F699",
+  "affected_events": [
+    "EVENT-003",
+    "EVENT-004"
+  ],
+  "previous_gate": "ARTI-GATE-007",
+  "corrected_gate": "ARTI-GATE-006",
+  "reason": "Bicameral amendment exchange is not itself evidence of a conference committee.",
+  "conference_occurrence": "NOT_VERIFIED",
+  "original_record_preserved": true,
+  "execution_permission_admitted": false,
+  "legal_authority_promoted": false
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "article_i_amendment_source_readiness",
+  "acquisition_id": "2026-11-17-nara-reacquisition-001",
+  "verified_sources": {
+    "constitution": {
+      "filename": "constitution.html",
+      "sha256": "1f1312439d49932c19745d08391be7a310b8ac00879515f50e25f75eacb63e13",
+      "bytes": 70555,
+      "source_integrity": "verified_against_acquisition_manifest",
+      "constitutional_text_extraction": "pending",
+      "legal_effect_review": "pending"
+    },
+    "bill-of-rights": {
+      "filename": "bill-of-rights.html",
+      "sha256": "ec44dfa3908e7fb1b5e319697885169ec7c321ccb4b0c5aef0b1d22cdf8e63f7",
+      "bytes": 47259,
+      "source_integrity": "verified_against_acquisition_manifest",
+      "constitutional_text_extraction": "pending",
+      "legal_effect_review": "pending"
+    },
+    "amendments-11-27": {
+      "filename": "amendments-11-27.html",
+      "sha256": "d95e6a790313bd7e93abdd311159db139de63bb9a373d67c583b0c9cc44ab3a2",
+      "bytes": 57662,
+      "source_integrity": "verified_against_acquisition_manifest",
+      "constitutional_text_extraction": "pending",
+      "legal_effect_review": "pending"
+    }
+  },
+  "article_i_sections": [
+    {
+      "constitutional_designator": "Article I, Section 7",
+      "clause_count": 3,
+      "amendment_effect_mapping": "pending",
+      "current_legal_effect": "not_determined"
+    },
+    {
+      "constitutional_designator": "Article I, Section 8",
+      "clause_count": 18,
+      "amendment_effect_mapping": "pending",
+      "current_legal_effect": "not_determined"
+    },
+    {
+      "constitutional_designator": "Article I, Section 9",
+      "clause_count": 8,
+      "amendment_effect_mapping": "pending",
+      "current_legal_effect": "not_determined"
+    },
+    {
+      "constitutional_designator": "Article I, Section 10",
+      "clause_count": 3,
+      "amendment_effect_mapping": "pending",
+      "current_legal_effect": "not_determined"
+    }
+  ],
+  "article_i_clause_count": 32,
+  "amendments_to_screen": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X",
+    "XI",
+    "XII",
+    "XIII",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
+    "XVIII",
+    "XIX",
+    "XX",
+    "XXI",
+    "XXII",
+    "XXIII",
+    "XXIV",
+    "XXV",
+    "XXVI",
+    "XXVII"
+  ],
+  "amendment_screening_complete": false,
+  "amendment_text_extracted": false,
+  "amendment_effects_admitted": false,
+  "historical_source_digest_discrepancy": "unresolved",
+  "independent_source_reproduction": "pending",
+  "current_legal_effect_verified": false,
+  "canonical_promotion": false,
+  "status": "SOURCE_READY_EFFECT_MAPPING_PENDING"
+}

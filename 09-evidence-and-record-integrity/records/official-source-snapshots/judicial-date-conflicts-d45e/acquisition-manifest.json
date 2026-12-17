@@ -1,0 +1,45 @@
+{
+    "schema":  "NCEC_D45E_V1",
+    "conflict_id":  "NCEC-D45-PL119-76-ENACTMENT-DATE-001",
+    "source_records":  [
+                           {
+                               "id":  "D45E-S01",
+                               "role":  "PRESIDENTIAL_ACTS_APPROVED",
+                               "requested_url":  "https://www.govinfo.gov/content/pkg/DCPD-2026ACTSAPPROVED/pdf/DCPD-2026ACTSAPPROVED.pdf",
+                               "final_url":  "https://www.govinfo.gov/content/pkg/DCPD-2026ACTSAPPROVED/pdf/DCPD-2026ACTSAPPROVED.pdf",
+                               "retrieval_utc":  "2026-11-23T03:58:13.3278360Z",
+                               "http_status":  200,
+                               "content_type":  "application/pdf",
+                               "bytes":  254100,
+                               "sha256":  "E413074847BF29A5698CCAD8FC221D889C8F9B4E51E279F0F7A6908F50E5937C",
+                               "filename":  "presidential-acts-approved-2026.pdf",
+                               "status":  "ACQUIRED",
+                               "error":  null,
+                               "approval_date_extracted":  null,
+                               "legal_effect_certified":  false
+                           },
+                           {
+                               "id":  "D45E-S02",
+                               "role":  "CONGRESSIONAL_NOTIFICATION_OF_APPROVAL",
+                               "requested_url":  "https://www.govinfo.gov/content/pkg/CREC-2026-04-14/pdf/CREC-2026-04-14-pt1-PgH2881.pdf",
+                               "final_url":  "https://www.govinfo.gov/content/pkg/CREC-2026-04-14/pdf/CREC-2026-04-14-pt1-PgH2881.pdf",
+                               "retrieval_utc":  "2026-11-23T03:58:13.5141153Z",
+                               "http_status":  200,
+                               "content_type":  "application/pdf",
+                               "bytes":  240253,
+                               "sha256":  "48F77BC687F5C40BF31AB603995A380922BB4CE2DFAC02682752C6718168CA22",
+                               "filename":  "congressional-record-2026-04-14-house.pdf",
+                               "status":  "ACQUIRED",
+                               "error":  null,
+                               "approval_date_extracted":  null,
+                               "legal_effect_certified":  false
+                           }
+                       ],
+    "sources_requested":  2,
+    "sources_acquired":  2,
+    "extraction_performed":  false,
+    "controlling_enactment_date":  null,
+    "source_conflict":  "OPEN_BLOCKED",
+    "formal_admission":  false,
+    "execution_permission":  false
+}

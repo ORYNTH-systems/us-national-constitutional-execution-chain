@@ -1,0 +1,58 @@
+{
+  "batch": "191A-53",
+  "purpose": "CEQ NEPA regulatory removal history",
+  "sources": [
+    {
+      "document_number": "2025-03014",
+      "publication_date": "2025-02-25",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-02-25/pdf/2025-03014.pdf",
+      "http_status": 200,
+      "filename": "ceq-2025-03014.pdf",
+      "bytes": 291586,
+      "sha256": "0A1704A9342792DF189C21797450C127956C2F40D5B3B59A4568FEEE02094AF0",
+      "document_type": "Federal Register PDF",
+      "legal_effect_adjudicated": false,
+      "effective_date_verified": false
+    },
+    {
+      "document_number": "C1-2025-03014",
+      "publication_date": "2025-03-05",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-03-05/pdf/C1-2025-03014.pdf",
+      "http_status": 200,
+      "filename": "ceq-C1-2025-03014.pdf",
+      "bytes": 173546,
+      "sha256": "6A00F2E6083099BD923247515BBF915AF39FE1F4A665F5C52EDD10F9F27E8417",
+      "document_type": "Federal Register PDF",
+      "legal_effect_adjudicated": false,
+      "effective_date_verified": false
+    },
+    {
+      "document_number": "2025-04640",
+      "publication_date": "2025-03-19",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-03-19/pdf/2025-04640.pdf",
+      "http_status": 200,
+      "filename": "ceq-2025-04640.pdf",
+      "bytes": 210375,
+      "sha256": "312AA2F7C4B815515DBFCD134EFF95A0EEFDA0DD0E9098F67E6C136A371305EC",
+      "document_type": "Federal Register PDF",
+      "legal_effect_adjudicated": false,
+      "effective_date_verified": false
+    },
+    {
+      "document_number": "2026-00178",
+      "publication_date": "2026-01-08",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-08/pdf/2026-00178.pdf",
+      "http_status": 200,
+      "filename": "ceq-2026-00178.pdf",
+      "bytes": 294911,
+      "sha256": "2E3D5C36A1E4E8DFCDFE12A8E1CB32C36F8F0853A5FBB9EA4846897942369C70",
+      "document_type": "Federal Register PDF",
+      "legal_effect_adjudicated": false,
+      "effective_date_verified": false
+    }
+  ],
+  "statutory_incorporation_effect": "UNRESOLVED",
+  "operative_2026_framework": "UNVERIFIED",
+  "canonical_promotion": false,
+  "execution_permission_admitted": false
+}
