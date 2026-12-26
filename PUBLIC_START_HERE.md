@@ -52,6 +52,8 @@ Technical assessment does not confer governmental authority or authorize executi
 | Provenance | Where a record came from and how its history can be traced. |
 | Execution | The recorded carrying out of an action. |
 | Consequential effect | The resulting change or outcome, distinct from a proposal or decision. |
+| Material predicate | A required condition that matters to the particular assessment. |
+| Admissibility | Whether the evidence and applicable conditions support a scoped research finding; not permission to act. |
 | Residual | An identified limitation or unresolved research requirement. |
 | Fail-closed | Missing or conflicting evidence prevents unsupported research conclusions. |
 | Canonical admission | A controlled decision within the research framework to admit a record. It is not governmental certification. |

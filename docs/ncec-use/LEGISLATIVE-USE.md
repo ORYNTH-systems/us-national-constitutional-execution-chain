@@ -26,6 +26,13 @@ The assessment is not a legislative enactment, judicial ruling or authorization 
 - [Delegation and revocation](../../04-delegation-and-revocation/README.md)
 - [Jurisdiction and federalism](../../05-jurisdiction-and-federalism/README.md)
 - [Appropriations](../../07-appropriations-and-public-money/README.md)
+
 Congressional authority must be examined against the applicable constitutional and statutory sources.
+
+- [Congressional constitutional functions and powers](../../02-legislative-origin/CONGRESS_CONSTITUTIONAL_FUNCTION_AND_POWER_REGISTER.html)
+- [Legislative measure schema](../../02-legislative-origin/contracts/LEGISLATIVE_MEASURE_RECORD.schema.json)
+- [Public money chain model](../../07-appropriations-and-public-money/PUBLIC_MONEY_CHAIN_MODEL.md)
+
+Record the proposed action and each applicable condition in the [assessment worksheet](ASSESSMENT-WORKSHEET.md).
 
 [Return to usage guides](README.md)

@@ -29,4 +29,6 @@ Record the repository URL, commit identifier, file path, relevant section and in
 - [Conformance and proof](../../20-conformance-and-proof/README.md)
 - [Release boundaries](../../22-freeze-and-releases/README.md)
 
+For the fixed research snapshot, consult the [completion status](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/COMPLETION-STATUS.md) and record any unresolved conditions in the [assessment worksheet](ASSESSMENT-WORKSHEET.md).
+
 [Return to usage guides](README.md)

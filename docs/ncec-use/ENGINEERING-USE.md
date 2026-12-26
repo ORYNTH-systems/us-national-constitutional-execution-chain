@@ -32,4 +32,15 @@ These are design and inspection requirements, not a production implementation or
 - [Automated systems](../../16-automated-and-hybrid-systems/README.md)
 - [Conformance and proof](../../20-conformance-and-proof/README.md)
 
+## Inspect the technical artifacts
+
+- [Authority chain schema](../../19-schemas-and-vocabularies/AUTHORITY_CHAIN_RECORD.schema.json)
+- [Predicate assessment schema](../../09-evidence-and-record-integrity/contracts/PREDICATE_ASSESSMENT_RECORD.schema.json)
+- [Consequence gate schema](../../10-admissibility-and-consequence-gates/contracts/CONSEQUENCE_GATE_RECORD.schema.json)
+- [Effect receipt schema](../../11-execution-receipts-and-provenance/contracts/EFFECT_RECEIPT_RECORD.schema.json)
+- [Execution chain contract](../../EXECUTION_CHAIN_CONTRACT.md)
+- [Cross-slice adversarial proof contract](../../09-evidence-and-record-integrity/NATIONAL_CROSS_SLICE_ADVERSARIAL_PROOF_CONTRACT.html)
+
+Check the actual contract and schema before mapping worksheet fields to implementation records. The worksheet is not a canonical schema.
+
 [Return to usage guides](README.md)

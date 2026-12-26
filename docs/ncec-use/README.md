@@ -24,7 +24,11 @@ Use it to examine whether a proposed or recorded consequential public action has
 6. Record a scoped technical assessment.
 7. Identify the separate lawful authorization and review process.
 
+A material predicate is a required condition that matters to the assessment. Admissibility means that the applicable conditions and evidence support a scoped research finding; it does not mean permission to act.
+
 Missing material predicates prevent an unsupported admissibility determination.
+
+Use the [assessment worksheet](ASSESSMENT-WORKSHEET.md) to record your findings, then compare them with the [completed hypothetical example](WORKED-EXAMPLE.md).
 
 NCEC does not grant authority, determine binding constitutional meaning, authorize execution or replace lawful institutions.
 

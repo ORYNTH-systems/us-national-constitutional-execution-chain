@@ -22,17 +22,21 @@ Do not assume every state transition is permitted merely because both states app
 The following is explanatory pseudocode, not a tested NCEC production implementation.
 
 ```text
-if required_condition_is_unknown:
-    retain_unresolved_condition()
-    block_positive_admissibility_finding()
-
 if material_evidence_is_conflicted:
     preserve_conflict()
     require_appropriate_review()
+    return no_positive_assessment
+
+if any_required_condition_is_unknown_or_unsatisfied:
+    retain_unresolved_or_unsatisfied_conditions()
+    return no_positive_assessment
 
 if all_required_checks_are_satisfied:
     record_scoped_technical_assessment()
     require_separate_execution_authorization()
+    return technical_assessment_only
+
+return no_positive_assessment
 ```
 
 These illustrative checks are not a complete decision algorithm.
