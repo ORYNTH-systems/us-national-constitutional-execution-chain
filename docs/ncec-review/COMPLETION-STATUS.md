@@ -40,3 +40,9 @@ independent certification or canonical admission is asserted by this
 documentation layer.
 
 Project determination: OPEN_BLOCKED.
+
+## Independent research edition closeout
+
+The defined local technical research phase is complete with 67 documented formal limitations.
+
+See the [independent research edition](INDEPENDENT-RESEARCH-EDITION.md) for the full residual inventory and continuing evidence boundaries.

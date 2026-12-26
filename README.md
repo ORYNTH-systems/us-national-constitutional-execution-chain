@@ -32,6 +32,7 @@ This framework was created by [Ashley S. Harris](ABOUT.md), an independent syste
 |---|---|
 | [Repository reader guide](NCEC-START-HERE.md) | Overview and entry points |
 | [Verified completion status](docs/ncec-review/COMPLETION-STATUS.md) | Technical findings and remaining gates |
+| [Independent research edition](docs/ncec-review/INDEPENDENT-RESEARCH-EDITION.md) | Final scoped closeout and 67 documented limitations |
 | [Repository map](docs/ncec-review/REPOSITORY-MAP.md) | Historical sections and records |
 | [Research review center](docs/ncec-review/README.md) | Provenance, adjudication and review |
 | [Independent certification](docs/ncec-review/SR27-INDEPENDENT-CERTIFICATION.md) | Independent review requirements |

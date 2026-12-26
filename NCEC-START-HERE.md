@@ -11,6 +11,7 @@ statutory, institutional, financial and evidentiary relationships.
 |---|---|
 | [Research review center](docs/ncec-review/README.md) | Review workflow |
 | [Completion status](docs/ncec-review/COMPLETION-STATUS.md) | Verified progress |
+| [Independent research edition](docs/ncec-review/INDEPENDENT-RESEARCH-EDITION.md) | Final scoped closeout and documented limitations |
 | [Repository map](docs/ncec-review/REPOSITORY-MAP.md) | Navigate historical records |
 | [Production provenance](docs/ncec-review/SR25-PRODUCTION-PROVENANCE.md) | Original evidence requirements |
 | [Residual adjudication](docs/ncec-review/SR26-RESIDUAL-ADJUDICATION.md) | Formal review conditions |

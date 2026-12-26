@@ -10,6 +10,7 @@
 4. [SR26 - Formal residual adjudication](SR26-RESIDUAL-ADJUDICATION.md)
 5. [SR27 - Independent certification](SR27-INDEPENDENT-CERTIFICATION.md)
 6. [SR28 - Canonical admission](SR28-CANONICAL-ADMISSION.md)
+7. [Independent research edition closeout](INDEPENDENT-RESEARCH-EDITION.md)
 
 ## Research progression
 
