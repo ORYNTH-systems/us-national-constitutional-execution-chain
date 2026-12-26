@@ -1,5 +1,26 @@
 # National Constitutional Execution Reference Framework
 
+<!-- NCEC-R29-USAGE-ENTRY -->
+
+## How to use NCEC in practice
+
+Examine a proposed or recorded public action using a structured chain of authority, evidence, procedure, admissibility, execution and review.
+
+- [Start the practical usage guide](docs/ncec-use/README.md)
+- [For legislators](docs/ncec-use/LEGISLATIVE-USE.md)
+- [For engineers](docs/ncec-use/ENGINEERING-USE.md)
+- [For researchers and reviewers](docs/ncec-use/RESEARCH-AND-REVIEW.md)
+- [See a worked example](docs/ncec-use/WORKED-EXAMPLE.md)
+- [Understand the admissibility gate](docs/ncec-use/GATE-LOGIC.md)
+
+Missing material predicates prevent an unsupported admissibility determination.
+
+Technical assessment does not confer governmental authority or authorize execution.
+
+<!-- END-NCEC-R29-USAGE-ENTRY -->
+
+
+
 > **Start with the current research edition.**
 > The defined local technical research phase has concluded with
 > 320/320 exact source bodies and 67/67 documented residual examinations.
