@@ -3,13 +3,28 @@
 
 **Independent research by Ashley S. Harris | ORYNTH Systems**
 
-NCEC is a constitutional execution reference framework designed to help
-researchers trace consequential public action back to its source of
-authority, applicable procedure, supporting evidence, execution record
-and review pathway.
+## NCEC in 60 seconds
 
-Its purpose is to make those relationships explicit, inspectable and
-reconstructible rather than merely assumed.
+**How can we trace a governmental action back to the authority that
+permits it, the evidence that supports it, and the record of what
+actually happened?**
+
+NCEC is an independent research framework built to organize that
+question into a clear, inspectable chain.
+
+It connects constitutional and statutory sources, public offices,
+decision procedures, evidence, execution records and review pathways.
+
+### What you can do here
+
+- Understand how public authority and governmental actions are documented.
+- Follow evidence from its original source to the resulting research finding.
+- Identify where records are missing or a determination remains unresolved.
+- Inspect, reproduce and challenge the documented research.
+
+The defined independent research edition has examined 320 source bodies
+and all 67 identified formal residuals. The source-body recovery is
+complete; the 67 formal residuals remain documented limitations.
 
 **This is an independent, non-operational research framework. It is not
 a governmental system and does not confer legal or governmental authority.**
@@ -62,6 +77,19 @@ actual payment or transaction.
 | Evidence | Which records support the proposed determination? |
 | Execution | Is an actual execution instrument or receipt available? |
 | Effect and review | What shows the resulting effect, and how can it be examined? |
+
+**Worked hypothetical outcome**
+
+Suppose the available records contain an appropriation and an approved
+proposal to transfer funds, but no executed transfer instrument or
+corresponding transaction receipt.
+
+The framework preserves the appropriation and proposal as documented
+evidence. It marks actual execution and the claimed financial effect
+as unestablished within that research record.
+
+**Research determination:** The proposal is evidenced; completed payment
+has not been established. Additional execution evidence is required.
 
 An appropriation, budget figure or proposed transfer is not by itself
 proof of completed payment. Missing evidence remains explicitly open.
@@ -149,10 +177,11 @@ The independent research edition is fixed at commit:
 
 `5743292182d94647a24ba6d30eafcb624cea6ac8`
 
-The original framework version identifiers remain unchanged. The main
-branch provides the public entry point and links directly to the fixed
-research edition rather than treating every historical research commit
-as part of a documentation-only update.
+The original framework version identifiers remain unchanged.
+
+For reproducible research, use the fixed edition link and commit
+identifier above. The main branch provides the current public reader
+guide; the fixed edition preserves the research snapshot being cited.
 
 ## About the author
 

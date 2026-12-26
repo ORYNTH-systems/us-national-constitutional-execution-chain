@@ -11,6 +11,58 @@
 > this later scoped research edition.
 
 
+## Choose your reading path
+
+| Reader | Recommended starting point |
+|---|---|
+| General public | [NCEC in 60 seconds](README.md#ncec-in-60-seconds) |
+| Students and researchers | [Independent research edition](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/INDEPENDENT-RESEARCH-EDITION.md) |
+| Technical reviewers | [Research review center](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/README.md) |
+| Anyone checking the limitations | [Verified completion status](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/COMPLETION-STATUS.md) |
+| Anyone seeking particular records | [Repository map](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/REPOSITORY-MAP.md) |
+
+## Essential terminology
+
+| Term | Plain-language explanation |
+|---|---|
+| Authority | The lawful basis or scope within which an institution may act. |
+| Jurisdiction | The matters, persons or territory over which an institution may exercise applicable authority. |
+| Evidence | Material supporting or challenging a research finding. |
+| Provenance | Where a record came from and how its history can be traced. |
+| Execution | The recorded carrying out of an action. |
+| Consequential effect | The resulting change or outcome, distinct from a proposal or decision. |
+| Residual | An identified limitation or unresolved research requirement. |
+| Fail-closed | Missing or conflicting evidence prevents unsupported research conclusions. |
+| Canonical admission | A controlled decision within the research framework to admit a record. It is not governmental certification. |
+
+## How to inspect a finding
+
+1. Locate the relevant subject area through the
+   [repository map](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/REPOSITORY-MAP.md).
+2. Identify the source record, related evidence and research requirement.
+3. Inspect the supporting representation and recorded provenance.
+4. Compare what has been verified with the unresolved limitations.
+5. Do not infer execution, legal effect or governmental acceptance
+   from source collection or matching hashes alone.
+
+## How to cite this research
+
+The [citation information](CITATION.cff) identifies the framework and
+its authorship.
+
+When citing the completed independent research edition, identify:
+
+- Author: Ashley S. Harris.
+- Project: National Constitutional Execution Chain.
+- Edition: Independent Research Edition.
+- Relevant document or record path.
+- Fixed Git commit: `5743292182d94647a24ba6d30eafcb624cea6ac8`.
+
+[Open the fixed independent research edition](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/INDEPENDENT-RESEARCH-EDITION.md).
+
+This identifies the reviewed research snapshot without suggesting that
+governmental authority or certification has been conferred.
+
 ## Public entry point
 
 This repository is a released **reference framework** for tracing public authority through a national constitutional system without allowing evidence, capability, automation, or institutional proximity to become authority by implication.
