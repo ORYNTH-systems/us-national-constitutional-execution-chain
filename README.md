@@ -24,6 +24,25 @@ This framework was created by [Ashley S. Harris](ABOUT.md), an independent syste
 <!-- NCEC_ABOUT_ENTRY_END -->
 # U.S. National Constitutional Execution Chain
 
+<!-- NCEC-R20-READER-NAVIGATION -->
+
+## Research navigation
+
+| Start here | Research resources |
+|---|---|
+| [Repository reader guide](NCEC-START-HERE.md) | Overview and entry points |
+| [Verified completion status](docs/ncec-review/COMPLETION-STATUS.md) | Technical findings and remaining gates |
+| [Repository map](docs/ncec-review/REPOSITORY-MAP.md) | Historical sections and records |
+| [Research review center](docs/ncec-review/README.md) | Provenance, adjudication and review |
+| [Independent certification](docs/ncec-review/SR27-INDEPENDENT-CERTIFICATION.md) | Independent review requirements |
+
+> **Research status:** The defined SR24 source-body recovery is complete
+> (320/320 exact). Remaining original provenance, formal adjudication,
+> independent certification and canonical admission are open.
+
+<!-- END-NCEC-R20-READER-NAVIGATION -->
+
+
 **Status:** v1.0.0 framework baseline — non-operational reference architecture
 
 This repository is the operational-integrity companion to the U.S. Constitution. It does not amend, interpret conclusively, replace, or confer authority under the Constitution. The Constitution remains the immutable foundational source; lawful institutions retain their actual legal roles.
