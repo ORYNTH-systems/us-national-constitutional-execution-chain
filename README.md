@@ -1,64 +1,190 @@
 <!-- NCEC_PUBLIC_ENTRY_START -->
-![National Constitutional Execution Reference Framework v1.0.0](assets/ncec-public-interface-hero-5x2.png)
+# National Constitutional Execution Chain
+
+**Independent research by Ashley S. Harris | ORYNTH Systems**
+
+NCEC is a constitutional execution reference framework designed to help
+researchers trace consequential public action back to its source of
+authority, applicable procedure, supporting evidence, execution record
+and review pathway.
+
+Its purpose is to make those relationships explicit, inspectable and
+reconstructible rather than merely assumed.
+
+**This is an independent, non-operational research framework. It is not
+a governmental system and does not confer legal or governmental authority.**
 
 ## Start here
 
-**v1.0.0 is a released, reconstructible, fail-closed reference framework—not a live governmental system and not a claim of governmental authority.**
+| If you want to understand... | Read |
+|---|---|
+| The framework in plain language | [Public reader guide](PUBLIC_START_HERE.md) |
+| The completed independent research edition | [Final research edition](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/INDEPENDENT-RESEARCH-EDITION.md) |
+| The verified results and remaining limitations | [Completion status](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/COMPLETION-STATUS.md) |
+| How the research is organized | [Repository map](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/REPOSITORY-MAP.md) |
+| The complete research file collection | [Browse the fixed research edition](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/tree/5743292182d94647a24ba6d30eafcb624cea6ac8) |
 
-New readers should begin with [PUBLIC_START_HERE.md](PUBLIC_START_HERE.md), then the [executive overview](00-system-map/NATIONAL_EXECUTION_FRAMEWORK_EXECUTIVE_OVERVIEW.html), [public system entry](00-system-map/NATIONAL_EXECUTION_FRAMEWORK_PUBLIC_ENTRY.html), and [repository reader guide](00-system-map/NATIONAL_EXECUTION_FRAMEWORK_REPOSITORY_READER_GUIDE.html).
+![ORYNTH National Constitutional Execution Reference Framework v1.0.0](assets/ncec-public-interface-hero-5x2.png)
+
+*The graphic above represents the original v1.0.0 framework baseline.
+The later independent research edition is identified separately below.*
 
 <!-- NCEC_PUBLIC_ENTRY_END -->
-<!-- NCEC_GOVERNANCE_ENTRY_START -->
-Public governance and participation materials: [Governance](GOVERNANCE.md), [Contribution boundary](CONTRIBUTING.md), [Security reporting](SECURITY.md), [Citation](CITATION.cff), and [Changelog](CHANGELOG.md).
-<!-- NCEC_GOVERNANCE_ENTRY_END -->
-<!-- NCEC_V1_1_RELEASE_ENTRY_START -->
 
-**Public interface release:** [v1.1.0 public-interface map](00-system-map/NATIONAL_EXECUTION_REFERENCE_FRAMEWORK_PUBLIC_INTERFACE_V1_1_0_MAP.html) and [release boundary](22-freeze-and-releases/NATIONAL_EXECUTION_REFERENCE_FRAMEWORK_V1_1_0_PUBLIC_INTERFACE_RELEASE.html). The underlying complete reference-framework baseline remains [v1.0.0](22-freeze-and-releases/NATIONAL_CONSTITUTIONAL_EXECUTION_REFERENCE_FRAMEWORK_V1_0_0_RELEASE.html).
+## Why NCEC matters
 
-<!-- NCEC_V1_1_RELEASE_ENTRY_END -->
+Public actions often involve several distinct elements: a source of
+authority, an institution or office, a decision, supporting records,
+execution and consequential effect.
 
-<!-- NCEC_ABOUT_ENTRY_START -->
-## About the author
+NCEC organizes these elements so that researchers can examine where
+authority is documented, where evidence is insufficient and where an
+independent review or additional record is required.
 
-This framework was created by [Ashley S. Harris](ABOUT.md), an independent systems researcher and founder and principal of ORYNTH Systems. Her work examines execution governance: how authority, evidence, decision, and consequential effect remain distinguishable, attributable, and reviewable in human and automated systems. Read the complete [origin and authorship statement](ABOUT.md).
-<!-- NCEC_ABOUT_ENTRY_END -->
-# U.S. National Constitutional Execution Chain
+The framework is relevant to public governance research, constitutional
+research, civic technology, systems engineering, auditability and
+execution-governance design.
 
-**Status:** v1.0.0 framework baseline — non-operational reference architecture
+## How the framework works
 
-This repository is the operational-integrity companion to the U.S. Constitution. It does not amend, interpret conclusively, replace, or confer authority under the Constitution. The Constitution remains the immutable foundational source; lawful institutions retain their actual legal roles.
+`source -> office -> jurisdiction -> delegation -> procedure -> evidence -> admissibility -> execution -> effect -> provenance -> review/remedy`
 
-Its purpose is narrower and practical: make consequential public action reconstructible as a traceable chain:
+### Illustrative example: examining a public expenditure
 
-`source → office → jurisdiction → delegation → procedure → evidence → admissibility → execution → effect → provenance → review/remedy`
+This is a hypothetical research example, not a finding about an
+actual payment or transaction.
 
-## Design rules
+| Examination | Research question |
+|---|---|
+| Authority | What source identifies the applicable spending authority? |
+| Jurisdiction | Which office or institution may act within the relevant scope? |
+| Procedure | What approval and execution requirements apply? |
+| Evidence | Which records support the proposed determination? |
+| Execution | Is an actual execution instrument or receipt available? |
+| Effect and review | What shows the resulting effect, and how can it be examined? |
+
+An appropriation, budget figure or proposed transfer is not by itself
+proof of completed payment. Missing evidence remains explicitly open.
+
+## Research scope and completion
+
+### Independent research edition
+
+| Verified measure | Result |
+|---|---:|
+| Defined technical source-body recovery | 320/320 exact |
+| Historical residual source bodies | 12/12 exact |
+| Aggregate preimages | 6/6 exact |
+| Aggregate constituent entries | 614 |
+| Git object identities | 174 |
+| Freeze instrument bodies | 49 |
+| Consolidated residual examination | 67/67 |
+| Documented formal limitations | 67/67 |
+
+The measured local research phase is complete with documented
+limitations. Original production provenance, formal residual discharge,
+independent certification and canonical admission remain open.
+
+The formal residual population has not been discharged. Technical
+exactness does not establish governmental effect or legal entitlement.
+
+### Distinct research populations
+
+| Measure | Scope |
+|---|---|
+| 6 reference slices | Original framework architecture |
+| 702 frozen HTML artifacts | Original v1.0.0 release baseline |
+| 10,759 human-review obligations | Obligations preserved by the original framework release |
+| 320 source bodies | Defined later technical recovery population |
+| 67 formal residuals | Defined later residual-review population |
+
+These are different research measurements. They may overlap and must
+not be added, subtracted or treated as a single national completion
+percentage.
+
+## Explore the framework
+
+The six reference slices address:
+
+- Congressional authority.
+- Federal executive authority.
+- Federal judiciary.
+- Federalism.
+- Elections and public participation.
+- National cross-branch checks, remedies and finality.
+
+| Framework resource | Description |
+|---|---|
+| [Executive overview](00-system-map/NATIONAL_EXECUTION_FRAMEWORK_EXECUTIVE_OVERVIEW.html) | Framework overview |
+| [Public system entry](00-system-map/NATIONAL_EXECUTION_FRAMEWORK_PUBLIC_ENTRY.html) | Reference architecture |
+| [Repository reader guide](00-system-map/NATIONAL_EXECUTION_FRAMEWORK_REPOSITORY_READER_GUIDE.html) | Research navigation |
+| [Namespace map](00-system-map/NATIONAL_EXECUTION_FRAMEWORK_NAMESPACE_MAP.html) | Directory relationships |
+| [Execution Chain Contract](EXECUTION_CHAIN_CONTRACT.md) | Core execution model |
+| [Core Integrity Charter](CORE_INTEGRITY_CHARTER.md) | Governing design invariants |
+| [Core Chain Register](21-registers-and-status/CORE_CHAIN_REGISTER.md) | Foundation record families |
+| [Directory structure](DIRECTORY_STRUCTURE.md) | Repository organization |
+| [Integrity boundary](INTEGRITY_BOUNDARY.md) | Evidence and authority safeguards |
+| [Schema index](19-schemas-and-vocabularies/SCHEMA_INDEX.md) | Structured research vocabularies |
+
+## Design principles
 
 1. Source is not interpretation.
 2. Institutional presence is not proof of jurisdiction.
-3. Capability, possession, wealth, consensus, or successful action do not create authority.
-4. Delegated authority can never exceed the delegator's lawful scope.
-5. Evidence does not adjudicate itself; unresolved material conflict blocks irreversible consequence.
-6. Execution is not effect; every consequential effect requires a receipt and a review path.
-7. Finality preserves provenance and remains challengeable through defined lawful routes.
+3. Capability, possession, wealth, consensus or successful action do not create authority.
+4. Delegated authority cannot exceed its lawful scope.
+5. Evidence does not adjudicate itself.
+6. Execution is not the same as consequential effect.
+7. Finality preserves provenance and remains reviewable through applicable lawful routes.
 
-## How the repository is used
+## Release history
 
-Each domain contains:
+| Edition | Scope |
+|---|---|
+| [v1.0.0 framework](22-freeze-and-releases/NATIONAL_CONSTITUTIONAL_EXECUTION_REFERENCE_FRAMEWORK_V1_0_0_RELEASE.html) | Frozen reference-framework baseline |
+| [v1.1.0 public-interface map](00-system-map/NATIONAL_EXECUTION_REFERENCE_FRAMEWORK_PUBLIC_INTERFACE_V1_1_0_MAP.html) | Public navigation layer |
+| [v1.1.0 release boundary](22-freeze-and-releases/NATIONAL_EXECUTION_REFERENCE_FRAMEWORK_V1_1_0_PUBLIC_INTERFACE_RELEASE.html) | Interface release scope |
+| [Independent research edition](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/INDEPENDENT-RESEARCH-EDITION.md) | Completed local research phase with 67 documented formal limitations |
 
-- `contracts/` — typed requirements and prohibited transitions;
-- `records/` — admitted, versioned public or internal records; and
-- a domain README — scope, entry conditions, required links, and failure states.
+The independent research edition is fixed at commit:
 
-No record may assert a legal conclusion merely because it is present here. This system records provenance and tests chain completeness; it does not substitute for the Constitution, Congress, courts, agencies, states, or the people.
+`5743292182d94647a24ba6d30eafcb624cea6ac8`
 
-See [DIRECTORY_STRUCTURE.md](DIRECTORY_STRUCTURE.md), [INTEGRITY_BOUNDARY.md](INTEGRITY_BOUNDARY.md), and [19-schemas-and-vocabularies/SCHEMA_INDEX.md](19-schemas-and-vocabularies/SCHEMA_INDEX.md).
+The original framework version identifiers remain unchanged. The main
+branch provides the public entry point and links directly to the fixed
+research edition rather than treating every historical research commit
+as part of a documentation-only update.
 
-## Core foundation
+## About the author
 
-Batch 01 establishes the [Core Integrity Charter](CORE_INTEGRITY_CHARTER.md), the [Execution Chain Contract](EXECUTION_CHAIN_CONTRACT.md), and the initial six record families indexed in [Core Chain Register](21-registers-and-status/CORE_CHAIN_REGISTER.md).
-## Public Reference Access
+Created by [Ashley S. Harris](ABOUT.md), independent systems researcher
+and founder and principal of ORYNTH Systems.
 
-This repository is intended to be inspectable, evaluable, and citable as public reference infrastructure. It creates no legal authority and does not determine constitutional meaning or governmental effect.
+Her research examines execution governance: how authority, evidence,
+decision and consequential effect remain distinguishable, attributable
+and reviewable in human and automated systems.
 
-Original ORYNTH material is all rights reserved. Official-source snapshots are retained as separately identified provenance artifacts; see `NOTICE.md`, `LICENSE`, and `00-constitutional-source/SOURCE_SNAPSHOT_PUBLICATION_BOUNDARY.md`.
+See the [origin and authorship statement](ABOUT.md).
+
+## Review, citation and participation
+
+- [Governance](GOVERNANCE.md)
+- [Contribution boundary](CONTRIBUTING.md)
+- [Security reporting](SECURITY.md)
+- [Citation information](CITATION.cff)
+- [Changelog](CHANGELOG.md)
+- [Independent research review center](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/README.md)
+
+Original ORYNTH material is all rights reserved. See [LICENSE](LICENSE),
+[NOTICE](NOTICE.md) and the
+[source-snapshot publication boundary](00-constitutional-source/SOURCE_SNAPSHOT_PUBLICATION_BOUNDARY.md).
+
+## Research boundary
+
+NCEC does not replace the Constitution, Congress, courts, agencies,
+states or the people. It makes research relationships inspectable
+without asserting that institutional decisions, legal effects or
+authority transfers have occurred.
+
+**Independent research edition: complete within its defined scope.**
+
+**Formal national determination: OPEN_BLOCKED.**

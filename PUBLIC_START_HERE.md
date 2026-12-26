@@ -1,5 +1,16 @@
 # National Constitutional Execution Reference Framework
 
+> **Start with the current research edition.**
+> The defined local technical research phase has concluded with
+> 320/320 exact source bodies and 67/67 documented residual examinations.
+> Read the [Independent Research Edition](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/INDEPENDENT-RESEARCH-EDITION.md),
+> [completion status](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/COMPLETION-STATUS.md)
+> and [repository map](https://github.com/ORYNTH-systems/us-national-constitutional-execution-chain/blob/5743292182d94647a24ba6d30eafcb624cea6ac8/docs/ncec-review/REPOSITORY-MAP.md).
+>
+> The original framework release described below remains distinct from
+> this later scoped research edition.
+
+
 ## Public entry point
 
 This repository is a released **reference framework** for tracing public authority through a national constitutional system without allowing evidence, capability, automation, or institutional proximity to become authority by implication.
